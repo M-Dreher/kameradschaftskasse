@@ -18,6 +18,7 @@ siehe [Unterstützen](#unterstützen).
 |---|---|
 | Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z.exe` unter **[Releases](../../releases/latest)** |
 | Android | **Google Play**: im Play Store nach „Kameradschaftskasse“ suchen |
+| iPhone, iPad, Mac | keine App. Belege lassen sich trotzdem erfassen, siehe [Häufige Fragen im Benutzerhandbuch](BENUTZERHANDBUCH.md#ich-habe-ein-iphone-oder-einen-mac-was-kann-ich-tun) |
 
 ## Installation unter Windows
 

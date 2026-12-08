@@ -353,6 +353,23 @@ Im Datenordner liegen Kassenbuch und Belege. Unter *Einstellungen → Programm �
 - Mehrere Ausgaben am Fest buchst du jede für sich, mit eigenem Beleg.
 - Hat jemand privat bezahlt und bekommt das Geld später zurück, ist das kein Fall für die Barkasse. Dann trägst du beim Beleg **Beglichen durch** ein, und die App merkt die Erstattung unter *Aufgaben* vor.
 
+#### Ich habe ein iPhone oder einen Mac. Was kann ich tun?
+
+**Kurz:** Eine App für iPhone, iPad oder Mac gibt es nicht. Die Kasse führst du am Windows-PC, Belege bringst du ohne App dorthin.
+
+Apple lässt Apps auf dem iPhone nur über den App Store oder über von Apple freigegebene Wege zu. Beides kostet eine jährliche Gebühr und setzt einen Mac zum Bauen voraus. Darauf verzichte ich, damit die App kostenlos bleibt.
+
+**Belege mit dem iPhone erfassen:**
+1. Beleg mit der **Kamera** fotografieren oder in der App **Notizen** als PDF scannen (Notiz öffnen → Kamera-Symbol → *Dokumente scannen*). Ein Scan ist besser lesbar als ein Foto.
+2. Bild oder PDF auf den Windows-PC bringen, z. B. per E-Mail an dich selbst, über einen Cloud-Ordner (OneDrive, iCloud für Windows) oder per USB-Kabel.
+3. Am PC unter *Belege* → **Dateien importieren** ablegen. Danach ergänzt du Beschreibung, Betrag und Steuer und erstellst wie gewohnt den Kassenbucheintrag.
+
+**Was ohne Android-App fehlt:** die Texterkennung auf dem Handy, Erinnerungen an offene Aufgaben auf dem Handy und der Abgleich im WLAN. Offene Aufgaben siehst du am PC beim Start.
+
+**Mit einem Mac:** Die Windows-App läuft nicht direkt auf dem Mac. Nutze für die Kasse einen Windows-PC, z. B. den Rechner im Feuerwehrhaus.
+
+**Tipp:** Hat jemand im Kassenteam ein Android-Handy, kann er die Begleiter-App mit dem PC koppeln und Belege darüber erfassen.
+
 #### Weitere Fragen
 
 **Wo liegen meine Daten?** Lokal auf deinem Gerät. Unter Windows liegen sie im Datenordner, den du unter *Einstellungen → Programm → Datenordner* siehst und verschieben kannst. Unter Android liegen sie im privaten App-Speicher. Sichere sie regelmäßig.
