@@ -99,7 +99,7 @@ Details: [Datenschutzerklärung](DATENSCHUTZ.md).
 
 - Die App ist **kostenlos**, werbefrei und ohne Einschränkungen. Es gibt keine Lizenzgebühren für die Gemeinde.
 - Das Projekt ist in der Freizeit entstanden. Es soll dauerhaft kostenlos bleiben und gepflegt werden, etwa bei neuen Vorgaben oder Formularen. Das gelingt, wenn es sich über freiwillige Spenden trägt, idealerweise über regelmäßige Spenden vieler Wehren. Näheres steht in der [Kurzübersicht](KURZUEBERSICHT.md#unterstützen).
-- **Windows:** Installationsdatei im öffentlichen GitHub-Repository unter [Releases](../../releases/latest). **Android:** Google Play.
+- **Windows:** Installationsdatei im öffentlichen GitHub-Repository unter [Releases](../../releases/latest). **Android:** Google Play, zurzeit noch in der Testphase. Den Zugang zur Testversion gibt es per E-Mail an [info.mdreher@gmx.de](mailto:info.mdreher@gmx.de).
 - Der Quellcode ist nicht öffentlich. Veröffentlicht werden die Installationsdateien und diese Dokumente.
 - Für den Betrieb braucht die Gemeinde keine IT. Die App läuft auf dem PC bzw. Handy des Kassiers.
 

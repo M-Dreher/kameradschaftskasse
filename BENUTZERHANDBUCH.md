@@ -50,7 +50,7 @@ Prüfung der Datei (optional): `Get-FileHash .\Kameradschaftskasse-Setup-x.y.z.e
 
 ### Android
 
-Installiere die App über Google Play. Updates kommen automatisch.
+Die App wird über Google Play verfügbar sein und befindet sich noch in der **Testphase**. Für die Testversion schickst du die E-Mail-Adresse deines Google-Kontos (die Adresse, mit der du im Play Store angemeldet bist) an [info.mdreher@gmx.de](mailto:info.mdreher@gmx.de). Ich schalte die Testversion frei und schicke dir den Link zur Teilnahme. Danach installierst du die App über Google Play. Updates kommen automatisch.
 
 ## 3. Ersteinrichtung
 

@@ -17,7 +17,7 @@ siehe [Unterstützen](#unterstützen).
 | Plattform | Bezugsquelle |
 |---|---|
 | Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z.exe` unter **[Releases](../../releases/latest)** |
-| Android | **Google Play**: im Play Store nach „Kameradschaftskasse“ suchen |
+| Android | **Google Play**, zurzeit noch in der Testphase. Zugang zur Testversion siehe [Installation unter Android](#installation-unter-android) |
 | iPhone, iPad, Mac | keine App. Belege lassen sich trotzdem erfassen, siehe [Häufige Fragen im Benutzerhandbuch](BENUTZERHANDBUCH.md#ich-habe-ein-iphone-oder-einen-mac-was-kann-ich-tun) |
 
 ## Installation unter Windows
@@ -34,7 +34,12 @@ Optional kannst du die Datei mit `SHA256SUMS-x.y.z.txt` prüfen:
 
 ## Installation unter Android
 
-Installiere die App über Google Play. Updates kommen automatisch über den Play Store.
+Die Android-App wird über Google Play verfügbar sein. Sie befindet sich noch in der **Testphase**.
+
+**Testversion nutzen:** Schick mir die E-Mail-Adresse deines Google-Kontos, also die Adresse,
+mit der du im Play Store angemeldet bist, an [info.mdreher@gmx.de](mailto:info.mdreher@gmx.de).
+Ich schalte die Testversion für dich frei und schicke dir den Link zur Teilnahme. Danach
+installierst du die App über Google Play. Updates kommen automatisch über den Play Store.
 
 ## Dokumentation
 | Dokument | Markdown | HTML |
