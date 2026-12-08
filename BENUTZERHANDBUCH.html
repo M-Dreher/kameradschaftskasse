@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benutzerhandbuch – Kameradschaftskasse</title>
+<style>
+:root { --rot:#d3242c; --text:#23272e; --grau:#f4f5f7; --rand:#d6d9de; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: var(--text);
+  line-height: 1.6; margin: 0; background: #fff; }
+header { background: var(--rot); color: #fff; padding: .6rem 1.5rem; }
+header a { color: #fff; text-decoration: none; margin-right: 1.2rem; font-weight: 600; }
+header a:hover { text-decoration: underline; }
+main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1.5rem 4rem; }
+h1 { border-bottom: 3px solid var(--rot); padding-bottom: .3rem; }
+h2 { margin-top: 2.2rem; border-bottom: 1px solid var(--rand); padding-bottom: .2rem; }
+h3 { margin-top: 1.6rem; }
+a { color: #a51b22; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+th, td { border: 1px solid var(--rand); padding: .45rem .7rem; text-align: left; vertical-align: top; }
+th { background: var(--grau); }
+code { background: var(--grau); padding: .1rem .3rem; border-radius: 4px; }
+pre { background: var(--grau); padding: .8rem 1rem; border-radius: 8px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 4px solid var(--rot); background: #fbe9ea; }
+hr { border: 0; border-top: 1px solid var(--rand); margin: 2rem 0; }
+footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1rem; }
+@media print { header, footer { display: none; } main { max-width: none; } }
+</style>
+</head>
+<body>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<main>
+<p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
+
+<h1 id="kameradschaftskasse-benutzerhandbuch">Kameradschaftskasse – Benutzerhandbuch</h1>
+<p>Dieses Handbuch beschreibt die Windows-App (Hauptinstanz) und die Android-App (Begleiter). Eine kurze Einführung steht in der <a href="KURZUEBERSICHT.html">Kurzübersicht</a>.</p>
+<p><strong>Inhalt</strong></p>
+<ol>
+<li><a href="#1-grundidee">Grundidee</a></li>
+<li><a href="#2-installation-und-update">Installation und Update</a></li>
+<li><a href="#3-ersteinrichtung">Ersteinrichtung</a></li>
+<li><a href="#4-die-oberfläche">Die Oberfläche</a></li>
+<li><a href="#5-buchen-im-kassenbuch">Buchen im Kassenbuch</a></li>
+<li><a href="#6-belege">Belege</a></li>
+<li><a href="#7-veranstaltungen-und-umsatzsteuer">Veranstaltungen und Umsatzsteuer</a></li>
+<li><a href="#8-aufgaben-und-erinnerungen">Aufgaben und Erinnerungen</a></li>
+<li><a href="#9-mitglieder">Mitglieder</a></li>
+<li><a href="#10-sync-zwischen-handy-und-pc">Sync zwischen Handy und PC</a></li>
+<li><a href="#11-berichte-jahresabschluss-und-festschreiben">Berichte, Jahresabschluss und Festschreiben</a></li>
+<li><a href="#12-einstellungen">Einstellungen</a></li>
+<li><a href="#13-häufige-fragen">Häufige Fragen</a></li>
+<li><a href="#copyright-und-nutzung">Copyright und Nutzung</a></li>
+<li><a href="#haftungsausschluss">Haftungsausschluss</a></li>
+</ol>
+<hr />
+<h2 id="1-grundidee">1. Grundidee</h2>
+<ul>
+<li><strong>Windows</strong> führt das Kassenbuch verbindlich: Buchen, Meldungen, Berichte, Festschreiben.</li>
+<li><strong>Android</strong> ist das Werkzeug für unterwegs: Belege scannen, Aufgaben und Erinnerungen, Abgleich mit dem PC. Das Handy zeigt kein vollständiges Kassenbuch.</li>
+<li>Alle Daten liegen lokal auf deinen Geräten. Windows ist beim Sync führend, deshalb gibt es keine Konflikte.</li>
+</ul>
+<p><img alt="Datenfluss" src="images/datenfluss.svg" /></p>
+<p>Der typische Weg eines Belegs:</p>
+<p><img alt="Ablauf" src="images/ablauf.svg" /></p>
+<h2 id="2-installation-und-update">2. Installation und Update</h2>
+<h3 id="windows-1011-64-bit">Windows 10/11 (64 Bit)</h3>
+<ol>
+<li>Lade <code>Kameradschaftskasse-Setup-x.y.z.exe</code> unter <a href="../../releases/latest">Releases</a> herunter und starte sie.</li>
+<li>Windows SmartScreen meldet eventuell „Der Computer wurde durch Windows geschützt“. Klicke auf <strong>Weitere Informationen</strong> und dann auf <strong>Trotzdem ausführen</strong>. Die Meldung erscheint, weil die Setup-Datei nicht kostenpflichtig zertifiziert ist.</li>
+<li>Folge dem Assistenten. Administratorrechte brauchst du nicht.</li>
+</ol>
+<p>Prüfung der Datei (optional): <code>Get-FileHash .\Kameradschaftskasse-Setup-x.y.z.exe</code> und den Wert mit <code>SHA256SUMS-x.y.z.txt</code> vergleichen.</p>
+<p><strong>Update:</strong> Installiere die neue Setup-Datei einfach über die vorhandene Installation. Die Daten bleiben erhalten. Bei einer neuen Version erscheint auf der Übersicht ein Hinweis mit Schaltfläche <em>Herunterladen</em>.</p>
+<h3 id="android">Android</h3>
+<p>Installiere die App über Google Play. Updates kommen automatisch.</p>
+<h2 id="3-ersteinrichtung">3. Ersteinrichtung</h2>
+<p>Beim ersten Start führt dich ein Assistent durch drei Schritte:</p>
+<ol>
+<li><strong>Feuerwehr und Kasse:</strong> Name der Feuerwehr, Abteilung, Kassenverwalter und Kommandant.</li>
+<li><strong>Erstes Konto:</strong> Name (z. B. Girokonto), Kontoart, Anfangsbestand und Stichtag. Tipp: Nimm den Endbestand des Vorjahres zum 1. Januar. Weitere Konten, etwa Sparbuch oder Barkasse, legst du später unter <em>Einstellungen</em> an.</li>
+<li><strong>Kostenstellen:</strong> Wähle eine Gliederung (Vorlage Weiterdingen oder Vorlage der LFV-Handreichung 2026). Du kannst sie später anpassen.</li>
+</ol>
+<p>Alle Angaben lassen sich später unter <em>Einstellungen</em> ändern.</p>
+<h2 id="4-die-oberfläche">4. Die Oberfläche</h2>
+<p>Links steht die Navigation. Die Windows-App hat diese Bereiche:</p>
+<p><img alt="Bereiche der Windows-App" src="images/navigation.svg" /></p>
+<table>
+<thead>
+<tr>
+<th>Bereich</th>
+<th>Zweck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Übersicht</td>
+<td>Kassenstand, offene Aufgaben, offene Umsatzsteuermeldungen, Hinweis auf neue Version</td>
+</tr>
+<tr>
+<td>Kassenbuch</td>
+<td>Alle Buchungen des Jahres</td>
+</tr>
+<tr>
+<td>Belege</td>
+<td>Ablage aller Belege</td>
+</tr>
+<tr>
+<td>Veranstaltungen</td>
+<td>Feste und Termine mit Umsatzsteuer-Meldung</td>
+</tr>
+<tr>
+<td>Aufgaben</td>
+<td>Offene Posten und Hinweise</td>
+</tr>
+<tr>
+<td>Berichte</td>
+<td>Kassenbericht, Jahresabschluss, Wirtschaftsplan, Inventar, Kassenprüfung, Festschreiben</td>
+</tr>
+<tr>
+<td>Sync</td>
+<td>Abgleich mit dem Handy</td>
+</tr>
+<tr>
+<td>Einstellungen</td>
+<td>Kasse, Konten, Kostenstellen, Mitglieder, Gemeinde, Programm</td>
+</tr>
+<tr>
+<td>Info</td>
+<td>Version, Projektseite, Downloads, Datenschutz, Spende</td>
+</tr>
+</tbody>
+</table>
+<p>Die Android-App zeigt nur <strong>Aufgaben</strong>, <strong>Belege</strong>, <strong>Sync</strong> und <strong>Info</strong>. Sie startet mit den Aufgaben.</p>
+<h2 id="5-buchen-im-kassenbuch">5. Buchen im Kassenbuch</h2>
+<p>Das Kassenbuch zeigt das gewählte Jahr mit Anfangsbestand, den Buchungen, einer Spalte je Kostenstelle und dem laufenden Kassenstand. Oben wählst du das Jahr und bei Bedarf ein einzelnes Konto.</p>
+<p><strong>Sortieren:</strong> Klicke auf eine Spaltenüberschrift (Datum, Bezeichnung, Beleg, Konto, eine Kostenstelle oder Kassenstand), um danach zu sortieren. Ein zweiter Klick dreht die Reihenfolge um. Beleg-Nummern werden als Zahlen sortiert (2 vor 10), „Buch“ und leere Felder stehen am Ende. Der Kassenstand jeder Zeile bleibt der zeitlich laufende Stand. Die Summenzeile steht immer unten. Mit einem Klick auf „Datum“ kommst du zur gewohnten zeitlichen Reihenfolge zurück.</p>
+<h3 id="neue-buchung">Neue Buchung</h3>
+<p>Klicke auf <strong>Buchung</strong>. Wähle die Art:</p>
+<ul>
+<li><strong>Einnahme</strong>: Geld kommt auf ein Konto.</li>
+<li><strong>Ausgabe</strong>: Geld geht von einem Konto ab.</li>
+<li><strong>Umbuchung</strong>: Geld wandert zwischen zwei Konten (z. B. Bank → Barkasse). Der Gesamtstand ändert sich nicht.</li>
+</ul>
+<p>Pflichtfelder sind mit * markiert: Datum, Bezeichnung, Betrag, Kostenstelle und Konto.</p>
+<p>Beim Tippen der <strong>Bezeichnung</strong> schlägt die App passende Bezeichnungen aus früheren Buchungen vor, z. B. „Getränke Müller“ nach Eingabe von „mül“. Zuerst kommen Treffer am Wortanfang, dann Buchungen derselben Art (Einnahme oder Ausgabe), dann häufig und zuletzt verwendete. Tippe auf einen Vorschlag, um ihn zu übernehmen, oder schreib einfach weiter. Übernimmst du einen Vorschlag, setzt die App auch <strong>Kostenstelle und Konto</strong> der letzten Buchung mit dieser Bezeichnung und derselben Art. Das gilt nur für Felder, die noch leer sind bzw. die du nicht selbst gewählt hast. Prüfe die Vorbelegung vor dem Speichern. Weitere Felder:</p>
+<table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Beleg-Nr.</td>
+<td>Fortlaufend, die App schlägt die nächste Nummer vor. Mehrere Buchungen dürfen auf denselben Beleg verweisen. Bankbuchungen bekommen „Buch“.</td>
+</tr>
+<tr>
+<td>Veranstaltung</td>
+<td>Ordnet die Buchung einer Veranstaltung zu, sonst „allgemein“.</td>
+</tr>
+<tr>
+<td>Angeordnet von</td>
+<td>Vier-Augen-Prinzip: Wer hat die Ausgabe angeordnet, z. B. der Kommandant.</td>
+</tr>
+<tr>
+<td>Bemerkung</td>
+<td>Freier Text.</td>
+</tr>
+<tr>
+<td>Belege</td>
+<td>Datei hinzufügen oder einen bereits abgelegten Beleg wählen. Das Kassenbuch weist Buchungen ohne Beleg aus.</td>
+</tr>
+</tbody>
+</table>
+<p>Mit <strong>Speichern und weitere</strong> legst du mehrere Buchungen hintereinander an.</p>
+<h3 id="umsatzsteuer-bei-der-buchung">Umsatzsteuer bei der Buchung</h3>
+<p>Gehört die Buchung zu einer umsatzsteuerpflichtigen Veranstaltung, gibst du die Steueranteile an:</p>
+<ul>
+<li>Einnahme: <em>davon Getränke 19 % (brutto)</em> und <em>davon Speisen 7 % (brutto)</em>. Der Rest ist nicht steuerbar, z. B. Spenden oder Pfand. Die Schalter <em>alles 19 %</em> und <em>alles 7 %</em> füllen das Feld mit dem Gesamtbetrag.</li>
+<li>Ausgabe: <em>Vorsteuer laut Rechnung</em> mit 19 % oder 7 %. Nur mit ordnungsgemäßer Rechnung. Über 250 € muss die Steuer ausgewiesen sein.</li>
+<li>Verpflegung der Helfer, die <strong>kostenlos</strong> ausgegeben wird, kaufst du getrennt ein und buchst sie ohne Vorsteuer.</li>
+<li>Zahlen die Kameraden für ihren Verzehr am Fest einen <strong>Eigenanteil</strong>, ist das ein Verkauf wie an Gäste. Wie du das buchst, steht unter <a href="#eigenverzehr-der-kameraden">Eigenverzehr der Kameraden</a>.</li>
+</ul>
+<p>Beispiel: Eine Rechnung über 238 € brutto mit 19 % ergibt netto 200 € und Vorsteuer 38 €. Die App rechnet netto = brutto / (1 + Satz) und rundet erst am Ende auf den Cent.</p>
+<h3 id="ändern-und-stornieren">Ändern und Stornieren</h3>
+<ul>
+<li><strong>Bearbeiten</strong> ist möglich, solange das Jahr nicht festgeschrieben ist.</li>
+<li>Buchungen werden <strong>nie gelöscht</strong>. Eine Korrektur läuft über <strong>Stornieren</strong>. Die App legt eine Gegenbuchung an, beide bleiben im Kassenbuch sichtbar. Gib das Storno-Datum und einen Grund an.</li>
+</ul>
+<h2 id="6-belege">6. Belege</h2>
+<p>Unter <em>Belege</em> findest du alle Dokumente. Die Filter zeigen <em>Alle</em>, <em>Ohne Buchung</em> und <em>Zugeordnet</em>.</p>
+<h3 id="belege-erfassen">Belege erfassen</h3>
+<table>
+<thead>
+<tr>
+<th>Weg</th>
+<th>Gerät</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scannen</td>
+<td>Android</td>
+<td>Dokumentenscanner, mehrseitig, wird als PDF abgelegt</td>
+</tr>
+<tr>
+<td>Foto aufnehmen</td>
+<td>Android</td>
+<td>Einzelnes Foto</td>
+</tr>
+<tr>
+<td>Datei auswählen / Dateien importieren</td>
+<td>Windows, Android</td>
+<td>PDF, Bild oder XML (E-Rechnung)</td>
+</tr>
+<tr>
+<td>Eigenbeleg</td>
+<td>Windows</td>
+<td>Selbst erstellter Beleg als PDF</td>
+</tr>
+</tbody>
+</table>
+<p>Beim Erfassen wählst du oben, ob der Beleg zu einer <strong>Ausgabe</strong>, <strong>Einnahme</strong> oder <strong>Umbuchung</strong> gehört. Voreingestellt ist Ausgabe, weil die meisten Belege Rechnungen und Kassenbons sind. Einnahme-Belege sind zum Beispiel die Kassenabrechnung eines Festes oder die Quittung über eine Ausleihgebühr, Umbuchungen zum Beispiel Kontoauszüge. Danach gibst du Belegart, Beschreibung, Belegdatum und Bruttobetrag an. Die Texterkennung auf dem Android-Gerät schlägt Werte vor. Prüfe sie immer.</p>
+<p><strong>Speichern auf dem Handy:</strong> Öffnest du einen Beleg auf dem Handy, stehen unten drei Schaltflächen. <strong>Speichern</strong> sichert die Angaben und lässt den Beleg offen. <strong>Speichern &amp; Schließen</strong> sichert und kehrt zur Liste zurück. <strong>Schließen ohne Speichern</strong> verwirft die Änderungen erst nach einer Rückfrage.</p>
+<p><strong>Beglichen durch</strong> (nur bei Ausgaben): Hat jemand die Ausgabe aus eigener Tasche bezahlt, wähle seinen Namen. Die App legt unter <em>Aufgaben</em> eine Erstattung an, bei hinterlegter IBAN mit Betrag und IBAN zum Kopieren.</p>
+<h3 id="kassenbucheintrag-aus-einem-beleg-erstellen">Kassenbucheintrag aus einem Beleg erstellen</h3>
+<p>Gibt es zum Beleg noch keine Buchung, öffne den Beleg und klicke auf <strong>Kassenbucheintrag erstellen</strong> (nur Windows). Der Dialog „Neue Buchung“ öffnet sich mit Art (Ausgabe, Einnahme oder Umbuchung), Betrag, Bezeichnung, Datum und den Steueranteilen 19 % und 7 % aus dem Beleg. Du wählst noch Kostenstelle, Konto und gegebenenfalls die Veranstaltung. Beim Speichern ist der Beleg der neuen Buchung bereits zugeordnet.</p>
+<h3 id="beleg-und-buchung-verbinden">Beleg und Buchung verbinden</h3>
+<p>Gibt es die Buchung schon, öffne den Beleg und wähle <strong>Buchung zuordnen</strong>. Du kannst nach Text, Beleg-Nr. oder Betrag suchen. Ein Beleg kann mehreren Buchungen zugeordnet sein und umgekehrt. Mit <strong>Zuordnung lösen</strong> hebst du die Verbindung auf. Passt die Art einer zugeordneten Buchung nicht zum Beleg (z. B. Beleg ist Einnahme, Buchung ist Ausgabe), zeigt die App bei der Buchung einen Hinweis. Gesperrt wird dabei nichts.</p>
+<h3 id="unverändert">Unverändert?</h3>
+<p>Jeder Beleg erhält beim Ablegen eine Prüfsumme (SHA-256). Beim Öffnen eines Belegs prüft die App automatisch, ob die Datei noch dieselbe ist:</p>
+<ul>
+<li><strong>Grün „Datei unverändert“:</strong> Alles in Ordnung.</li>
+<li><strong>Rot „Datei wurde verändert“:</strong> Der Inhalt passt nicht mehr zur Prüfsumme. Die App zeigt die Größe beim Ablegen und jetzt, den Zeitpunkt der letzten Änderung und den Speicherort der Datei.</li>
+<li><strong>Rot „Datei fehlt“:</strong> Die Datei wurde gelöscht oder verschoben. Die App zeigt, wo sie erwartet wird.</li>
+</ul>
+<p>Mit <strong>Erneut prüfen</strong> wiederholst du die Prüfung, z. B. nachdem du eine Sicherung zurückgespielt hast. Doppelte Dateien erkennt die App. Löschen solltest du Belege nur, wenn sie falsch abgelegt wurden.</p>
+<h3 id="eigenbeleg">Eigenbeleg</h3>
+<p>Für Ausgaben ohne Rechnung oder Quittung, z. B. Gutscheine, Botenlöhne oder Trinkgeld:</p>
+<ol>
+<li>Unter <em>Belege</em> auf <strong>Eigenbeleg</strong> klicken.</li>
+<li>Beleg-Nr., Zweck je Position, Empfänger und Bemerkung eintragen. Mehrere Positionen sind möglich. Die Summe berechnet die App.</li>
+<li>Entweder <strong>Ausgabe gleich buchen</strong> (dann Kostenstelle und Konto wählen) oder offen lassen. Dann entsteht eine Aufgabe „Eigenbeleg auszahlen“.</li>
+<li><strong>Erstellen</strong> legt das PDF zum Drucken und Unterschreiben ab.</li>
+</ol>
+<h3 id="e-rechnungen">E-Rechnungen</h3>
+<p>XRechnung- und ZUGFeRD-Rechnungen kannst du importieren und im Programm ansehen. Die App zeigt die Rechnungsdaten lesbar an und erzeugt daraus eine PDF-Ansicht.</p>
+<h2 id="7-veranstaltungen-und-umsatzsteuer">7. Veranstaltungen und Umsatzsteuer</h2>
+<p>Jede Buchung gehört zu einer Veranstaltung oder zu „allgemein“. Die <strong>Art</strong> der Veranstaltung schlägt vor, ob sie umsatzsteuerpflichtig ist:</p>
+<table>
+<thead>
+<tr>
+<th>Art</th>
+<th>Umsatzsteuerpflichtig</th>
+<th>Beispiel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Öffentliches Fest</td>
+<td>ja</td>
+<td>Forellenfest, Tag der offenen Tür</td>
+</tr>
+<tr>
+<td>Verkauf</td>
+<td>ja</td>
+<td>Festschrift</td>
+</tr>
+<tr>
+<td>Sammlung</td>
+<td>ja</td>
+<td>Christbaum-, Altpapiersammlung (mit Entgelt)</td>
+</tr>
+<tr>
+<td>Interne Veranstaltung</td>
+<td>nein</td>
+<td>Kameradschaftsabend</td>
+</tr>
+<tr>
+<td>Ausflug</td>
+<td>nein</td>
+<td>Jahresausflug mit Eigenanteil</td>
+</tr>
+<tr>
+<td>Floriansstube</td>
+<td>nein</td>
+<td>Getränke nur für Feuerwehrleute</td>
+</tr>
+<tr>
+<td>Sonstiges</td>
+<td>nein</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Du kannst den Vorschlag je Veranstaltung ändern.</p>
+<h3 id="meldung-erstellen-und-versenden">Meldung erstellen und versenden</h3>
+<ol>
+<li>Öffne die Veranstaltung. Die App zeigt Einnahmen, Ausgaben, Ergebnis und die Umsatzsteuer.</li>
+<li>Die Berechnung folgt dem Formular der Gemeinde: Umsätze 19 % (Getränke) und 7 % (Speisen) mit netto, MwSt und brutto, dazu Vorsteuer 19 % und 7 %. Das Ergebnis ist <strong>Steuerlast an Gemeinde</strong> oder <strong>Steuererstattung</strong>.</li>
+<li><strong>Meldung als PDF</strong> erzeugt das Formular mit Einzelnachweis. Das PDF wird unter <em>Belege</em> abgelegt.</li>
+<li><strong>E-Mail an Gemeinde vorbereiten</strong> öffnet dein Mailprogramm mit Empfänger, Betreff, Anschreiben und PDF-Anhang. <strong>Du sendest die E-Mail selbst ab.</strong> Kann dein Programm keinen Anhang übernehmen (z. B. Webmail), öffnet sich eine Nachricht mit Text, und der Explorer markiert das PDF zum Anhängen.</li>
+<li><strong>Als gemeldet markieren</strong> setzt den Status. Der Verlauf je Veranstaltung bleibt erhalten. <strong>Meldestatus zurücksetzen</strong> macht das rückgängig.</li>
+</ol>
+<h3 id="eigenverzehr-der-kameraden">Eigenverzehr der Kameraden</h3>
+<p>Was die Kameraden am Fest essen und trinken, kann auf zwei Arten abgerechnet werden.</p>
+<table>
+<thead>
+<tr>
+<th>Fall</th>
+<th>So buchst du es</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Durch Eigenanteil gedeckt:</strong> Die Kameraden zahlen für ihren Verzehr, z. B. über Verzehrbons, eine Strichliste oder eine Pauschale je Person.</td>
+<td>Die Einnahme ist ein Umsatz des Festes. Buche sie als <strong>Einnahme</strong> bei der Veranstaltung, Kostenstelle „Einnahmen Veranstaltungen“, Bezeichnung z. B. „Eigenanteil Helfer Forellenfest“. Trage den Anteil für Getränke unter <strong>19 %</strong> und für Speisen unter <strong>7 %</strong> ein. Die Ware kaufst du zusammen mit der übrigen Festware ein, die Vorsteuer daraus bleibt abziehbar. Als Beleg dient die Abrechnung (Strichliste, Bon-Abrechnung) oder ein Eigenbeleg.</td>
+</tr>
+<tr>
+<td><strong>Kostenlos für die Helfer</strong></td>
+<td>Ware getrennt einkaufen und ohne Vorsteuer buchen, z. B. Kostenstelle „Gemeinschaftspflege“. Dann gibt es weder Vorsteuerabzug noch Umsatzsteuer.</td>
+</tr>
+</tbody>
+</table>
+<p>Bei einer <strong>Pauschale</strong> (z. B. 10 € je Helfer für Essen und Getränke) teilst du den Betrag nach einem nachvollziehbaren Schlüssel auf Getränke (19 %) und Speisen (7 %) auf. Halte den Schlüssel in der Bemerkung fest. Liegt der Eigenanteil deutlich unter dem Einkaufspreis der Ware, kläre mit der Gemeinde, ob der Einkaufspreis als Mindestwert anzusetzen ist.</p>
+<h3 id="fristen">Fristen</h3>
+<p>Die Meldefrist endet mit dem Monat, Quartal oder Jahr der Veranstaltung. Das hängt vom Meldeturnus der Gemeinde ab (<em>Einstellungen → Gemeinde</em>). Die Übersicht zeigt offene und überfällige Meldungen. Die Vorsteuer darf nachgereicht werden.</p>
+<p>Ist die Steuerlast fällig, legt die App nach der Meldung eine Aufgabe zur Zahlung an.</p>
+<h2 id="8-aufgaben-und-erinnerungen">8. Aufgaben und Erinnerungen</h2>
+<p>Unter <em>Aufgaben</em> stehen:</p>
+<ul>
+<li><strong>Eigene Aufgaben</strong> mit Person, Betrag, Fälligkeit und Notiz, z. B. „Kamerad XY bekommt noch 30 €“. Neu über <strong>Aufgabe</strong>.</li>
+<li><strong>Hinweise der Kasse</strong>, die die App selbst erzeugt: Umsatzsteuermeldung überfällig oder bald fällig, Buchungen ohne Beleg, Belege ohne Buchung.</li>
+</ul>
+<p>Hat die Person eine IBAN hinterlegt, kannst du sie per <strong>IBAN kopieren</strong> für die Überweisung übernehmen. Erledigte Aufgaben stehen im Reiter <em>Erledigt</em>.</p>
+<p><strong>Erinnerungen:</strong> Windows zeigt offene Aufgaben beim Start und nach jedem Sync. Android zeigt sie in der App und als Benachrichtigung um 9 Uhr am Fälligkeitstag. Dafür musst du Benachrichtigungen erlauben.</p>
+<h2 id="9-mitglieder">9. Mitglieder</h2>
+<p>Unter <em>Einstellungen → Mitglieder</em> pflegst du die Namensliste. Die Namen werden als Vorschläge bei „Person“ und „Empfänger“ angeboten.</p>
+<ul>
+<li><strong>Mitglied</strong> legt eine Person an: Name, Gruppe, optional IBAN (mit Prüfziffer-Kontrolle), Schalter <em>Ausgeschieden</em>.</li>
+<li><strong>Liste einfügen</strong> übernimmt viele Namen auf einmal, z. B. aus Excel oder Word. Eine nicht eingerückte Zeile über eingerückten Namen gilt als Gruppe:</li>
+</ul>
+<p><code>Aktive
+      Max Mustermann
+      Erika Musterfrau
+  Altersabteilung
+      Hans Beispiel</code></p>
+<p>Alternativ funktioniert „Name; Gruppe; IBAN“. Auch eine Textdatei (.txt, .csv) kannst du laden. Vorhandene Namen werden übersprungen, fehlende IBANs ergänzt.</p>
+<p>Beim Löschen eines Mitglieds behalten bereits erfasste Aufgaben und Eigenbelege den Namen. Wer die Wehr verlassen hat, markierst du besser als <em>ausgeschieden</em>.</p>
+<h2 id="10-sync-zwischen-handy-und-pc">10. Sync zwischen Handy und PC</h2>
+<p>Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC. Das Handy erhält Aufgaben und die Mitgliederliste mit IBANs. Die Daten gehen verschlüsselt und direkt zwischen den Geräten. Beide Geräte müssen im <strong>selben WLAN</strong> sein. Eine Firewall-Freigabe am PC ist nicht nötig.</p>
+<h3 id="einmal-koppeln">Einmal koppeln</h3>
+<ol>
+<li>Am PC: <em>Sync</em> → <strong>Handy koppeln</strong>. Ein QR-Code und ein 16-stelliger Kopplungscode erscheinen.</li>
+<li>Am Handy: <em>Sync</em> → <strong>Mit PC koppeln</strong> → <strong>QR-Code fotografieren</strong>. Alternativ <strong>Code eintippen</strong> (Format XXXX-XXXX-XXXX-XXXX).</li>
+<li>Der PC meldet „Gekoppelt“.</li>
+</ol>
+<h3 id="abgleichen">Abgleichen</h3>
+<ol>
+<li>Am Handy <em>Sync</em> öffnen. Die Seite zeigt <strong>Bereit zum Abgleich</strong> und muss geöffnet bleiben.</li>
+<li>Am PC auf <strong>Jetzt abgleichen</strong> klicken. Die App sucht das Handy im WLAN und meldet „Abgleich fertig“.</li>
+</ol>
+<p>Das Handy zeigt, wie viele Belege noch nicht übertragen sind. Unter <em>Sync</em> siehst du den Zeitpunkt des letzten Abgleichs. <strong>Kopplung aufheben</strong> trennt die Geräte. Bereits übertragene Daten bleiben erhalten.</p>
+<h2 id="11-berichte-jahresabschluss-und-festschreiben">11. Berichte, Jahresabschluss und Festschreiben</h2>
+<p>Wähle oben das Jahr. Der Bereich <em>Berichte</em> hat sechs Reiter.</p>
+<p><img alt="Kassenjahr" src="images/jahreslauf.svg" /></p>
+<h3 id="jahresabschluss">Jahresabschluss</h3>
+<p>Zeigt den Kassenbericht: Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, Endbestand, Überschuss oder Fehlbetrag. Ist ein Wirtschaftsplan hinterlegt, stehen Plan und Ist nebeneinander. Die App prüft rechnerisch, ob die Summen aufgehen. Über <strong>PDF</strong> druckst du den Bericht.</p>
+<h3 id="wirtschaftsplan">Wirtschaftsplan</h3>
+<p>Trage Ansätze für Einnahmen und Ausgaben je Kostenstelle ein. Die Ist-Werte des Vorjahres sind als Vorschlag abrufbar. Die App zeigt den geplanten Überschuss oder Fehlbetrag. Der Plan wird vor Jahresbeginn vom Feuerwehrausschuss aufgestellt und soll ausgeglichen sein. Auch als PDF.</p>
+<h3 id="inventar">Inventar</h3>
+<p>Erfasse Gegenstände mit Bezeichnung, Anzahl, Wert, Standort, Anschaffungsdatum und Bemerkung, z. B. Zelt, Biertischgarnituren, Kühlschrank, Grill. Abgänge (verkauft, defekt) trägst du mit Datum und Grund ein. Die Liste gibt es als PDF.</p>
+<h3 id="sachspenden">Sachspenden</h3>
+<p>Sachspenden sind kein Geld und gehören deshalb <strong>nicht ins Kassenbuch</strong>. Beispiele sind Kuchen fürs Fest, Preise für die Tombola oder ein gespendeter Grill. Du hältst sie hier nachrichtlich fest.</p>
+<ul>
+<li><strong>Sachspende erfassen:</strong> Datum, Spender, Gegenstand, geschätzter Wert (freiwillig), Verwendung (z. B. „Tombola Forellenfest“), angenommen durch (z. B. Kommandant), Bemerkung.</li>
+<li>Liegt der Wert über 50 €, weist die App darauf hin, die Annahme mit der Gemeinde abzustimmen. Laut Handreichung nimmt der Kommandant Spenden bis 50 € an.</li>
+<li>Bleibende Gegenstände trägst du zusätzlich ins <strong>Inventar</strong> ein.</li>
+<li><strong>Für die Generalversammlung:</strong> <strong>PDF</strong> erzeugt die Liste „Sachspenden <Jahr>“ mit Summe zum Vorlesen. Im <strong>Jahresabschluss-PDF</strong> stehen die Sachspenden außerdem in einem eigenen Abschnitt „Sachspenden (nachrichtlich, nicht im Kassenbestand)“.</li>
+<li>Nach dem Festschreiben sind die Sachspenden des Jahres gesperrt.</li>
+</ul>
+<h3 id="kassenprüfung">Kassenprüfung</h3>
+<p>Die zwei Kassenprüfer prüfen mindestens einmal jährlich vor der Hauptversammlung. Mit <strong>Prüfung erfassen</strong> trägst du Datum, <strong>1. und 2. Kassenprüfer</strong> (beide Pflicht, Vorschläge aus der Mitgliederliste), Soll- und Ist-Bestand je Konto, Prüfpunkte und gegebenenfalls Beanstandungen ein. Das Protokoll entsteht als PDF.</p>
+<h3 id="festschreiben">Festschreiben</h3>
+<p>Nach Kassenprüfung und Entlastung schreibst du das Jahr fest. Danach können Buchungen dieses Jahres weder angelegt noch geändert werden, auch ihre Belegzuordnungen sind gesperrt. Fehler korrigierst du im laufenden Jahr per Storno.</p>
+<p>Ein Prüfwert (SHA-256) verkettet alle Buchungen und Belege des Jahres mit dem Vorjahr. <strong>Unveränderbarkeit prüfen</strong> zeigt, ob alles unverändert ist.</p>
+<blockquote>
+<p><strong>Achtung:</strong> Festschreiben lässt sich nicht rückgängig machen. Mache es erst nach der Kassenprüfung.</p>
+</blockquote>
+<h2 id="12-einstellungen">12. Einstellungen</h2>
+<table>
+<thead>
+<tr>
+<th>Bereich</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kasse</td>
+<td>Feuerwehr, Abteilung, Kassenverwalter, Kommandant</td>
+</tr>
+<tr>
+<td>Konten</td>
+<td>Konten anlegen mit Name, Kontoart, Kontonummer (IBAN oder Sparbuchnummer), Anfangsbestand, aktiv/inaktiv</td>
+</tr>
+<tr>
+<td>Kostenstellen</td>
+<td>Nummer, Bezeichnung, Richtung (Einnahme/Ausgabe), aktiv/inaktiv</td>
+</tr>
+<tr>
+<td>Mitglieder</td>
+<td>Namensliste, siehe <a href="#9-mitglieder">Abschnitt 9</a></td>
+</tr>
+<tr>
+<td>Gemeinde</td>
+<td>Empfänger-E-Mail (Steueramt), Meldeturnus, Anschrift für die Rücksendung, Konto der Gemeinde für die Steuerlast (Bank, IBAN, BIC), Kontaktdaten im Formular. <em>Werte Gemeinde Hilzingen übernehmen</em> füllt die Felder vor.</td>
+</tr>
+<tr>
+<td>Programm</td>
+<td><em>Beim Start nach Updates suchen</em> ein- oder ausschalten. <strong>Datenordner</strong> (nur Windows), siehe unten.</td>
+</tr>
+<tr>
+<td>Datensicherung</td>
+<td><em>Jetzt sichern</em> und <em>Sicherung wiederherstellen</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="datenordner-windows">Datenordner (Windows)</h3>
+<p>Im Datenordner liegen Kassenbuch und Belege. Unter <em>Einstellungen → Programm → Datenordner</em> siehst du den Pfad.</p>
+<ul>
+<li><strong>Verschieben…</strong> kopiert Datenbank und Belege in einen anderen, leeren Ordner. Dabei prüft die App jede Belegdatei per Prüfsumme. Nur wenn alles stimmt, stellt sie um und beendet sich. Starte die App danach neu. Der alte Ordner bleibt als Rückfall erhalten, bis du ihn selbst löschst.</li>
+<li><strong>Vorhandenen Ordner verwenden…</strong> öffnet einen bestehenden Datenordner, z. B. nach einem PC-Wechsel. Ordner aus einer neueren App-Version lehnt die App ab.</li>
+<li><strong>Standard wiederherstellen</strong> stellt wieder auf den ursprünglichen Ordner um. Dabei wird nichts zurückkopiert.</li>
+<li>Bei OneDrive, Dropbox, Google Drive, iCloud oder Netzlaufwerken warnt die App: Gleichzeitiger Zugriff oder Synchronisierung kann die Datenbank beschädigen. Öffne die Kasse dort nie auf zwei PCs gleichzeitig.</li>
+<li>Ist der gewählte Ordner beim Start nicht erreichbar (z. B. USB-Stick fehlt), startet die App mit dem Standardordner und zeigt oben einen Warnhinweis.</li>
+</ul>
+<h2 id="13-häufige-fragen">13. Häufige Fragen</h2>
+<h3 id="fragen-und-antworten-qa">Fragen und Antworten (Q&amp;A)</h3>
+<h4 id="am-fest-wurde-etwas-mit-beleg-direkt-aus-der-kasse-bezahlt-wie-buche-ich-das">Am Fest wurde etwas mit Beleg direkt aus der Kasse bezahlt. Wie buche ich das?</h4>
+<p><strong>Kurz:</strong> Jede Zahlung aus der Festkasse ist eine eigene Ausgabe. Die Einnahmen buchst du in voller Höhe. Verrechne Ausgaben nicht mit den Einnahmen (Bruttoprinzip). Für die Festkasse gibt es ein eigenes Konto „Barkasse“, das vor und nach dem Fest auf 0 € steht.</p>
+<p><strong>Einmalig vorbereiten:</strong> Unter <em>Einstellungen → Konten</em> legst du das Konto <strong>Barkasse</strong> an (Kontoart Barkasse, Anfangsbestand 0,00 €).</p>
+<p><strong>Beispiel Forellenfest:</strong> Vor dem Fest steht die Barkasse auf 0 €. Für Wechselgeld werden 300 € vom Girokonto abgehoben. Am Fest kauft jemand für 23,80 € Eis nach und bezahlt aus der Kasse, dafür gibt es einen Kassenbon. Beim Kassensturz nach dem Fest liegen 2.276,20 € in der Kasse. Alles wird auf das Girokonto eingezahlt.</p>
+<table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th>Was passiert</th>
+<th>So buchst du es</th>
+<th>Barkasse danach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Wechselgeld vom Girokonto holen</td>
+<td><strong>Umbuchung</strong> von <em>Girokonto</em> auf <em>Barkasse</em>, 300,00 €, Bezeichnung „Wechselgeld Forellenfest“, Beleg „Buch“</td>
+<td>300,00 €</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Eis am Fest aus der Kasse bezahlt</td>
+<td>Bon unter <em>Belege</em> erfassen, Art <strong>Ausgabe</strong>, „Beglichen durch“ leer lassen. Dann <strong>Kassenbucheintrag erstellen</strong>: Konto <strong>Barkasse</strong>, Veranstaltung <em>Forellenfest</em>, Kostenstelle für Ausgaben bei Veranstaltungen, Vorsteuer 7 % laut Bon</td>
+<td>276,20 €</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Einnahmen des Festes</td>
+<td><strong>Einnahme</strong> auf <strong>Barkasse</strong>, Veranstaltung <em>Forellenfest</em>, Kostenstelle für Einnahmen bei Veranstaltungen. Betrag = Kasseninhalt beim Kassensturz − Wechselgeld + Ausgaben aus der Kasse, hier 2.276,20 € − 300,00 € + 23,80 € = <strong>2.000,00 €</strong>. Steueranteile 19 % (Getränke) und 7 % (Speisen) eintragen</td>
+<td>2.276,20 €</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kasseninhalt zur Bank bringen</td>
+<td><strong>Umbuchung</strong> von <em>Barkasse</em> auf <em>Girokonto</em>, 2.276,20 €, Bezeichnung „Einzahlung Forellenfest“, Beleg „Buch“</td>
+<td><strong>0,00 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kontrolle:</strong> Nach Schritt 4 muss die Barkasse im Kassenbuch (oben <em>Konto: Barkasse</em> wählen) wieder <strong>0,00 €</strong> zeigen. Steht dort ein anderer Betrag, fehlt eine Buchung oder der Kassensturz war falsch gezählt.</p>
+<p><strong>Gut zu wissen:</strong>
+- Die Umbuchungen in Schritt 1 und 4 ändern den Gesamtbestand der Kasse nicht. Sie verschieben nur Geld zwischen den Konten.
+- In der Umsatzsteuermeldung stehen die Einnahmen (2.000,00 €) und die Vorsteuer aus dem Bon. So sieht es die Gemeinde auch im Einzelnachweis.
+- Mehrere Ausgaben am Fest buchst du jede für sich, mit eigenem Beleg.
+- Hat jemand privat bezahlt und bekommt das Geld später zurück, ist das kein Fall für die Barkasse. Dann trägst du beim Beleg <strong>Beglichen durch</strong> ein, und die App merkt die Erstattung unter <em>Aufgaben</em> vor.</p>
+<h4 id="weitere-fragen">Weitere Fragen</h4>
+<p><strong>Wo liegen meine Daten?</strong> Lokal auf deinem Gerät. Unter Windows liegen sie im Datenordner, den du unter <em>Einstellungen → Programm → Datenordner</em> siehst und verschieben kannst. Unter Android liegen sie im privaten App-Speicher. Sichere sie regelmäßig.</p>
+<p><strong>Kann ich eine Buchung löschen?</strong> Nein. Du stornierst sie, damit die Historie nachvollziehbar bleibt.</p>
+<p><strong>Die App meldet „Buchung ohne Beleg“. Was tun?</strong> Ordne der Buchung einen Beleg zu oder erstelle einen Eigenbeleg.</p>
+<p><strong>Die E-Mail an die Gemeinde wurde nicht gesendet.</strong> Die App öffnet nur eine fertige Nachricht. Du musst sie in deinem Mailprogramm absenden.</p>
+<p><strong>Der Sync findet das Handy nicht.</strong> Prüfe, ob beide Geräte im selben WLAN sind und das Handy auf <em>Bereit zum Abgleich</em> steht. Ein WLAN mit Geräteisolierung (Gästenetz) blockiert den Abgleich.</p>
+<p><strong>Gibt es eine Datensicherung?</strong> Ja. Unter <em>Einstellungen → Datensicherung</em> erstellt <strong>Jetzt sichern</strong> eine Datei (*.kkasse) mit Kassenbuch, Einstellungen und allen Belegen. <strong>Sicherung wiederherstellen</strong> spielt sie beim nächsten Start wieder ein. Lege die Sicherung auf einen USB-Stick oder ein anderes Laufwerk.</p>
+<p><strong>Wie nehme ich Sachspenden auf?</strong> Unter <em>Berichte → Sachspenden</em>, siehe <a href="#sachspenden">Sachspenden</a>. Sachspenden gehören nicht ins Kassenbuch.</p>
+<p><strong>Darf ich die App weitergeben?</strong> Ja, die unveränderte Installationsdatei darf kostenlos weitergegeben werden. Details stehen unter <a href="#copyright-und-nutzung">Copyright und Nutzung</a>.</p>
+<p><strong>Ersetzt die App eine Steuerberatung?</strong> Nein. Wie die Kasse geführt und die Umsatzsteuer gemeldet wird, stimmst du mit deiner Gemeinde ab. Siehe auch den <a href="#haftungsausschluss">Haftungsausschluss</a>.</p>
+<p><strong>Mir fehlt eine Funktion oder etwas sollte anders sein.</strong> Änderungswünsche oder Anfragen nach neuen Funktionen schickst du gern an <a href="mailto:info.mdreher@gmx.de">info.mdreher@gmx.de</a>. Ich versuche, sie nach Möglichkeit umzusetzen.</p>
+<p><strong>Was kostet die App?</strong> Nichts. Die App ist in meiner Freizeit entstanden. Damit sie langfristig gepflegt werden kann und kostenlos bleibt, freue ich mich über Spenden, am liebsten jedes Jahr. Wie du das Projekt unterstützen kannst, steht in der <a href="KURZUEBERSICHT.html#unterstützen">Kurzübersicht</a>.</p>
+<h2 id="copyright-und-nutzung">Copyright und Nutzung</h2>
+<p>© 2026 Martin Dreher. Alle Rechte vorbehalten.</p>
+<ul>
+<li>Die App darf von Feuerwehren, ihren Abteilungen und Kassierern kostenlos genutzt werden, auch auf mehreren Geräten.</li>
+<li>Die unveränderte Installationsdatei darf kostenlos weitergegeben werden. Bitte verweise am besten auf die offizielle Download-Seite, damit alle die aktuelle Version bekommen.</li>
+<li>Verkauf, Vermietung, Weitergabe gegen Entgelt sowie veränderte oder umbenannte Fassungen sind nur mit schriftlicher Erlaubnis des Rechteinhabers erlaubt.</li>
+<li>Logo und Name „Kameradschaftskasse“ gehören zur App und dürfen nicht für andere Produkte verwendet werden.</li>
+<li>Die verwendeten Open-Source-Bibliotheken stehen unter ihren eigenen Lizenzen (in der App unter <em>Info → Lizenzen verwendeter Bibliotheken</em>).</li>
+</ul>
+<h2 id="haftungsausschluss">Haftungsausschluss</h2>
+<p>Die Kameradschaftskasse wird kostenlos und ohne Gewähr bereitgestellt. Sie unterstützt dich bei der Kassenführung, ersetzt aber keine steuerliche, rechtliche oder buchhalterische Beratung und keine Prüfung durch die Gemeinde oder das Finanzamt.</p>
+<ul>
+<li>Prüfe Buchungen, Berechnungen, Umsatzsteuermeldungen, Berichte und Exporte vor der Weitergabe selbst auf Richtigkeit und Vollständigkeit. Für den Inhalt der Kassenführung und der Meldungen sind der Kassier und die Feuerwehr bzw. die Gemeinde verantwortlich.</li>
+<li>Die Datensicherung liegt bei dir. Alle Daten liegen nur auf deinen Geräten, es gibt keine Cloud-Kopie.</li>
+<li>Der Entwickler haftet nicht für Schäden, die aus der Nutzung der App, aus Fehlern oder aus Datenverlust entstehen, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.</li>
+</ul>
+</main>
+<footer>Kameradschaftskasse – kostenlos, lokal, ohne Cloud</footer>
+</body>
+</html>

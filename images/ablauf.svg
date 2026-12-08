@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <title>Ablauf von Beleg bis Umsatzsteuermeldung</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3a3f47"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="330" fill="#ffffff"/>
+  <g stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#a)">
+    <path d="M222 150H258"/><path d="M422 150H458"/><path d="M622 150H658"/><path d="M822 150H858"/>
+    <path d="M1020 150H1058"/>
+  </g>
+  <g fill="#fff" stroke="#3a3f47" stroke-width="2">
+    <rect x="40" y="90" width="180" height="120" rx="14"/>
+    <rect x="260" y="90" width="160" height="120" rx="14"/>
+    <rect x="460" y="90" width="160" height="120" rx="14"/>
+    <rect x="660" y="90" width="160" height="120" rx="14"/>
+    <rect x="860" y="90" width="160" height="120" rx="14"/>
+    <rect x="1060" y="90" width="110" height="120" rx="14" fill="#fbe9ea" stroke="#d3242c"/>
+  </g>
+  <g fill="#d3242c" font-weight="700" font-size="30" text-anchor="middle">
+    <circle cx="130" cy="64" r="22"/><circle cx="340" cy="64" r="22"/><circle cx="540" cy="64" r="22"/>
+    <circle cx="740" cy="64" r="22"/><circle cx="940" cy="64" r="22"/><circle cx="1115" cy="64" r="22"/>
+  </g>
+  <g fill="#fff" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="130" y="73">1</text><text x="340" y="73">2</text><text x="540" y="73">3</text>
+    <text x="740" y="73">4</text><text x="940" y="73">5</text><text x="1115" y="73">6</text>
+  </g>
+  <g fill="#23272e" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="130" y="140">Beleg erfassen</text>
+    <text x="340" y="140">Buchen</text>
+    <text x="540" y="140">Veranstaltung</text>
+    <text x="740" y="140">Steuer</text>
+    <text x="940" y="140">Meldung</text>
+    <text x="1115" y="140">Gemeinde</text>
+  </g>
+  <g fill="#4a505a" font-size="16" text-anchor="middle">
+    <text x="130" y="168">Scannen, Foto,</text><text x="130" y="190">Datei, Eigenbeleg</text>
+    <text x="340" y="168">Einnahme, Ausgabe,</text><text x="340" y="190">Umbuchung</text>
+    <text x="540" y="168">zuordnen,</text><text x="540" y="190">Art festlegen</text>
+    <text x="740" y="168">19 % und 7 %</text><text x="740" y="190">je Buchung</text>
+    <text x="940" y="168">PDF und fertige</text><text x="940" y="190">E-Mail</text>
+    <text x="1115" y="168">prüft und</text><text x="1115" y="190">meldet weiter</text>
+  </g>
+  <text x="600" y="285" text-anchor="middle" font-size="17" fill="#4a505a">Schritte 4 bis 6 nur bei umsatzsteuerpflichtigen Veranstaltungen, z. B. öffentlichen Festen.</text>
+</svg>

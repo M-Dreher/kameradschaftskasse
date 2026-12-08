@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <title>Schematische Darstellung der Bereiche der Windows-App</title>
+  <rect width="1000" height="520" fill="#ffffff"/>
+  <rect x="20" y="20" width="960" height="480" rx="12" fill="#f4f5f7" stroke="#3a3f47" stroke-width="2"/>
+  <rect x="20" y="20" width="960" height="44" rx="12" fill="#d3242c"/>
+  <rect x="20" y="50" width="960" height="14" fill="#d3242c"/>
+  <text x="44" y="50" font-size="20" font-weight="700" fill="#fff">Kameradschaftskasse</text>
+  <rect x="20" y="64" width="220" height="436" fill="#ffffff" stroke="#3a3f47" stroke-width="1"/>
+  <g font-size="18" fill="#23272e">
+    <rect x="32" y="76" width="196" height="38" rx="19" fill="#fbe9ea"/>
+    <text x="52" y="101" font-weight="700">Übersicht</text>
+    <text x="52" y="145">Kassenbuch</text><text x="52" y="187">Belege</text><text x="52" y="229">Veranstaltungen</text>
+    <text x="52" y="271">Aufgaben</text><text x="52" y="313">Berichte</text><text x="52" y="355">Sync</text>
+    <text x="52" y="397">Einstellungen</text><text x="52" y="439">Info</text>
+  </g>
+  <g fill="#fff" stroke="#9aa0a8" stroke-width="2">
+    <rect x="270" y="90" width="320" height="150" rx="12"/>
+    <rect x="610" y="90" width="340" height="150" rx="12"/>
+    <rect x="270" y="260" width="680" height="220" rx="12"/>
+  </g>
+  <g font-size="19" font-weight="700" fill="#23272e">
+    <text x="290" y="122">Kassenstand</text><text x="630" y="122">Offene Aufgaben</text>
+    <text x="290" y="292">Umsatzsteuermeldungen</text>
+  </g>
+  <g font-size="16" fill="#4a505a">
+    <text x="290" y="150">Bestand aller Konten,</text><text x="290" y="172">Einnahmen und Ausgaben</text>
+    <text x="290" y="194">des laufenden Jahres</text>
+    <text x="630" y="150">Fällige Aufgaben und Hinweise</text><text x="630" y="172">der Kasse, z. B. Buchung ohne Beleg</text>
+    <text x="290" y="322">Welche Veranstaltung ist noch zu melden, bis wann</text>
+    <text x="290" y="344">und was bereits gemeldet wurde</text>
+  </g>
+  <text x="500" y="505" text-anchor="middle" font-size="14" fill="#6b717a">Schema zur Orientierung, keine Bildschirmaufnahme</text>
+</svg>

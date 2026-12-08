@@ -1,0 +1,93 @@
+<p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="520"></p>
+
+# Kameradschaftskasse
+
+Kassenbuch, Belege, Umsatzsteuermeldung und Jahresabschluss für die Kameradschaftskasse
+einer Freiwilligen Feuerwehr (Sondervermögen nach § 18 Feuerwehrgesetz Baden-Württemberg).
+
+- **Windows**: das Programm für den Kassier (Kassenbuch, Meldungen, Berichte).
+- **Android**: Begleiter fürs Handy. Damit erfasst du Belege, wirst an offene Aufgaben erinnert
+  und gleichst die Daten im WLAN mit dem Windows-PC ab.
+
+Die App ist **kostenlos**. Sie ist in meiner Freizeit entstanden und lebt von Spenden,
+siehe [Unterstützen](#unterstützen).
+
+## Download
+
+| Plattform | Bezugsquelle |
+|---|---|
+| Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z.exe` unter **[Releases](../../releases/latest)** |
+| Android | **Google Play**: im Play Store nach „Kameradschaftskasse“ suchen |
+
+## Installation unter Windows
+
+1. Lade `Kameradschaftskasse-Setup-x.y.z.exe` herunter und starte die Datei.
+2. Windows SmartScreen meldet eventuell „Der Computer wurde durch Windows geschützt“.
+   Klicke dann auf **Weitere Informationen** und anschließend auf **Trotzdem ausführen**.
+   Die Meldung erscheint, weil die Setup-Datei nicht kostenpflichtig zertifiziert ist.
+3. Folge dem Assistenten. Administratorrechte brauchst du dafür nicht.
+4. **Update:** Installiere einfach die neue Setup-Datei darüber. Deine Daten bleiben erhalten.
+
+Optional kannst du die Datei mit `SHA256SUMS-x.y.z.txt` prüfen:
+`Get-FileHash .\Kameradschaftskasse-Setup-x.y.z.exe`
+
+## Installation unter Android
+
+Installiere die App über Google Play. Updates kommen automatisch über den Play Store.
+
+## Dokumentation
+| Dokument | Markdown | HTML |
+|---|---|---|
+| Kurzübersicht | [KURZUEBERSICHT.md](KURZUEBERSICHT.md) | [KURZUEBERSICHT.html](KURZUEBERSICHT.html) |
+| Benutzerhandbuch | [BENUTZERHANDBUCH.md](BENUTZERHANDBUCH.md) | [BENUTZERHANDBUCH.html](BENUTZERHANDBUCH.html) |
+| Informationen für die Gemeinde | [GEMEINDE.md](GEMEINDE.md) | [GEMEINDE.html](GEMEINDE.html) |
+| Datenschutzerklärung | [DATENSCHUTZ.md](DATENSCHUTZ.md) | [DATENSCHUTZ.html](DATENSCHUTZ.html) |
+
+## Wünsche und Ideen
+
+Änderungswünsche oder Anfragen nach neuen Funktionen schickst du gern an
+[info.mdreher@gmx.de](mailto:info.mdreher@gmx.de). Ich versuche, sie nach Möglichkeit umzusetzen.
+
+## Unterstützen
+
+Die Kameradschaftskasse ist in meiner Freizeit entstanden, an vielen Abenden und Wochenenden.
+Sie soll Kassiererinnen und Kassierern die Arbeit leichter machen, damit mehr Zeit für die
+Kameradschaft bleibt.
+
+Mein großer Wunsch ist, dass die App **dauerhaft kostenlos** bleibt und trotzdem gut gepflegt
+wird: Anpassungen an neue Vorgaben und Formulare, Fehlerbehebungen, neue Versionen von Windows
+und Android. Das gelingt, wenn sich das Projekt über Spenden trägt.
+
+Wenn die App eurer Wehr hilft, freue ich mich sehr über eine Spende. Am meisten hilft eine
+regelmäßige Spende, zum Beispiel einmal im Jahr nach dem Jahresabschluss. Schon ein kleiner
+Betrag macht viel aus, wenn viele Wehren mitmachen.
+
+**Bankverbindung:** folgt in Kürze.
+
+Eine Spendenbescheinigung kann ich leider nicht ausstellen, da hinter dem Projekt kein
+gemeinnütziger Verein steht.
+
+Herzlichen Dank an alle, die das Projekt unterstützen!
+
+## Datenschutz
+
+Alle Daten bleiben auf deinen Geräten. Es gibt keinen Server, keine Cloud und kein Konto.
+Details: [Datenschutzerklärung](DATENSCHUTZ.md).
+
+## Copyright und Nutzung
+
+© 2026 Martin Dreher. Alle Rechte vorbehalten.
+
+- Feuerwehren, ihre Abteilungen und Kassierer dürfen die App kostenlos nutzen, auch auf mehreren Geräten.
+- Die unveränderte Installationsdatei darf kostenlos weitergegeben werden. Am besten verweist du auf diese Download-Seite.
+- Verkauf, Vermietung, Weitergabe gegen Entgelt sowie veränderte oder umbenannte Fassungen nur mit schriftlicher Erlaubnis.
+- Logo und Name „Kameradschaftskasse“ dürfen nicht für andere Produkte verwendet werden.
+- Verwendete Open-Source-Bibliotheken stehen unter ihren eigenen Lizenzen (in der App unter *Info*).
+
+## Haftungsausschluss
+
+Die Kameradschaftskasse wird kostenlos und ohne Gewähr bereitgestellt. Sie unterstützt dich bei der Kassenführung, ersetzt aber keine steuerliche, rechtliche oder buchhalterische Beratung und keine Prüfung durch die Gemeinde oder das Finanzamt.
+
+- Prüfe Buchungen, Berechnungen, Umsatzsteuermeldungen, Berichte und Exporte vor der Weitergabe selbst auf Richtigkeit und Vollständigkeit. Für den Inhalt der Kassenführung und der Meldungen sind der Kassier und die Feuerwehr bzw. die Gemeinde verantwortlich.
+- Die Datensicherung liegt bei dir. Alle Daten liegen nur auf deinen Geräten, es gibt keine Cloud-Kopie.
+- Der Entwickler haftet nicht für Schäden, die aus der Nutzung der App, aus Fehlern oder aus Datenverlust entstehen, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <title>Kassenjahr von der Planung bis zum Festschreiben</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3a3f47"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="300" fill="#ffffff"/>
+  <g stroke="#3a3f47" stroke-width="3" marker-end="url(#a)">
+    <path d="M240 140H290"/><path d="M500 140H550"/><path d="M760 140H810"/><path d="M970 140H1010"/>
+  </g>
+  <g stroke-width="2" stroke="#3a3f47" fill="#fff">
+    <rect x="30" y="80" width="210" height="120" rx="14"/>
+    <rect x="290" y="80" width="210" height="120" rx="14"/>
+    <rect x="550" y="80" width="210" height="120" rx="14"/>
+    <rect x="810" y="80" width="160" height="120" rx="14"/>
+    <rect x="1010" y="80" width="160" height="120" rx="14" fill="#fbe9ea" stroke="#d3242c"/>
+  </g>
+  <g font-size="20" font-weight="700" fill="#23272e" text-anchor="middle">
+    <text x="135" y="125">Wirtschaftsplan</text><text x="395" y="125">Laufendes Jahr</text>
+    <text x="655" y="125">Jahresabschluss</text><text x="890" y="125">Kassenprüfung</text>
+    <text x="1090" y="125">Festschreiben</text>
+  </g>
+  <g font-size="16" fill="#4a505a" text-anchor="middle">
+    <text x="135" y="152">Ansätze vor</text><text x="135" y="174">Jahresbeginn</text>
+    <text x="395" y="152">Buchen, Belege,</text><text x="395" y="174">Veranstaltungen, Meldungen</text>
+    <text x="655" y="152">Plan und Ist,</text><text x="655" y="174">Überschuss, Vermögen</text>
+    <text x="890" y="152">Protokoll</text><text x="890" y="174">als PDF</text>
+    <text x="1090" y="152">unveränderbar,</text><text x="1090" y="174">Prüfwert (SHA-256)</text>
+  </g>
+</svg>

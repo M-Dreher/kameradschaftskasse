@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informationen für die Gemeinde – Kameradschaftskasse</title>
+<style>
+:root { --rot:#d3242c; --text:#23272e; --grau:#f4f5f7; --rand:#d6d9de; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: var(--text);
+  line-height: 1.6; margin: 0; background: #fff; }
+header { background: var(--rot); color: #fff; padding: .6rem 1.5rem; }
+header a { color: #fff; text-decoration: none; margin-right: 1.2rem; font-weight: 600; }
+header a:hover { text-decoration: underline; }
+main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1.5rem 4rem; }
+h1 { border-bottom: 3px solid var(--rot); padding-bottom: .3rem; }
+h2 { margin-top: 2.2rem; border-bottom: 1px solid var(--rand); padding-bottom: .2rem; }
+h3 { margin-top: 1.6rem; }
+a { color: #a51b22; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+th, td { border: 1px solid var(--rand); padding: .45rem .7rem; text-align: left; vertical-align: top; }
+th { background: var(--grau); }
+code { background: var(--grau); padding: .1rem .3rem; border-radius: 4px; }
+pre { background: var(--grau); padding: .8rem 1rem; border-radius: 8px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 4px solid var(--rot); background: #fbe9ea; }
+hr { border: 0; border-top: 1px solid var(--rand); margin: 2rem 0; }
+footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1rem; }
+@media print { header, footer { display: none; } main { max-width: none; } }
+</style>
+</head>
+<body>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<main>
+<p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
+
+<h1 id="kameradschaftskasse-informationen-für-die-gemeinde">Kameradschaftskasse – Informationen für die Gemeinde</h1>
+<p>Diese Seite stellt das Programm „Kameradschaftskasse“ der Gemeindeverwaltung, dem Gemeinderat und den Feuerwehrabteilungen vor. Sie erklärt, was die App leistet, wie sie arbeitet und was sie für die Gemeinde bedeutet.</p>
+<h2 id="1-worum-es-geht">1. Worum es geht</h2>
+<p>Feuerwehren in Baden-Württemberg führen eine Kameradschaftskasse als Sondervermögen nach § 18 Feuerwehrgesetz. Seit die Gemeinden Umsatzsteuer auf öffentliche Feste der Kameradschaftskassen abführen müssen, kommen zur Kassenführung weitere Aufgaben hinzu: Belege sauber ablegen, Umsätze und Vorsteuer je Veranstaltung ermitteln, die Meldung fristgerecht an die Gemeinde schicken.</p>
+<p>Die Kameradschaftskasse unterstützt die Kassierer dabei mit einem Programm für Windows und Android. Sie wurde zuerst für die Freiwillige Feuerwehr Weiterdingen entwickelt (Gemeinde Hilzingen) und orientiert sich am Meldeformular der Gemeinde und an der Handreichung „Kameradschaftskassen“ des Landesfeuerwehrverbands Baden-Württemberg (2. Auflage, 2026).</p>
+<p><img alt="Ablauf von Beleg bis Umsatzsteuermeldung" src="images/ablauf.svg" /></p>
+<h2 id="2-was-die-gemeinde-davon-hat">2. Was die Gemeinde davon hat</h2>
+<table>
+<thead>
+<tr>
+<th>Nutzen</th>
+<th>Wie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Einheitliche, vollständige Meldungen</td>
+<td>Die Umsatzsteuermeldung entsteht als PDF im Aufbau des Gemeindeformulars, mit Einzelnachweis aller Buchungen der Veranstaltung.</td>
+</tr>
+<tr>
+<td>Weniger Rückfragen</td>
+<td>Umsätze 19 % und 7 %, Vorsteuer und Ergebnis werden einheitlich berechnet. Die Meldung ist rechnerisch geprüft.</td>
+</tr>
+<tr>
+<td>Belege lückenlos</td>
+<td>Keine Buchung ohne Beleg. Die App weist Buchungen ohne Beleg aus.</td>
+</tr>
+<tr>
+<td>Nachvollziehbarkeit</td>
+<td>Buchungen werden nie gelöscht, sondern storniert. Abgeschlossene Jahre sind unveränderbar und mit einem Prüfwert versehen.</td>
+</tr>
+<tr>
+<td>Fristen im Blick</td>
+<td>Die Meldefrist richtet sich nach dem Meldeturnus der Gemeinde. Die App erinnert an offene und überfällige Meldungen.</td>
+</tr>
+<tr>
+<td>Prüfbare Kasse</td>
+<td>Kassenbericht, Jahresabschluss, Wirtschaftsplan, Inventar und Kassenprüfprotokoll lassen sich als PDF ausgeben.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-so-funktioniert-die-umsatzsteuermeldung">3. So funktioniert die Umsatzsteuermeldung</h2>
+<ol>
+<li>Der Kassier ordnet jede Veranstaltung einer <strong>Art</strong> zu. Öffentliche Feste, Verkäufe und Sammlungen mit Entgelt gelten als umsatzsteuerpflichtig. Interne Veranstaltungen, Ausflüge und die Floriansstube nicht.</li>
+<li>Bei jeder Buchung einer pflichtigen Veranstaltung gibt er an, wie viel vom Betrag mit <strong>19 %</strong> (Getränke) und <strong>7 %</strong> (Speisen) besteuert wird. Der Rest, etwa Spenden oder Pfand, ist nicht steuerbar.</li>
+<li>Bei Ausgaben trägt er die <strong>Vorsteuer</strong> laut Rechnung ein. Die App weist darauf hin, dass über 250 € eine Rechnung mit ausgewiesener Steuer nötig ist.</li>
+<li>Die App berechnet für jede Veranstaltung:
+   - Umsätze 19 % und 7 %: netto, Mehrwertsteuer, brutto
+   - Vorsteuer 19 % und 7 %
+   - <strong>Steuerlast an die Gemeinde</strong> oder <strong>Steuererstattung</strong></li>
+<li>Sie erstellt das <strong>PDF der Meldung</strong> und eine <strong>fertige E-Mail</strong> an das Steueramt. Der Kassier sendet sie selbst aus seinem Postfach.</li>
+<li>Der Kassier markiert die Veranstaltung als gemeldet. Der Verlauf bleibt gespeichert.</li>
+</ol>
+<p><strong>Rechenweg:</strong> netto = brutto / (1 + Satz), kaufmännisch auf den Cent gerundet. Steuer = brutto − netto. Zwischenrundungen entfallen, damit keine Differenzen entstehen. Das entspricht der Rechnung im Excel-Formular der Gemeinde (netto × Satz). Die Handreichung des LFV rundet in einem Beispiel zwischendurch. Dadurch kann ein Ergebnis um wenige Cent abweichen.</p>
+<p><strong>Hinweis zur Helferverpflegung:</strong>
+- <strong>Kostenlos ausgegebene Verpflegung</strong> wird getrennt eingekauft und ohne Vorsteuer gebucht. Es gibt dann weder Vorsteuerabzug noch Besteuerung.
+- <strong>Eigenverzehr gegen Eigenanteil:</strong> Zahlen die Kameraden für ihren Verzehr am Fest einen Eigenanteil, wird dieser wie ein Verkauf an Gäste als Einnahme der Veranstaltung mit 19 % (Getränke) bzw. 7 % (Speisen) gebucht. Er erscheint damit in der Umsatzsteuermeldung, und die Vorsteuer aus dem gemeinsamen Einkauf bleibt abziehbar. Liegt der Eigenanteil deutlich unter dem Einkaufspreis, stimmt die Feuerwehr mit der Gemeinde ab, ob der Einkaufspreis als Mindestwert anzusetzen ist.</p>
+<h3 id="einstellungen-für-die-gemeinde">Einstellungen für die Gemeinde</h3>
+<p>Die Gemeinde muss nichts installieren. Der Kassier trägt in der App ein:</p>
+<ul>
+<li>E-Mail-Adresse des Steueramts</li>
+<li>Meldeturnus der Gemeinde (monatlich, vierteljährlich, jährlich), daraus ergibt sich die Meldefrist</li>
+<li>Anschrift für die Rücksendung und Kontaktdaten im Formular</li>
+<li>Bankverbindung der Gemeinde für die Steuerlast</li>
+</ul>
+<p>Für die Gemeinde Hilzingen gibt es eine Schaltfläche, die die Werte übernimmt. Andere Gemeinden tragen ihre Werte einmalig selbst ein.</p>
+<h2 id="4-was-die-kasse-sonst-noch-abbildet">4. Was die Kasse sonst noch abbildet</h2>
+<p><img alt="Kassenjahr" src="images/jahreslauf.svg" /></p>
+<ul>
+<li><strong>Kassenbuch</strong> mit mehreren Konten (z. B. Girokonto, Sparbuch, Barkasse), Kostenstellen und laufendem Kassenstand. Die Kostenstellen sind konfigurierbar, es gibt Vorlagen nach Weiterdingen und nach der LFV-Handreichung.</li>
+<li><strong>Belege</strong> per Scan, Foto oder Datei. Eigenbelege für Ausgaben ohne Quittung. E-Rechnungen (XRechnung, ZUGFeRD) werden angezeigt.</li>
+<li><strong>Vier-Augen-Prinzip:</strong> Bei Ausgaben wird festgehalten, wer sie angeordnet hat.</li>
+<li><strong>Wirtschaftsplan</strong> vor Jahresbeginn, im Jahresabschluss neben dem Ist.</li>
+<li><strong>Inventar</strong> der Kasse mit Zu- und Abgängen.</li>
+<li><strong>Kassenprüfung</strong> mit Protokoll als PDF.</li>
+<li><strong>Festschreiben</strong> des Wirtschaftsjahres nach der Prüfung (GoBD-orientiert): Ein SHA-256-Prüfwert verkettet Buchungen und Belege des Jahres mit dem Vorjahr. Spätere Änderungen fallen bei der Prüfung auf.</li>
+</ul>
+<h2 id="5-datenschutz-und-sicherheit">5. Datenschutz und Sicherheit</h2>
+<p><img alt="Datenfluss" src="images/datenfluss.svg" /></p>
+<ul>
+<li>Alle Daten bleiben <strong>lokal</strong> auf den Geräten des Kassiers. Es gibt keinen Server, keine Cloud, kein Benutzerkonto und kein Tracking.</li>
+<li>Der Entwickler und die Gemeinde erhalten <strong>keine</strong> Daten automatisch. Die Gemeinde bekommt nur die Meldung, die der Kassier selbst per E-Mail verschickt.</li>
+<li>Der Abgleich zwischen Handy und PC läuft <strong>verschlüsselt im lokalen WLAN</strong>, nur zwischen vorher gekoppelten Geräten.</li>
+<li>Einzige Verbindung ins Internet ist die Update-Prüfung der Windows-App bei GitHub. Sie lässt sich abschalten.</li>
+<li>Die Mitgliederliste kann freiwillig IBANs für die Erstattung von Auslagen enthalten. Die Kasse sollte den PC entsprechend schützen (Anmeldung, Festplattenverschlüsselung).</li>
+</ul>
+<p>Details: <a href="DATENSCHUTZ.html">Datenschutzerklärung</a>.</p>
+<h2 id="6-was-die-app-nicht-ersetzt">6. Was die App nicht ersetzt</h2>
+<ul>
+<li>Die App ersetzt <strong>keine steuerliche Beratung</strong> und keine Entscheidung der Gemeinde. Es gilt der <a href="#haftungsausschluss">Haftungsausschluss</a> am Ende dieses Dokuments. Wie die Kasse geführt und die Umsatzsteuer gemeldet wird, stimmt jede Feuerwehr mit ihrer Gemeinde ab.</li>
+<li>Die Meldung geht nicht automatisch an die Gemeinde. Der Kassier prüft sie und sendet sie selbst.</li>
+<li>Die App ist kein Buchhaltungs-System der Gemeinde und hat keine Schnittstelle dorthin. Die Gemeinde meldet weiterhin selbst an das Finanzamt.</li>
+<li>Spendenbescheinigungen stellt die Kasse nicht aus. Sponsoring ist nur mit Vertrag der Gemeinde möglich.</li>
+</ul>
+<h2 id="7-einführung-bei-der-feuerwehr">7. Einführung bei der Feuerwehr</h2>
+<table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th>Wer</th>
+<th>Was</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Gemeinde</td>
+<td>Meldeturnus, Empfängeradresse und Bankverbindung für die Steuerlast mitteilen</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Kassier</td>
+<td>App installieren, Einrichtungsassistent durchlaufen, Gemeindewerte eintragen</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kassier</td>
+<td>Anfangsbestände und Kostenstellen anlegen, Mitgliederliste einfügen</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kassier und Kommandant</td>
+<td>Wirtschaftsplan erfassen, Zustimmung der Gemeinde einholen</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Kassier</td>
+<td>Laufend buchen, Belege ablegen, nach öffentlichen Festen die Meldung versenden</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Kassenprüfer</td>
+<td>Kasse prüfen, Protokoll als PDF</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Kassier</td>
+<td>Jahr festschreiben</td>
+</tr>
+</tbody>
+</table>
+<h2 id="8-kosten-betrieb-und-verfügbarkeit">8. Kosten, Betrieb und Verfügbarkeit</h2>
+<ul>
+<li>Die App ist <strong>kostenlos</strong>, werbefrei und ohne Einschränkungen. Es gibt keine Lizenzgebühren für die Gemeinde.</li>
+<li>Das Projekt ist in der Freizeit entstanden. Es soll dauerhaft kostenlos bleiben und gepflegt werden, etwa bei neuen Vorgaben oder Formularen. Das gelingt, wenn es sich über freiwillige Spenden trägt, idealerweise über regelmäßige Spenden vieler Wehren. Näheres steht in der <a href="KURZUEBERSICHT.html#unterstützen">Kurzübersicht</a>.</li>
+<li><strong>Windows:</strong> Installationsdatei im öffentlichen GitHub-Repository unter <a href="../../releases/latest">Releases</a>. <strong>Android:</strong> Google Play.</li>
+<li>Der Quellcode ist nicht öffentlich. Veröffentlicht werden die Installationsdateien und diese Dokumente.</li>
+<li>Für den Betrieb braucht die Gemeinde keine IT. Die App läuft auf dem PC bzw. Handy des Kassiers.</li>
+</ul>
+<h2 id="9-ansprechpartner">9. Ansprechpartner</h2>
+<p>Martin Dreher, E-Mail: <a href="mailto:info.mdreher@gmx.de">info.mdreher@gmx.de</a></p>
+<p>Änderungswünsche und Anfragen nach neuen Funktionen nehme ich gern per E-Mail entgegen. Ich versuche, sie nach Möglichkeit umzusetzen. Das gilt auch für Anpassungen an das Meldeformular oder die Abläufe einer Gemeinde.</p>
+<h2 id="haftungsausschluss">Haftungsausschluss</h2>
+<p>Die Kameradschaftskasse wird kostenlos und ohne Gewähr bereitgestellt. Sie unterstützt dich bei der Kassenführung, ersetzt aber keine steuerliche, rechtliche oder buchhalterische Beratung und keine Prüfung durch die Gemeinde oder das Finanzamt.</p>
+<ul>
+<li>Prüfe Buchungen, Berechnungen, Umsatzsteuermeldungen, Berichte und Exporte vor der Weitergabe selbst auf Richtigkeit und Vollständigkeit. Für den Inhalt der Kassenführung und der Meldungen sind der Kassier und die Feuerwehr bzw. die Gemeinde verantwortlich.</li>
+<li>Die Datensicherung liegt bei dir. Alle Daten liegen nur auf deinen Geräten, es gibt keine Cloud-Kopie.</li>
+<li>Der Entwickler haftet nicht für Schäden, die aus der Nutzung der App, aus Fehlern oder aus Datenverlust entstehen, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.</li>
+</ul>
+</main>
+<footer>Kameradschaftskasse – kostenlos, lokal, ohne Cloud</footer>
+</body>
+</html>

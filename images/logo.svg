@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 560" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <!-- Logo mit Wortmarke (für README, Webseite, Ausdrucke) -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0262F"/>
+      <stop offset="1" stop-color="#A50E1B"/>
+    </linearGradient>
+    <linearGradient id="flameOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5A623"/>
+      <stop offset="1" stop-color="#C8102E"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#F28C28"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(24,24)">
+    <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+    <path d="M256 84 L398 134 V258 C398 348 334 410 256 440 C178 410 114 348 114 258 V134 Z" fill="#FFFFFF"/>
+    <path d="M256 150 C292 200 334 232 334 292 C334 338 299 372 256 372 C213 372 178 338 178 292 C178 256 197 232 218 211 C220 240 235 257 252 263 C243 223 243 187 256 150 Z" fill="url(#flameOuter)"/>
+    <path d="M256 252 C277 279 298 295 298 323 C298 348 279 366 256 366 C233 366 214 348 214 323 C214 302 227 288 239 278 C241 294 249 302 258 304 C252 286 250 270 256 252 Z" fill="url(#flameInner)"/>
+    <circle cx="372" cy="384" r="70" fill="#2B2F36" stroke="#FFFFFF" stroke-width="14"/>
+    <path d="M392 352 C384 346 375 343 366 343 C346 343 331 356 326 374 H316 V386 H324 C324 388 324 390 324 392 H316 V404 H326 C331 422 346 434 366 434 C375 434 384 431 392 425 L385 412 C380 416 373 419 366 419 C355 419 346 413 342 404 H368 V392 H339 C339 390 339 388 339 386 H372 V374 H342 C346 365 355 358 366 358 C373 358 380 361 385 365 Z" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(600,0)">
+    <text x="0" y="230" font-size="92" font-weight="800" fill="#2B2F36" letter-spacing="-1">Kameradschafts</text>
+    <text x="0" y="330" font-size="92" font-weight="800" fill="#C8102E" letter-spacing="-1">kasse</text>
+    <rect x="0" y="365" width="120" height="8" rx="4" fill="#C8102E"/>
+    <text x="0" y="420" font-size="34" font-weight="500" fill="#5A606B">Freiwillige Feuerwehr · Gemeinde</text>
+  </g>
+</svg>
