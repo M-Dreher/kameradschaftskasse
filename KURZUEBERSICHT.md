@@ -13,6 +13,27 @@ Kassenbuch, Belege, Umsatzsteuermeldung und Jahresabschluss für die Kameradscha
 
 ![Ablauf von Beleg bis Umsatzsteuermeldung](images/ablauf.svg)
 
+## So sieht es aus
+
+![Kassenbuch der Windows-App](images/windows/02_kassenbuch.png)
+
+*Das Kassenbuch: eine Spalte je Kostenstelle, das Symbol neben der Belegnummer zeigt, ob der Beleg vorliegt.*
+
+<table>
+<tr>
+<td width="50%"><img src="images/windows/04_veranstaltungen.png" alt="Veranstaltung mit Umsatzsteuer"></td>
+<td width="25%"><img src="images/android/01_aufgaben.png" alt="Aufgaben auf dem Handy"></td>
+<td width="25%"><img src="images/android/02_belege.png" alt="Belege auf dem Handy"></td>
+</tr>
+<tr>
+<td>Ein Fest mit Umsatzsteuer, Vorsteuer und Steuerlast an die Gemeinde</td>
+<td>Handy: offene Aufgaben</td>
+<td>Handy: Belege scannen</td>
+</tr>
+</table>
+
+Alle Bildschirme und Ausdrucke mit Erklärungen: [Rundgang in Bildern](BILDER.md). Die Beispieldaten sind erfunden.
+
 ## Was die App kann
 
 | Bereich | Funktion |
@@ -48,6 +69,7 @@ Kassenbuch, Belege, Umsatzsteuermeldung und Jahresabschluss für die Kameradscha
 
 ## Weiterlesen
 
+- [Rundgang in Bildern](BILDER.md) ([HTML](BILDER.html))
 - [Benutzerhandbuch](BENUTZERHANDBUCH.md) ([HTML](BENUTZERHANDBUCH.html))
 - [Informationen für die Gemeinde](GEMEINDE.md) ([HTML](GEMEINDE.html))
 - [Datenschutzerklärung](DATENSCHUTZ.md) ([HTML](DATENSCHUTZ.html))

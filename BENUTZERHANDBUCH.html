@@ -18,6 +18,9 @@ h2 { margin-top: 2.2rem; border-bottom: 1px solid var(--rand); padding-bottom: .
 h3 { margin-top: 1.6rem; }
 a { color: #a51b22; }
 img { max-width: 100%; height: auto; }
+main img[src*="images/windows/"], main img[src*="images/android/"], main img[src*="images/berichte/"] {
+  border: 1px solid var(--rand); border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+td img { display: block; }
 table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
 th, td { border: 1px solid var(--rand); padding: .45rem .7rem; text-align: left; vertical-align: top; }
 th { background: var(--grau); }
@@ -31,12 +34,12 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </style>
 </head>
 <body>
-<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="BILDER.html">Bilder</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
 <main>
 <p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
 
 <h1 id="kameradschaftskasse-benutzerhandbuch">Kameradschaftskasse – Benutzerhandbuch</h1>
-<p>Dieses Handbuch beschreibt die Windows-App (Hauptinstanz) und die Android-App (Begleiter). Eine kurze Einführung steht in der <a href="KURZUEBERSICHT.html">Kurzübersicht</a>.</p>
+<p>Dieses Handbuch beschreibt die Windows-App (Hauptinstanz) und die Android-App (Begleiter). Eine kurze Einführung steht in der <a href="KURZUEBERSICHT.html">Kurzübersicht</a>, alle Bildschirme und Ausdrucke zeigt der <a href="BILDER.html">Rundgang in Bildern</a>. Die Bilder in diesem Handbuch zeigen erfundene Beispieldaten.</p>
 <p><strong>Inhalt</strong></p>
 <ol>
 <li><a href="#1-grundidee">Grundidee</a></li>
@@ -87,6 +90,8 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <h2 id="4-die-oberfläche">4. Die Oberfläche</h2>
 <p>Links steht die Navigation. Die Windows-App hat diese Bereiche:</p>
 <p><img alt="Bereiche der Windows-App" src="images/navigation.svg" /></p>
+<p><img alt="Übersicht der Windows-App" src="images/windows/01_uebersicht.png" /></p>
+<p><em>Die Übersicht nach dem Start: links die Navigation, rechts Kassenstand je Konto, offene Aufgaben und Umsatzsteuermeldungen.</em></p>
 <table>
 <thead>
 <tr>
@@ -133,9 +138,14 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </tr>
 </tbody>
 </table>
-<p>Die Android-App zeigt nur <strong>Aufgaben</strong>, <strong>Belege</strong>, <strong>Sync</strong> und <strong>Info</strong>. Sie startet mit den Aufgaben.</p>
+<p>Die Android-App zeigt nur <strong>Aufgaben</strong>, <strong>Belege</strong>, <strong>Sync</strong> und <strong>Info</strong>. Sie startet mit den Aufgaben. Die Bereiche wählst du unten in der Leiste.</p>
+<p align="center"><img src="images/android/01_aufgaben.png" alt="Android-App mit Aufgaben" width="300"></p>
+
+<p><em>Die Android-App mit den offenen Aufgaben und der Navigationsleiste unten.</em></p>
 <h2 id="5-buchen-im-kassenbuch">5. Buchen im Kassenbuch</h2>
 <p>Das Kassenbuch zeigt das gewählte Jahr mit Anfangsbestand, den Buchungen, einer Spalte je Kostenstelle und dem laufenden Kassenstand. Oben wählst du das Jahr und bei Bedarf ein einzelnes Konto.</p>
+<p><img alt="Kassenbuch" src="images/windows/02_kassenbuch.png" /></p>
+<p><em>Oben die Summen des Jahres und die Zahl der Buchungen ohne Belegdatei. Neben der Belegnummer zeigt eine grüne Büroklammer einen zugeordneten Beleg, ein oranges Ausrufezeichen einen fehlenden. Über die drei Punkte am Zeilenanfang bearbeitest oder stornierst du eine Buchung.</em></p>
 <p><strong>Sortieren:</strong> Klicke auf eine Spaltenüberschrift (Datum, Bezeichnung, Beleg, Konto, eine Kostenstelle oder Kassenstand), um danach zu sortieren. Ein zweiter Klick dreht die Reihenfolge um. Beleg-Nummern werden als Zahlen sortiert (2 vor 10), „Buch“ und leere Felder stehen am Ende. Der Kassenstand jeder Zeile bleibt der zeitlich laufende Stand. Die Summenzeile steht immer unten. Mit einem Klick auf „Datum“ kommst du zur gewohnten zeitlichen Reihenfolge zurück.</p>
 <h3 id="neue-buchung">Neue Buchung</h3>
 <p>Klicke auf <strong>Buchung</strong>. Wähle die Art:</p>
@@ -193,6 +203,8 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </ul>
 <h2 id="6-belege">6. Belege</h2>
 <p>Unter <em>Belege</em> findest du alle Dokumente. Die Filter zeigen <em>Alle</em>, <em>Ohne Buchung</em> und <em>Zugeordnet</em>.</p>
+<p><img alt="Belege in der Windows-App" src="images/windows/03_belege.png" /></p>
+<p><em>Links die Belegliste, rechts der gewählte Beleg: Prüfergebnis, Angaben zum Beleg und darunter das Dokument. Das Kettensymbol in der Liste zeigt, dass der Beleg einer Buchung zugeordnet ist.</em></p>
 <h3 id="belege-erfassen">Belege erfassen</h3>
 <table>
 <thead>
@@ -225,6 +237,9 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </tr>
 </tbody>
 </table>
+<p align="center"><img src="images/android/02_belege.png" alt="Belege auf dem Handy" width="300"></p>
+
+<p><em>Auf dem Handy erfasst du Belege mit <strong>Scannen</strong>, dem Kamera-Symbol (Foto) oder der Büroklammer (Datei).</em></p>
 <p>Beim Erfassen wählst du oben, ob der Beleg zu einer <strong>Ausgabe</strong>, <strong>Einnahme</strong> oder <strong>Umbuchung</strong> gehört. Voreingestellt ist Ausgabe, weil die meisten Belege Rechnungen und Kassenbons sind. Einnahme-Belege sind zum Beispiel die Kassenabrechnung eines Festes oder die Quittung über eine Ausleihgebühr, Umbuchungen zum Beispiel Kontoauszüge. Danach gibst du Belegart, Beschreibung, Belegdatum und Bruttobetrag an. Die Texterkennung auf dem Android-Gerät schlägt Werte vor. Prüfe sie immer.</p>
 <p><strong>Speichern auf dem Handy:</strong> Öffnest du einen Beleg auf dem Handy, stehen unten drei Schaltflächen. <strong>Speichern</strong> sichert die Angaben und lässt den Beleg offen. <strong>Speichern &amp; Schließen</strong> sichert und kehrt zur Liste zurück. <strong>Schließen ohne Speichern</strong> verwirft die Änderungen erst nach einer Rückfrage.</p>
 <p><strong>Beglichen durch</strong> (nur bei Ausgaben): Hat jemand die Ausgabe aus eigener Tasche bezahlt, wähle seinen Namen. Die App legt unter <em>Aufgaben</em> eine Erstattung an, bei hinterlegter IBAN mit Betrag und IBAN zum Kopieren.</p>
@@ -248,6 +263,9 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <li>Entweder <strong>Ausgabe gleich buchen</strong> (dann Kostenstelle und Konto wählen) oder offen lassen. Dann entsteht eine Aufgabe „Eigenbeleg auszahlen“.</li>
 <li><strong>Erstellen</strong> legt das PDF zum Drucken und Unterschreiben ab.</li>
 </ol>
+<p align="center"><img src="images/berichte/eigenbeleg.png" alt="Eigenbeleg als PDF" width="420"></p>
+
+<p><em>Ein Eigenbeleg mit zwei Positionen, Begründung und Feldern für die Unterschriften.</em></p>
 <h3 id="e-rechnungen">E-Rechnungen</h3>
 <p>XRechnung- und ZUGFeRD-Rechnungen kannst du importieren und im Programm ansehen. Die App zeigt die Rechnungsdaten lesbar an und erzeugt daraus eine PDF-Ansicht.</p>
 <h2 id="7-veranstaltungen-und-umsatzsteuer">7. Veranstaltungen und Umsatzsteuer</h2>
@@ -300,13 +318,27 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </table>
 <p>Du kannst den Vorschlag je Veranstaltung ändern.</p>
 <h3 id="meldung-erstellen-und-versenden">Meldung erstellen und versenden</h3>
+<p><img alt="Veranstaltung mit Umsatzsteuer" src="images/windows/04_veranstaltungen.png" /></p>
+<p><em>Ein Sommerfest: oben Einnahmen, Ausgaben und Ergebnis, darunter die Umsatzsteuer wie im Gemeindeformular und die Buchungen des Festes mit ihren Steueranteilen.</em></p>
 <ol>
 <li>Öffne die Veranstaltung. Die App zeigt Einnahmen, Ausgaben, Ergebnis und die Umsatzsteuer.</li>
 <li>Die Berechnung folgt dem Formular der Gemeinde: Umsätze 19 % (Getränke) und 7 % (Speisen) mit netto, MwSt und brutto, dazu Vorsteuer 19 % und 7 %. Das Ergebnis ist <strong>Steuerlast an Gemeinde</strong> oder <strong>Steuererstattung</strong>.</li>
+<li><strong>Buchungen abschließen:</strong> Sind alle Buchungen des Festes erfasst, klicke auf <strong>Buchungen abschließen</strong>. Solange du das nicht getan hast, trägt die Meldung auf beiden Seiten das Wasserzeichen <strong>ENTWURF</strong> („Buchungen noch nicht abgeschlossen“). So geht kein unfertiger Stand versehentlich an die Gemeinde. Fehlt doch noch eine Buchung, nimmst du den Abschluss mit <strong>Abschluss zurücknehmen</strong> zurück. Ist die Meldung schon als gemeldet markiert, gelten die Buchungen als abgeschlossen.</li>
 <li><strong>Meldung als PDF</strong> erzeugt das Formular mit Einzelnachweis. Das PDF wird unter <em>Belege</em> abgelegt.</li>
 <li><strong>E-Mail an Gemeinde vorbereiten</strong> öffnet dein Mailprogramm mit Empfänger, Betreff, Anschreiben und PDF-Anhang. <strong>Du sendest die E-Mail selbst ab.</strong> Kann dein Programm keinen Anhang übernehmen (z. B. Webmail), öffnet sich eine Nachricht mit Text, und der Explorer markiert das PDF zum Anhängen.</li>
 <li><strong>Als gemeldet markieren</strong> setzt den Status. Der Verlauf je Veranstaltung bleibt erhalten. <strong>Meldestatus zurücksetzen</strong> macht das rückgängig.</li>
 </ol>
+<table>
+<tr>
+<td width="50%"><img src="images/berichte/ust_meldung_1.png" alt="Umsatzsteuermeldung, Seite 1"></td>
+<td width="50%"><img src="images/berichte/ust_meldung_2.png" alt="Umsatzsteuermeldung, Seite 2"></td>
+</tr>
+<tr>
+<td>Seite 1: das Meldeformular mit Umsätzen, Vorsteuer und Steuerlast</td>
+<td>Seite 2: der Einzelnachweis aller Buchungen des Festes</td>
+</tr>
+</table>
+
 <h3 id="eigenverzehr-der-kameraden">Eigenverzehr der Kameraden</h3>
 <p>Was die Kameraden am Fest essen und trinken, kann auf zwei Arten abgerechnet werden.</p>
 <table>
@@ -338,6 +370,10 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <li><strong>Hinweise der Kasse</strong>, die die App selbst erzeugt: Umsatzsteuermeldung überfällig oder bald fällig, Buchungen ohne Beleg, Belege ohne Buchung.</li>
 </ul>
 <p>Hat die Person eine IBAN hinterlegt, kannst du sie per <strong>IBAN kopieren</strong> für die Überweisung übernehmen. Erledigte Aufgaben stehen im Reiter <em>Erledigt</em>.</p>
+<p><img alt="Aufgaben in der Windows-App" src="images/windows/05_aufgaben.png" /></p>
+<p><em>Oben die Hinweise der Kasse, darunter die offenen Aufgaben. Das Kästchen links hakt eine Aufgabe ab, die drei Punkte rechts öffnen weitere Aktionen.</em></p>
+<p><img alt="Startdialog mit offenen Aufgaben" src="images/windows/08_start_erinnerung.png" /></p>
+<p><em>So erinnert die Windows-App beim Start an offene Aufgaben und Hinweise.</em></p>
 <p><strong>Erinnerungen:</strong> Windows zeigt offene Aufgaben beim Start und nach jedem Sync. Android zeigt sie in der App und als Benachrichtigung um 9 Uhr am Fälligkeitstag. Dafür musst du Benachrichtigungen erlauben.</p>
 <h2 id="9-mitglieder">9. Mitglieder</h2>
 <p>Unter <em>Einstellungen → Mitglieder</em> pflegst du die Namensliste. Die Namen werden als Vorschläge bei „Person“ und „Empfänger“ angeboten.</p>
@@ -360,6 +396,9 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <li>Am Handy: <em>Sync</em> → <strong>Mit PC koppeln</strong> → <strong>QR-Code fotografieren</strong>. Alternativ <strong>Code eintippen</strong> (Format XXXX-XXXX-XXXX-XXXX).</li>
 <li>Der PC meldet „Gekoppelt“.</li>
 </ol>
+<p align="center"><img src="images/android/03_sync.png" alt="Sync-Seite auf dem Handy vor dem Koppeln" width="300"></p>
+
+<p><em>Die Sync-Seite auf dem Handy, solange es noch nicht gekoppelt ist.</em></p>
 <h3 id="abgleichen">Abgleichen</h3>
 <ol>
 <li>Am Handy <em>Sync</em> öffnen. Die Seite zeigt <strong>Bereit zum Abgleich</strong> und muss geöffnet bleiben.</li>
@@ -371,10 +410,26 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p><img alt="Kassenjahr" src="images/jahreslauf.svg" /></p>
 <h3 id="jahresabschluss">Jahresabschluss</h3>
 <p>Zeigt den Kassenbericht: Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, Endbestand, Überschuss oder Fehlbetrag. Ist ein Wirtschaftsplan hinterlegt, stehen Plan und Ist nebeneinander. Die App prüft rechnerisch, ob die Summen aufgehen. Über <strong>PDF</strong> druckst du den Bericht.</p>
+<p><img alt="Jahresabschluss in der App" src="images/windows/06_berichte.png" /></p>
+<p><em>Der Reiter Jahresabschluss: Bestände, Konten und die Zeile „Rechnerische Probe stimmt“, darunter Einnahmen und Ausgaben je Kostenstelle.</em></p>
+<p align="center"><img src="images/berichte/jahresabschluss.png" alt="Jahresabschluss als PDF" width="520"></p>
+
+<p><em>Der Kassenbericht als PDF mit Plan und Ist und den Sachspenden als eigenem Abschnitt.</em></p>
 <h3 id="wirtschaftsplan">Wirtschaftsplan</h3>
-<p>Trage Ansätze für Einnahmen und Ausgaben je Kostenstelle ein. Die Ist-Werte des Vorjahres sind als Vorschlag abrufbar. Die App zeigt den geplanten Überschuss oder Fehlbetrag. Der Plan wird vor Jahresbeginn vom Feuerwehrausschuss aufgestellt und soll ausgeglichen sein. Auch als PDF.</p>
+<p>Trage Ansätze für Einnahmen und Ausgaben je Kostenstelle ein. Die Ist-Werte des Vorjahres sind als Vorschlag abrufbar. Der Plan wird vor Jahresbeginn vom Feuerwehrausschuss aufgestellt und ist immer <strong>ausgeglichen</strong>: Die Summe der Einnahmen ist gleich der Summe der Ausgaben. Den Ausgleich übernimmt die App. Du trägst nur die übrigen Ansätze ein. Die Zeilen <strong>Rücklagenentnahme</strong> (bei den Einnahmen) und <strong>Rücklagenzuführung</strong> (bei den Ausgaben) berechnet die App selbst und kennzeichnet sie mit „(automatisch)“:
+- Übersteigen die Ausgaben die Einnahmen, deckt die <strong>Rücklagenentnahme</strong> den Fehlbetrag.
+- Übersteigen die Einnahmen die Ausgaben, geht der Überschuss als <strong>Rücklagenzuführung</strong> in die Rücklage.</p>
+<p>Beide Zeilen ändern sich beim Tippen mit und werden beim Speichern übernommen. Der Plan hat daher keinen Überschuss und keinen Fehlbetrag mehr. Gibt es in deiner Kasse keine Kostenstellen mit „Rücklagenentnahme“ und „Rücklagenzuführung“ im Namen, weist die App darauf hin und gleicht den Plan nicht aus. Auch als PDF.</p>
+<p><img alt="Wirtschaftsplan in der App" src="images/windows/09_wirtschaftsplan.png" /></p>
+<p><em>Je Kostenstelle ein Ansatz, daneben das Ist zum Vergleich. Die Zeilen „(automatisch)“ gleichen den Plan aus, beide Summen sind gleich.</em></p>
+<p align="center"><img src="images/berichte/wirtschaftsplan.png" alt="Wirtschaftsplan als PDF" width="520"></p>
+
+<p><em>Der Wirtschaftsplan für das Folgejahr als PDF mit dem Ist des Vorjahres.</em></p>
 <h3 id="inventar">Inventar</h3>
 <p>Erfasse Gegenstände mit Bezeichnung, Anzahl, Wert, Standort, Anschaffungsdatum und Bemerkung, z. B. Zelt, Biertischgarnituren, Kühlschrank, Grill. Abgänge (verkauft, defekt) trägst du mit Datum und Grund ein. Die Liste gibt es als PDF.</p>
+<p align="center"><img src="images/berichte/inventar.png" alt="Inventarverzeichnis als PDF" width="520"></p>
+
+<p><em>Das Inventarverzeichnis zum Stichtag mit Gesamtwert.</em></p>
 <h3 id="sachspenden">Sachspenden</h3>
 <p>Sachspenden sind kein Geld und gehören deshalb <strong>nicht ins Kassenbuch</strong>. Beispiele sind Kuchen fürs Fest, Preise für die Tombola oder ein gespendeter Grill. Du hältst sie hier nachrichtlich fest.</p>
 <ul>
@@ -384,8 +439,22 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <li><strong>Für die Generalversammlung:</strong> <strong>PDF</strong> erzeugt die Liste „Sachspenden <Jahr>“ mit Summe zum Vorlesen. Im <strong>Jahresabschluss-PDF</strong> stehen die Sachspenden außerdem in einem eigenen Abschnitt „Sachspenden (nachrichtlich, nicht im Kassenbestand)“.</li>
 <li>Nach dem Festschreiben sind die Sachspenden des Jahres gesperrt.</li>
 </ul>
+<p align="center"><img src="images/berichte/sachspenden.png" alt="Sachspenden als PDF" width="520"></p>
+
+<p><em>Die Liste der Sachspenden zum Vorlesen bei der Generalversammlung.</em></p>
 <h3 id="kassenprüfung">Kassenprüfung</h3>
 <p>Die zwei Kassenprüfer prüfen mindestens einmal jährlich vor der Hauptversammlung. Mit <strong>Prüfung erfassen</strong> trägst du Datum, <strong>1. und 2. Kassenprüfer</strong> (beide Pflicht, Vorschläge aus der Mitgliederliste), Soll- und Ist-Bestand je Konto, Prüfpunkte und gegebenenfalls Beanstandungen ein. Das Protokoll entsteht als PDF.</p>
+<table>
+<tr>
+<td width="55%"><img src="images/windows/10_kassenpruefung.png" alt="Kassenprüfung in der App"></td>
+<td width="45%"><img src="images/berichte/kassenpruefung.png" alt="Kassenprüfungsprotokoll als PDF"></td>
+</tr>
+<tr>
+<td>Die erfassten Prüfungen im Reiter Kassenprüfung</td>
+<td>Das Protokoll mit Soll und Ist je Konto und den geprüften Punkten</td>
+</tr>
+</table>
+
 <h3 id="festschreiben">Festschreiben</h3>
 <p>Nach Kassenprüfung und Entlastung schreibst du das Jahr fest. Danach können Buchungen dieses Jahres weder angelegt noch geändert werden, auch ihre Belegzuordnungen sind gesperrt. Fehler korrigierst du im laufenden Jahr per Storno.</p>
 <p>Ein Prüfwert (SHA-256) verkettet alle Buchungen und Belege des Jahres mit dem Vorjahr. <strong>Unveränderbarkeit prüfen</strong> zeigt, ob alles unverändert ist.</p>
@@ -431,6 +500,8 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </tr>
 </tbody>
 </table>
+<p><img alt="Einstellungen" src="images/windows/07_einstellungen.png" /></p>
+<p><em>Oben die Angaben zur Kasse, darunter die Konten mit Kontonummer, Anfangsbestand und aktuellem Stand sowie die Kostenstellen.</em></p>
 <h3 id="datenordner-windows">Datenordner (Windows)</h3>
 <p>Im Datenordner liegen Kassenbuch und Belege. Unter <em>Einstellungen → Programm → Datenordner</em> siehst du den Pfad.</p>
 <ul>

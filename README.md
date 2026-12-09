@@ -12,6 +12,24 @@ einer Freiwilligen Feuerwehr (Sondervermögen nach § 18 Feuerwehrgesetz Baden-W
 Die App ist **kostenlos**. Sie ist in meiner Freizeit entstanden und lebt von Spenden,
 siehe [Unterstützen](#unterstützen).
 
+![Übersicht der Windows-App mit Kassenstand und offenen Aufgaben](images/windows/01_uebersicht.png)
+
+*Die Windows-App: Kassenstand aller Konten, offene Aufgaben und Umsatzsteuermeldungen auf einen Blick
+(Beispieldaten). Mehr Bilder und alle Ausdrucke zeigt der [Rundgang in Bildern](BILDER.md).*
+
+<table>
+<tr>
+<td width="33%"><img src="images/windows/04_veranstaltungen.png" alt="Veranstaltung mit Umsatzsteuer"></td>
+<td width="33%"><img src="images/berichte/ust_meldung_1.png" alt="Umsatzsteuermeldung als PDF"></td>
+<td width="33%"><img src="images/android/02_belege.png" alt="Belege auf dem Handy"></td>
+</tr>
+<tr>
+<td>Umsatzsteuer je Fest, berechnet wie im Formular der Gemeinde</td>
+<td>Die fertige Meldung als PDF für das Steueramt</td>
+<td>Belege mit dem Handy scannen und an den PC übertragen</td>
+</tr>
+</table>
+
 ## Download
 
 | Plattform | Bezugsquelle |
@@ -45,6 +63,7 @@ installierst du die App über Google Play. Updates kommen automatisch über den 
 | Dokument | Markdown | HTML |
 |---|---|---|
 | Kurzübersicht | [KURZUEBERSICHT.md](KURZUEBERSICHT.md) | [KURZUEBERSICHT.html](KURZUEBERSICHT.html) |
+| Rundgang in Bildern (App und Ausdrucke) | [BILDER.md](BILDER.md) | [BILDER.html](BILDER.html) |
 | Benutzerhandbuch | [BENUTZERHANDBUCH.md](BENUTZERHANDBUCH.md) | [BENUTZERHANDBUCH.html](BENUTZERHANDBUCH.html) |
 | Informationen für die Gemeinde | [GEMEINDE.md](GEMEINDE.md) | [GEMEINDE.html](GEMEINDE.html) |
 | Datenschutzerklärung | [DATENSCHUTZ.md](DATENSCHUTZ.md) | [DATENSCHUTZ.html](DATENSCHUTZ.html) |

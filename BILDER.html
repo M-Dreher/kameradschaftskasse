@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rundgang in Bildern – Kameradschaftskasse</title>
+<style>
+:root { --rot:#d3242c; --text:#23272e; --grau:#f4f5f7; --rand:#d6d9de; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: var(--text);
+  line-height: 1.6; margin: 0; background: #fff; }
+header { background: var(--rot); color: #fff; padding: .6rem 1.5rem; }
+header a { color: #fff; text-decoration: none; margin-right: 1.2rem; font-weight: 600; }
+header a:hover { text-decoration: underline; }
+main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1.5rem 4rem; }
+h1 { border-bottom: 3px solid var(--rot); padding-bottom: .3rem; }
+h2 { margin-top: 2.2rem; border-bottom: 1px solid var(--rand); padding-bottom: .2rem; }
+h3 { margin-top: 1.6rem; }
+a { color: #a51b22; }
+img { max-width: 100%; height: auto; }
+main img[src*="images/windows/"], main img[src*="images/android/"], main img[src*="images/berichte/"] {
+  border: 1px solid var(--rand); border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+td img { display: block; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+th, td { border: 1px solid var(--rand); padding: .45rem .7rem; text-align: left; vertical-align: top; }
+th { background: var(--grau); }
+code { background: var(--grau); padding: .1rem .3rem; border-radius: 4px; }
+pre { background: var(--grau); padding: .8rem 1rem; border-radius: 8px; overflow-x: auto; }
+pre code { padding: 0; background: none; }
+blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 4px solid var(--rot); background: #fbe9ea; }
+hr { border: 0; border-top: 1px solid var(--rand); margin: 2rem 0; }
+footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1rem; }
+@media print { header, footer { display: none; } main { max-width: none; } }
+</style>
+</head>
+<body>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="BILDER.html">Bilder</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<main>
+<p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
+
+<h1 id="kameradschaftskasse-rundgang-in-bildern">Kameradschaftskasse – Rundgang in Bildern</h1>
+<p>Diese Seite zeigt die App und ihre Ausdrucke an einem Beispiel. Alle Namen, Beträge und Kontostände sind <strong>erfunden</strong>: die „Freiwillige Feuerwehr Musterstadt, Abteilung Oberdorf“ gibt es nicht.</p>
+<p><strong>Inhalt</strong></p>
+<ol>
+<li><a href="#1-windows-app">Windows-App</a></li>
+<li><a href="#2-android-app">Android-App</a></li>
+<li><a href="#3-ausdrucke-und-berichte">Ausdrucke und Berichte</a></li>
+</ol>
+<hr />
+<h2 id="1-windows-app">1. Windows-App</h2>
+<p>Am Windows-PC führt der Kassier die Kasse: Kassenbuch, Belege, Meldungen und Berichte.</p>
+<h3 id="begrüßung-mit-offenen-aufgaben">Begrüßung mit offenen Aufgaben</h3>
+<p><img alt="Startdialog mit offenen Aufgaben" src="images/windows/08_start_erinnerung.png" /></p>
+<p>Beim Start zeigt die App, was noch zu tun ist: offene Auslagen, überfällige Meldungen und Buchungen ohne Beleg. <strong>Zu den Aufgaben</strong> springt direkt in die Liste, <strong>Später</strong> schließt den Hinweis.</p>
+<h3 id="übersicht">Übersicht</h3>
+<p><img alt="Übersicht" src="images/windows/01_uebersicht.png" /></p>
+<p>Die Startseite zeigt den Kassenstand mit allen Konten, die offenen Aufgaben und offene Umsatzsteuermeldungen. Gibt es eine neue Version, erscheint hier auch ein Hinweis zum Herunterladen.</p>
+<h3 id="kassenbuch">Kassenbuch</h3>
+<p><img alt="Kassenbuch" src="images/windows/02_kassenbuch.png" /></p>
+<p>Oben stehen Anfangsbestand, Einnahmen, Ausgaben, Kassenstand und die Zahl der Buchungen ohne Belegdatei. Jede Kostenstelle hat eine eigene Spalte. Das Symbol neben der Belegnummer zeigt, ob eine Belegdatei zugeordnet ist (grüne Büroklammer) oder fehlt (oranges Ausrufezeichen). Neue Buchungen legst du rechts unten mit <strong>Buchung</strong> an.</p>
+<h3 id="belege">Belege</h3>
+<p><img alt="Belege mit geöffnetem Beleg" src="images/windows/03_belege.png" /></p>
+<p>Links stehen alle Belege, rechts der gewählte Beleg mit seinen Angaben und dem Dokument. Die grüne Meldung „Datei unverändert“ bestätigt über die Prüfsumme, dass die Datei seit dem Ablegen nicht verändert wurde. <strong>Kassenbucheintrag erstellen</strong> legt aus dem Beleg eine Buchung an.</p>
+<h3 id="veranstaltung-mit-umsatzsteuer">Veranstaltung mit Umsatzsteuer</h3>
+<p><img alt="Veranstaltung Sommerfest" src="images/windows/04_veranstaltungen.png" /></p>
+<p>Für jedes Fest berechnet die App Einnahmen, Ausgaben und Ergebnis. Die Tabelle <strong>Umsatzsteuer</strong> folgt dem Formular der Gemeinde: Umsätze 19 % und 7 %, Vorsteuer und die Steuerlast an die Gemeinde. Darunter stehen alle Buchungen des Festes mit ihren Steueranteilen. <strong>Meldung als PDF</strong> und <strong>E-Mail an Gemeinde vorbereiten</strong> erstellen die Meldung.</p>
+<h3 id="aufgaben">Aufgaben</h3>
+<p><img alt="Aufgaben" src="images/windows/05_aufgaben.png" /></p>
+<p>Oben stehen die Hinweise, die die App selbst erzeugt, darunter die offenen Aufgaben, etwa die Erstattung von Auslagen. Abgehakte Aufgaben wandern nach <strong>Erledigt</strong>.</p>
+<h3 id="berichte-jahresabschluss">Berichte: Jahresabschluss</h3>
+<p><img alt="Jahresabschluss" src="images/windows/06_berichte.png" /></p>
+<p>Der Jahresabschluss zeigt Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, den Endbestand je Konto und das Ergebnis der rechnerischen Probe. Über <strong>PDF</strong> entsteht der Kassenbericht, über <strong>Prüfungsunterlagen (ZIP)</strong> ein Paket mit Kassenbuch, Bericht und allen Belegen für die Kassenprüfer.</p>
+<h3 id="berichte-wirtschaftsplan">Berichte: Wirtschaftsplan</h3>
+<p><img alt="Wirtschaftsplan" src="images/windows/09_wirtschaftsplan.png" /></p>
+<p>Je Kostenstelle trägst du den Ansatz für das Jahr ein. <strong>Ist als Vorschlag</strong> übernimmt die Werte des Vorjahres. Rücklagenentnahme und Rücklagenzuführung berechnet die App selbst (Zeilen mit „(automatisch)“), sodass die Summe der Einnahmen immer der Summe der Ausgaben entspricht. Der Plan erscheint später im Jahresabschluss neben dem Ist.</p>
+<h3 id="berichte-kassenprüfung">Berichte: Kassenprüfung</h3>
+<p><img alt="Kassenprüfung" src="images/windows/10_kassenpruefung.png" /></p>
+<p>Die beiden Kassenprüfer erfassen hier ihre Prüfung. Daraus entsteht das Prüfprotokoll als PDF.</p>
+<h3 id="einstellungen">Einstellungen</h3>
+<p><img alt="Einstellungen" src="images/windows/07_einstellungen.png" /></p>
+<p>Hier pflegst du die Angaben zur Kasse, die Konten mit Anfangsbestand und die Kostenstellen. Weiter unten folgen Mitglieder, Gemeinde, Programm und Datensicherung.</p>
+<hr />
+<h2 id="2-android-app">2. Android-App</h2>
+<p>Das Handy ist der Begleiter für unterwegs. Es zeigt nur Aufgaben, Belege, Sync und Info, aber kein Kassenbuch.</p>
+<table>
+<tr>
+<td width="50%"><img src="images/android/01_aufgaben.png" alt="Aufgaben auf dem Handy"></td>
+<td width="50%"><img src="images/android/02_belege.png" alt="Belege auf dem Handy"></td>
+</tr>
+<tr>
+<td><b>Aufgaben:</b> offene Posten mit Betrag und Fälligkeit. Am Fälligkeitstag kommt um 9 Uhr eine Benachrichtigung.</td>
+<td><b>Belege:</b> mit <b>Scannen</b>, Kamera oder Büroklammer erfasst du neue Belege. Sie gehen beim nächsten Sync an den PC.</td>
+</tr>
+<tr>
+<td><img src="images/android/03_sync.png" alt="Sync auf dem Handy"></td>
+<td><img src="images/android/04_info.png" alt="Info auf dem Handy"></td>
+</tr>
+<tr>
+<td><b>Sync:</b> einmal per QR-Code mit dem PC koppeln, danach im WLAN abgleichen.</td>
+<td><b>Info:</b> Version, Projektseite, Datenschutz und Haftungsausschluss.</td>
+</tr>
+</table>
+
+<hr />
+<h2 id="3-ausdrucke-und-berichte">3. Ausdrucke und Berichte</h2>
+<p>Alle Ausdrucke entstehen als PDF im Format A4 und lassen sich drucken, ablegen oder per E-Mail weitergeben.</p>
+<h3 id="umsatzsteuermeldung-an-die-gemeinde">Umsatzsteuermeldung an die Gemeinde</h3>
+<table>
+<tr>
+<td width="50%"><img src="images/berichte/ust_meldung_1.png" alt="Umsatzsteuermeldung, Seite 1"></td>
+<td width="50%"><img src="images/berichte/ust_meldung_2.png" alt="Umsatzsteuermeldung, Seite 2"></td>
+</tr>
+</table>
+
+<p><strong>Seite 1</strong> ist das Meldeformular: Veranstaltung, Umsätze 19 % und 7 %, Vorsteuer und die Steuerlast mit der Bankverbindung der Gemeinde. <strong>Seite 2</strong> ist der Einzelnachweis mit allen Buchungen der Veranstaltung. Die App legt das PDF unter <em>Belege</em> ab und bereitet die E-Mail an das Steueramt vor.</p>
+<p><strong>Solange die Buchungen des Festes nicht abgeschlossen sind</strong>, trägt die Meldung auf beiden Seiten das Wasserzeichen „ENTWURF“. Mit <strong>Buchungen abschließen</strong> in der Veranstaltung verschwindet es.</p>
+<p align="center"><img src="images/berichte/ust_meldung_entwurf.png" alt="Umsatzsteuermeldung als Entwurf mit Wasserzeichen" width="420"></p>
+
+<p><em>Dieselbe Meldung als Entwurf: Das Wasserzeichen verhindert, dass ein unfertiger Stand versehentlich an die Gemeinde geht.</em></p>
+<h3 id="jahresabschluss-kassenbericht">Jahresabschluss (Kassenbericht)</h3>
+<p><img alt="Jahresabschluss als PDF" src="images/berichte/jahresabschluss.png" /></p>
+<p>Der Kassenbericht für den Feuerwehrausschuss und die Hauptversammlung: Bestände am Anfang und Ende, Einnahmen und Ausgaben je Kostenstelle mit Plan und Ist, die Kontostände und die Sachspenden als eigener Abschnitt. Solange das Jahr nicht festgeschrieben ist, trägt der Bericht das Wasserzeichen „ENTWURF“.</p>
+<h3 id="wirtschaftsplan">Wirtschaftsplan</h3>
+<p><img alt="Wirtschaftsplan als PDF" src="images/berichte/wirtschaftsplan.png" /></p>
+<p>Der Plan für das neue Jahr mit dem Ist des Vorjahres zum Vergleich. Der Plan ist ausgeglichen: Die Summe der Einnahmen entspricht der Summe der Ausgaben. Den Unterschied gleicht die Rücklagenzuführung (oder bei einem Fehlbetrag die Rücklagenentnahme) automatisch aus.</p>
+<h3 id="kassenprüfungsprotokoll">Kassenprüfungsprotokoll</h3>
+<p><img alt="Kassenprüfungsprotokoll" src="images/berichte/kassenpruefung.png" /></p>
+<p>Soll- und Ist-Bestand je Konto, die geprüften Punkte und das Ergebnis, mit Unterschriftsfeldern für beide Kassenprüfer.</p>
+<h3 id="eigenbeleg">Eigenbeleg</h3>
+<p><img alt="Eigenbeleg" src="images/berichte/eigenbeleg.png" /></p>
+<p>Für Ausgaben ohne Quittung, etwa Gutscheine oder Trinkgeld: Positionen mit Zweck und Empfänger, Begründung und Unterschriftsfelder.</p>
+<h3 id="inventarverzeichnis">Inventarverzeichnis</h3>
+<p><img alt="Inventarverzeichnis" src="images/berichte/inventar.png" /></p>
+<p>Alle Gegenstände der Kasse mit Anzahl, Anschaffung, Standort und Wert zum Stichtag.</p>
+<h3 id="sachspenden">Sachspenden</h3>
+<p><img alt="Sachspenden" src="images/berichte/sachspenden.png" /></p>
+<p>Die Liste der Sachspenden des Jahres mit Summe, zum Vorlesen bei der Hauptversammlung. Sachspenden stehen nicht im Kassenbuch.</p>
+<hr />
+<p>Weiterlesen: <a href="KURZUEBERSICHT.html">Kurzübersicht</a> · <a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a> · <a href="GEMEINDE.html">Informationen für die Gemeinde</a></p>
+</main>
+<footer>Kameradschaftskasse – kostenlos, lokal, ohne Cloud</footer>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 # Kameradschaftskasse – Benutzerhandbuch
 
-Dieses Handbuch beschreibt die Windows-App (Hauptinstanz) und die Android-App (Begleiter). Eine kurze Einführung steht in der [Kurzübersicht](KURZUEBERSICHT.md).
+Dieses Handbuch beschreibt die Windows-App (Hauptinstanz) und die Android-App (Begleiter). Eine kurze Einführung steht in der [Kurzübersicht](KURZUEBERSICHT.md), alle Bildschirme und Ausdrucke zeigt der [Rundgang in Bildern](BILDER.md). Die Bilder in diesem Handbuch zeigen erfundene Beispieldaten.
 
 **Inhalt**
 
@@ -68,6 +68,10 @@ Links steht die Navigation. Die Windows-App hat diese Bereiche:
 
 ![Bereiche der Windows-App](images/navigation.svg)
 
+![Übersicht der Windows-App](images/windows/01_uebersicht.png)
+
+*Die Übersicht nach dem Start: links die Navigation, rechts Kassenstand je Konto, offene Aufgaben und Umsatzsteuermeldungen.*
+
 | Bereich | Zweck |
 |---|---|
 | Übersicht | Kassenstand, offene Aufgaben, offene Umsatzsteuermeldungen, Hinweis auf neue Version |
@@ -80,11 +84,19 @@ Links steht die Navigation. Die Windows-App hat diese Bereiche:
 | Einstellungen | Kasse, Konten, Kostenstellen, Mitglieder, Gemeinde, Programm |
 | Info | Version, Projektseite, Downloads, Datenschutz, Spende |
 
-Die Android-App zeigt nur **Aufgaben**, **Belege**, **Sync** und **Info**. Sie startet mit den Aufgaben.
+Die Android-App zeigt nur **Aufgaben**, **Belege**, **Sync** und **Info**. Sie startet mit den Aufgaben. Die Bereiche wählst du unten in der Leiste.
+
+<p align="center"><img src="images/android/01_aufgaben.png" alt="Android-App mit Aufgaben" width="300"></p>
+
+*Die Android-App mit den offenen Aufgaben und der Navigationsleiste unten.*
 
 ## 5. Buchen im Kassenbuch
 
 Das Kassenbuch zeigt das gewählte Jahr mit Anfangsbestand, den Buchungen, einer Spalte je Kostenstelle und dem laufenden Kassenstand. Oben wählst du das Jahr und bei Bedarf ein einzelnes Konto.
+
+![Kassenbuch](images/windows/02_kassenbuch.png)
+
+*Oben die Summen des Jahres und die Zahl der Buchungen ohne Belegdatei. Neben der Belegnummer zeigt eine grüne Büroklammer einen zugeordneten Beleg, ein oranges Ausrufezeichen einen fehlenden. Über die drei Punkte am Zeilenanfang bearbeitest oder stornierst du eine Buchung.*
 
 **Sortieren:** Klicke auf eine Spaltenüberschrift (Datum, Bezeichnung, Beleg, Konto, eine Kostenstelle oder Kassenstand), um danach zu sortieren. Ein zweiter Klick dreht die Reihenfolge um. Beleg-Nummern werden als Zahlen sortiert (2 vor 10), „Buch“ und leere Felder stehen am Ende. Der Kassenstand jeder Zeile bleibt der zeitlich laufende Stand. Die Summenzeile steht immer unten. Mit einem Klick auf „Datum“ kommst du zur gewohnten zeitlichen Reihenfolge zurück.
 
@@ -130,6 +142,10 @@ Beispiel: Eine Rechnung über 238 € brutto mit 19 % ergibt netto 200 € und V
 
 Unter *Belege* findest du alle Dokumente. Die Filter zeigen *Alle*, *Ohne Buchung* und *Zugeordnet*.
 
+![Belege in der Windows-App](images/windows/03_belege.png)
+
+*Links die Belegliste, rechts der gewählte Beleg: Prüfergebnis, Angaben zum Beleg und darunter das Dokument. Das Kettensymbol in der Liste zeigt, dass der Beleg einer Buchung zugeordnet ist.*
+
 ### Belege erfassen
 
 | Weg | Gerät | Beschreibung |
@@ -138,6 +154,10 @@ Unter *Belege* findest du alle Dokumente. Die Filter zeigen *Alle*, *Ohne Buchun
 | Foto aufnehmen | Android | Einzelnes Foto |
 | Datei auswählen / Dateien importieren | Windows, Android | PDF, Bild oder XML (E-Rechnung) |
 | Eigenbeleg | Windows | Selbst erstellter Beleg als PDF |
+
+<p align="center"><img src="images/android/02_belege.png" alt="Belege auf dem Handy" width="300"></p>
+
+*Auf dem Handy erfasst du Belege mit **Scannen**, dem Kamera-Symbol (Foto) oder der Büroklammer (Datei).*
 
 Beim Erfassen wählst du oben, ob der Beleg zu einer **Ausgabe**, **Einnahme** oder **Umbuchung** gehört. Voreingestellt ist Ausgabe, weil die meisten Belege Rechnungen und Kassenbons sind. Einnahme-Belege sind zum Beispiel die Kassenabrechnung eines Festes oder die Quittung über eine Ausleihgebühr, Umbuchungen zum Beispiel Kontoauszüge. Danach gibst du Belegart, Beschreibung, Belegdatum und Bruttobetrag an. Die Texterkennung auf dem Android-Gerät schlägt Werte vor. Prüfe sie immer.
 
@@ -172,6 +192,10 @@ Für Ausgaben ohne Rechnung oder Quittung, z. B. Gutscheine, Botenlöhne oder Tr
 3. Entweder **Ausgabe gleich buchen** (dann Kostenstelle und Konto wählen) oder offen lassen. Dann entsteht eine Aufgabe „Eigenbeleg auszahlen“.
 4. **Erstellen** legt das PDF zum Drucken und Unterschreiben ab.
 
+<p align="center"><img src="images/berichte/eigenbeleg.png" alt="Eigenbeleg als PDF" width="420"></p>
+
+*Ein Eigenbeleg mit zwei Positionen, Begründung und Feldern für die Unterschriften.*
+
 ### E-Rechnungen
 
 XRechnung- und ZUGFeRD-Rechnungen kannst du importieren und im Programm ansehen. Die App zeigt die Rechnungsdaten lesbar an und erzeugt daraus eine PDF-Ansicht.
@@ -194,11 +218,27 @@ Du kannst den Vorschlag je Veranstaltung ändern.
 
 ### Meldung erstellen und versenden
 
+![Veranstaltung mit Umsatzsteuer](images/windows/04_veranstaltungen.png)
+
+*Ein Sommerfest: oben Einnahmen, Ausgaben und Ergebnis, darunter die Umsatzsteuer wie im Gemeindeformular und die Buchungen des Festes mit ihren Steueranteilen.*
+
 1. Öffne die Veranstaltung. Die App zeigt Einnahmen, Ausgaben, Ergebnis und die Umsatzsteuer.
 2. Die Berechnung folgt dem Formular der Gemeinde: Umsätze 19 % (Getränke) und 7 % (Speisen) mit netto, MwSt und brutto, dazu Vorsteuer 19 % und 7 %. Das Ergebnis ist **Steuerlast an Gemeinde** oder **Steuererstattung**.
-3. **Meldung als PDF** erzeugt das Formular mit Einzelnachweis. Das PDF wird unter *Belege* abgelegt.
-4. **E-Mail an Gemeinde vorbereiten** öffnet dein Mailprogramm mit Empfänger, Betreff, Anschreiben und PDF-Anhang. **Du sendest die E-Mail selbst ab.** Kann dein Programm keinen Anhang übernehmen (z. B. Webmail), öffnet sich eine Nachricht mit Text, und der Explorer markiert das PDF zum Anhängen.
-5. **Als gemeldet markieren** setzt den Status. Der Verlauf je Veranstaltung bleibt erhalten. **Meldestatus zurücksetzen** macht das rückgängig.
+3. **Buchungen abschließen:** Sind alle Buchungen des Festes erfasst, klicke auf **Buchungen abschließen**. Solange du das nicht getan hast, trägt die Meldung auf beiden Seiten das Wasserzeichen **ENTWURF** („Buchungen noch nicht abgeschlossen“). So geht kein unfertiger Stand versehentlich an die Gemeinde. Fehlt doch noch eine Buchung, nimmst du den Abschluss mit **Abschluss zurücknehmen** zurück. Ist die Meldung schon als gemeldet markiert, gelten die Buchungen als abgeschlossen.
+4. **Meldung als PDF** erzeugt das Formular mit Einzelnachweis. Das PDF wird unter *Belege* abgelegt.
+5. **E-Mail an Gemeinde vorbereiten** öffnet dein Mailprogramm mit Empfänger, Betreff, Anschreiben und PDF-Anhang. **Du sendest die E-Mail selbst ab.** Kann dein Programm keinen Anhang übernehmen (z. B. Webmail), öffnet sich eine Nachricht mit Text, und der Explorer markiert das PDF zum Anhängen.
+6. **Als gemeldet markieren** setzt den Status. Der Verlauf je Veranstaltung bleibt erhalten. **Meldestatus zurücksetzen** macht das rückgängig.
+
+<table>
+<tr>
+<td width="50%"><img src="images/berichte/ust_meldung_1.png" alt="Umsatzsteuermeldung, Seite 1"></td>
+<td width="50%"><img src="images/berichte/ust_meldung_2.png" alt="Umsatzsteuermeldung, Seite 2"></td>
+</tr>
+<tr>
+<td>Seite 1: das Meldeformular mit Umsätzen, Vorsteuer und Steuerlast</td>
+<td>Seite 2: der Einzelnachweis aller Buchungen des Festes</td>
+</tr>
+</table>
 
 ### Eigenverzehr der Kameraden
 
@@ -225,6 +265,14 @@ Unter *Aufgaben* stehen:
 - **Hinweise der Kasse**, die die App selbst erzeugt: Umsatzsteuermeldung überfällig oder bald fällig, Buchungen ohne Beleg, Belege ohne Buchung.
 
 Hat die Person eine IBAN hinterlegt, kannst du sie per **IBAN kopieren** für die Überweisung übernehmen. Erledigte Aufgaben stehen im Reiter *Erledigt*.
+
+![Aufgaben in der Windows-App](images/windows/05_aufgaben.png)
+
+*Oben die Hinweise der Kasse, darunter die offenen Aufgaben. Das Kästchen links hakt eine Aufgabe ab, die drei Punkte rechts öffnen weitere Aktionen.*
+
+![Startdialog mit offenen Aufgaben](images/windows/08_start_erinnerung.png)
+
+*So erinnert die Windows-App beim Start an offene Aufgaben und Hinweise.*
 
 **Erinnerungen:** Windows zeigt offene Aufgaben beim Start und nach jedem Sync. Android zeigt sie in der App und als Benachrichtigung um 9 Uhr am Fälligkeitstag. Dafür musst du Benachrichtigungen erlauben.
 
@@ -257,6 +305,10 @@ Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC
 2. Am Handy: *Sync* → **Mit PC koppeln** → **QR-Code fotografieren**. Alternativ **Code eintippen** (Format XXXX-XXXX-XXXX-XXXX).
 3. Der PC meldet „Gekoppelt“.
 
+<p align="center"><img src="images/android/03_sync.png" alt="Sync-Seite auf dem Handy vor dem Koppeln" width="300"></p>
+
+*Die Sync-Seite auf dem Handy, solange es noch nicht gekoppelt ist.*
+
 ### Abgleichen
 
 1. Am Handy *Sync* öffnen. Die Seite zeigt **Bereit zum Abgleich** und muss geöffnet bleiben.
@@ -274,13 +326,37 @@ Wähle oben das Jahr. Der Bereich *Berichte* hat sechs Reiter.
 
 Zeigt den Kassenbericht: Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, Endbestand, Überschuss oder Fehlbetrag. Ist ein Wirtschaftsplan hinterlegt, stehen Plan und Ist nebeneinander. Die App prüft rechnerisch, ob die Summen aufgehen. Über **PDF** druckst du den Bericht.
 
+![Jahresabschluss in der App](images/windows/06_berichte.png)
+
+*Der Reiter Jahresabschluss: Bestände, Konten und die Zeile „Rechnerische Probe stimmt“, darunter Einnahmen und Ausgaben je Kostenstelle.*
+
+<p align="center"><img src="images/berichte/jahresabschluss.png" alt="Jahresabschluss als PDF" width="520"></p>
+
+*Der Kassenbericht als PDF mit Plan und Ist und den Sachspenden als eigenem Abschnitt.*
+
 ### Wirtschaftsplan
 
-Trage Ansätze für Einnahmen und Ausgaben je Kostenstelle ein. Die Ist-Werte des Vorjahres sind als Vorschlag abrufbar. Die App zeigt den geplanten Überschuss oder Fehlbetrag. Der Plan wird vor Jahresbeginn vom Feuerwehrausschuss aufgestellt und soll ausgeglichen sein. Auch als PDF.
+Trage Ansätze für Einnahmen und Ausgaben je Kostenstelle ein. Die Ist-Werte des Vorjahres sind als Vorschlag abrufbar. Der Plan wird vor Jahresbeginn vom Feuerwehrausschuss aufgestellt und ist immer **ausgeglichen**: Die Summe der Einnahmen ist gleich der Summe der Ausgaben. Den Ausgleich übernimmt die App. Du trägst nur die übrigen Ansätze ein. Die Zeilen **Rücklagenentnahme** (bei den Einnahmen) und **Rücklagenzuführung** (bei den Ausgaben) berechnet die App selbst und kennzeichnet sie mit „(automatisch)“:
+- Übersteigen die Ausgaben die Einnahmen, deckt die **Rücklagenentnahme** den Fehlbetrag.
+- Übersteigen die Einnahmen die Ausgaben, geht der Überschuss als **Rücklagenzuführung** in die Rücklage.
+
+Beide Zeilen ändern sich beim Tippen mit und werden beim Speichern übernommen. Der Plan hat daher keinen Überschuss und keinen Fehlbetrag mehr. Gibt es in deiner Kasse keine Kostenstellen mit „Rücklagenentnahme“ und „Rücklagenzuführung“ im Namen, weist die App darauf hin und gleicht den Plan nicht aus. Auch als PDF.
+
+![Wirtschaftsplan in der App](images/windows/09_wirtschaftsplan.png)
+
+*Je Kostenstelle ein Ansatz, daneben das Ist zum Vergleich. Die Zeilen „(automatisch)“ gleichen den Plan aus, beide Summen sind gleich.*
+
+<p align="center"><img src="images/berichte/wirtschaftsplan.png" alt="Wirtschaftsplan als PDF" width="520"></p>
+
+*Der Wirtschaftsplan für das Folgejahr als PDF mit dem Ist des Vorjahres.*
 
 ### Inventar
 
 Erfasse Gegenstände mit Bezeichnung, Anzahl, Wert, Standort, Anschaffungsdatum und Bemerkung, z. B. Zelt, Biertischgarnituren, Kühlschrank, Grill. Abgänge (verkauft, defekt) trägst du mit Datum und Grund ein. Die Liste gibt es als PDF.
+
+<p align="center"><img src="images/berichte/inventar.png" alt="Inventarverzeichnis als PDF" width="520"></p>
+
+*Das Inventarverzeichnis zum Stichtag mit Gesamtwert.*
 
 ### Sachspenden
 
@@ -292,9 +368,24 @@ Sachspenden sind kein Geld und gehören deshalb **nicht ins Kassenbuch**. Beispi
 - **Für die Generalversammlung:** **PDF** erzeugt die Liste „Sachspenden <Jahr>“ mit Summe zum Vorlesen. Im **Jahresabschluss-PDF** stehen die Sachspenden außerdem in einem eigenen Abschnitt „Sachspenden (nachrichtlich, nicht im Kassenbestand)“.
 - Nach dem Festschreiben sind die Sachspenden des Jahres gesperrt.
 
+<p align="center"><img src="images/berichte/sachspenden.png" alt="Sachspenden als PDF" width="520"></p>
+
+*Die Liste der Sachspenden zum Vorlesen bei der Generalversammlung.*
+
 ### Kassenprüfung
 
 Die zwei Kassenprüfer prüfen mindestens einmal jährlich vor der Hauptversammlung. Mit **Prüfung erfassen** trägst du Datum, **1. und 2. Kassenprüfer** (beide Pflicht, Vorschläge aus der Mitgliederliste), Soll- und Ist-Bestand je Konto, Prüfpunkte und gegebenenfalls Beanstandungen ein. Das Protokoll entsteht als PDF.
+
+<table>
+<tr>
+<td width="55%"><img src="images/windows/10_kassenpruefung.png" alt="Kassenprüfung in der App"></td>
+<td width="45%"><img src="images/berichte/kassenpruefung.png" alt="Kassenprüfungsprotokoll als PDF"></td>
+</tr>
+<tr>
+<td>Die erfassten Prüfungen im Reiter Kassenprüfung</td>
+<td>Das Protokoll mit Soll und Ist je Konto und den geprüften Punkten</td>
+</tr>
+</table>
 
 ### Festschreiben
 
@@ -315,6 +406,10 @@ Ein Prüfwert (SHA-256) verkettet alle Buchungen und Belege des Jahres mit dem V
 | Gemeinde | Empfänger-E-Mail (Steueramt), Meldeturnus, Anschrift für die Rücksendung, Konto der Gemeinde für die Steuerlast (Bank, IBAN, BIC), Kontaktdaten im Formular. *Werte Gemeinde Hilzingen übernehmen* füllt die Felder vor. |
 | Programm | *Beim Start nach Updates suchen* ein- oder ausschalten. **Datenordner** (nur Windows), siehe unten. |
 | Datensicherung | *Jetzt sichern* und *Sicherung wiederherstellen* |
+
+![Einstellungen](images/windows/07_einstellungen.png)
+
+*Oben die Angaben zur Kasse, darunter die Konten mit Kontonummer, Anfangsbestand und aktuellem Stand sowie die Kostenstellen.*
 
 ### Datenordner (Windows)
 

@@ -32,8 +32,25 @@ Die Kameradschaftskasse unterstützt die Kassierer dabei mit einem Programm für
    - Umsätze 19 % und 7 %: netto, Mehrwertsteuer, brutto
    - Vorsteuer 19 % und 7 %
    - **Steuerlast an die Gemeinde** oder **Steuererstattung**
-5. Sie erstellt das **PDF der Meldung** und eine **fertige E-Mail** an das Steueramt. Der Kassier unterschreibt das PDF und reicht es selbst bei der Gemeinde ein, per E-Mail aus seinem Postfach oder in Papierform.
+5. Sie erstellt das **PDF der Meldung** und eine **fertige E-Mail** an das Steueramt. Der Kassier sendet sie selbst aus seinem Postfach.
 6. Der Kassier markiert die Veranstaltung als gemeldet. Der Verlauf bleibt gespeichert.
+
+![Veranstaltung mit Umsatzsteuer in der App](images/windows/04_veranstaltungen.png)
+
+*So sieht der Kassier ein Fest in der App: Ergebnis, Umsatzsteuer und alle zugehörigen Buchungen (Beispieldaten).*
+
+**Was die Gemeinde erhält:** ein PDF mit zwei Seiten, im Aufbau des Gemeindeformulars.
+
+<table>
+<tr>
+<td width="50%"><img src="images/berichte/ust_meldung_1.png" alt="Umsatzsteuermeldung, Seite 1"></td>
+<td width="50%"><img src="images/berichte/ust_meldung_2.png" alt="Umsatzsteuermeldung, Seite 2"></td>
+</tr>
+<tr>
+<td>Seite 1: Meldeformular mit Umsätzen 19 % und 7 %, Vorsteuer und Steuerlast</td>
+<td>Seite 2: Einzelnachweis aller Buchungen der Veranstaltung</td>
+</tr>
+</table>
 
 **Rechenweg:** netto = brutto / (1 + Satz), kaufmännisch auf den Cent gerundet. Steuer = brutto − netto. Zwischenrundungen entfallen, damit keine Differenzen entstehen. Das entspricht der Rechnung im Excel-Formular der Gemeinde (netto × Satz). Die Handreichung des LFV rundet in einem Beispiel zwischendurch. Dadurch kann ein Ergebnis um wenige Cent abweichen.
 
@@ -64,6 +81,21 @@ Für die Gemeinde Hilzingen gibt es eine Schaltfläche, die die Werte übernimmt
 - **Kassenprüfung** mit Protokoll als PDF.
 - **Festschreiben** des Wirtschaftsjahres nach der Prüfung (GoBD-orientiert): Ein SHA-256-Prüfwert verkettet Buchungen und Belege des Jahres mit dem Vorjahr. Spätere Änderungen fallen bei der Prüfung auf.
 
+<table>
+<tr>
+<td width="33%"><img src="images/berichte/jahresabschluss.png" alt="Jahresabschluss als PDF"></td>
+<td width="33%"><img src="images/berichte/wirtschaftsplan.png" alt="Wirtschaftsplan als PDF"></td>
+<td width="33%"><img src="images/berichte/kassenpruefung.png" alt="Kassenprüfungsprotokoll als PDF"></td>
+</tr>
+<tr>
+<td>Jahresabschluss mit Plan und Ist</td>
+<td>Wirtschaftsplan für das Folgejahr</td>
+<td>Protokoll der Kassenprüfung</td>
+</tr>
+</table>
+
+Weitere Ausdrucke und Bildschirme zeigt der [Rundgang in Bildern](BILDER.md).
+
 ## 5. Datenschutz und Sicherheit
 
 ![Datenfluss](images/datenfluss.svg)
@@ -79,11 +111,9 @@ Details: [Datenschutzerklärung](DATENSCHUTZ.md).
 ## 6. Was die App nicht ersetzt
 
 - Die App ersetzt **keine steuerliche Beratung** und keine Entscheidung der Gemeinde. Es gilt der [Haftungsausschluss](#haftungsausschluss) am Ende dieses Dokuments. Wie die Kasse geführt und die Umsatzsteuer gemeldet wird, stimmt jede Feuerwehr mit ihrer Gemeinde ab.
-- Die Meldung geht nicht automatisch an die Gemeinde. Der Kassier prüft sie, unterschreibt das PDF und reicht es selbst ein. Die App ersetzt die Unterschrift nicht.
+- Die Meldung geht nicht automatisch an die Gemeinde. Der Kassier prüft sie und sendet sie selbst.
 - Die App ist kein Buchhaltungs-System der Gemeinde und hat keine Schnittstelle dorthin. Die Gemeinde meldet weiterhin selbst an das Finanzamt.
 - Spendenbescheinigungen stellt die Kasse nicht aus. Sponsoring ist nur mit Vertrag der Gemeinde möglich.
-
-**Ausblick:** Denkbar wäre eine eigene Anwendung für die Gemeinde, mit der Kassierer ihre Daten elektronisch übermitteln. Das ist zurzeit nicht geplant.
 
 ## 7. Einführung bei der Feuerwehr
 

@@ -18,6 +18,9 @@ h2 { margin-top: 2.2rem; border-bottom: 1px solid var(--rand); padding-bottom: .
 h3 { margin-top: 1.6rem; }
 a { color: #a51b22; }
 img { max-width: 100%; height: auto; }
+main img[src*="images/windows/"], main img[src*="images/android/"], main img[src*="images/berichte/"] {
+  border: 1px solid var(--rand); border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+td img { display: block; }
 table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
 th, td { border: 1px solid var(--rand); padding: .45rem .7rem; text-align: left; vertical-align: top; }
 th { background: var(--grau); }
@@ -31,7 +34,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </style>
 </head>
 <body>
-<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="BILDER.html">Bilder</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
 <main>
 <p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
 
@@ -85,9 +88,23 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
    - Umsätze 19 % und 7 %: netto, Mehrwertsteuer, brutto
    - Vorsteuer 19 % und 7 %
    - <strong>Steuerlast an die Gemeinde</strong> oder <strong>Steuererstattung</strong></li>
-<li>Sie erstellt das <strong>PDF der Meldung</strong> und eine <strong>fertige E-Mail</strong> an das Steueramt. Der Kassier unterschreibt das PDF und reicht es selbst bei der Gemeinde ein, per E-Mail aus seinem Postfach oder in Papierform.</li>
+<li>Sie erstellt das <strong>PDF der Meldung</strong> und eine <strong>fertige E-Mail</strong> an das Steueramt. Der Kassier sendet sie selbst aus seinem Postfach.</li>
 <li>Der Kassier markiert die Veranstaltung als gemeldet. Der Verlauf bleibt gespeichert.</li>
 </ol>
+<p><img alt="Veranstaltung mit Umsatzsteuer in der App" src="images/windows/04_veranstaltungen.png" /></p>
+<p><em>So sieht der Kassier ein Fest in der App: Ergebnis, Umsatzsteuer und alle zugehörigen Buchungen (Beispieldaten).</em></p>
+<p><strong>Was die Gemeinde erhält:</strong> ein PDF mit zwei Seiten, im Aufbau des Gemeindeformulars.</p>
+<table>
+<tr>
+<td width="50%"><img src="images/berichte/ust_meldung_1.png" alt="Umsatzsteuermeldung, Seite 1"></td>
+<td width="50%"><img src="images/berichte/ust_meldung_2.png" alt="Umsatzsteuermeldung, Seite 2"></td>
+</tr>
+<tr>
+<td>Seite 1: Meldeformular mit Umsätzen 19 % und 7 %, Vorsteuer und Steuerlast</td>
+<td>Seite 2: Einzelnachweis aller Buchungen der Veranstaltung</td>
+</tr>
+</table>
+
 <p><strong>Rechenweg:</strong> netto = brutto / (1 + Satz), kaufmännisch auf den Cent gerundet. Steuer = brutto − netto. Zwischenrundungen entfallen, damit keine Differenzen entstehen. Das entspricht der Rechnung im Excel-Formular der Gemeinde (netto × Satz). Die Handreichung des LFV rundet in einem Beispiel zwischendurch. Dadurch kann ein Ergebnis um wenige Cent abweichen.</p>
 <p><strong>Hinweis zur Helferverpflegung:</strong>
 - <strong>Kostenlos ausgegebene Verpflegung</strong> wird getrennt eingekauft und ohne Vorsteuer gebucht. Es gibt dann weder Vorsteuerabzug noch Besteuerung.
@@ -112,6 +129,20 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <li><strong>Kassenprüfung</strong> mit Protokoll als PDF.</li>
 <li><strong>Festschreiben</strong> des Wirtschaftsjahres nach der Prüfung (GoBD-orientiert): Ein SHA-256-Prüfwert verkettet Buchungen und Belege des Jahres mit dem Vorjahr. Spätere Änderungen fallen bei der Prüfung auf.</li>
 </ul>
+<table>
+<tr>
+<td width="33%"><img src="images/berichte/jahresabschluss.png" alt="Jahresabschluss als PDF"></td>
+<td width="33%"><img src="images/berichte/wirtschaftsplan.png" alt="Wirtschaftsplan als PDF"></td>
+<td width="33%"><img src="images/berichte/kassenpruefung.png" alt="Kassenprüfungsprotokoll als PDF"></td>
+</tr>
+<tr>
+<td>Jahresabschluss mit Plan und Ist</td>
+<td>Wirtschaftsplan für das Folgejahr</td>
+<td>Protokoll der Kassenprüfung</td>
+</tr>
+</table>
+
+<p>Weitere Ausdrucke und Bildschirme zeigt der <a href="BILDER.html">Rundgang in Bildern</a>.</p>
 <h2 id="5-datenschutz-und-sicherheit">5. Datenschutz und Sicherheit</h2>
 <p><img alt="Datenfluss" src="images/datenfluss.svg" /></p>
 <ul>
@@ -125,11 +156,10 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <h2 id="6-was-die-app-nicht-ersetzt">6. Was die App nicht ersetzt</h2>
 <ul>
 <li>Die App ersetzt <strong>keine steuerliche Beratung</strong> und keine Entscheidung der Gemeinde. Es gilt der <a href="#haftungsausschluss">Haftungsausschluss</a> am Ende dieses Dokuments. Wie die Kasse geführt und die Umsatzsteuer gemeldet wird, stimmt jede Feuerwehr mit ihrer Gemeinde ab.</li>
-<li>Die Meldung geht nicht automatisch an die Gemeinde. Der Kassier prüft sie, unterschreibt das PDF und reicht es selbst ein. Die App ersetzt die Unterschrift nicht.</li>
+<li>Die Meldung geht nicht automatisch an die Gemeinde. Der Kassier prüft sie und sendet sie selbst.</li>
 <li>Die App ist kein Buchhaltungs-System der Gemeinde und hat keine Schnittstelle dorthin. Die Gemeinde meldet weiterhin selbst an das Finanzamt.</li>
 <li>Spendenbescheinigungen stellt die Kasse nicht aus. Sponsoring ist nur mit Vertrag der Gemeinde möglich.</li>
 </ul>
-<p><strong>Ausblick:</strong> Denkbar wäre eine eigene Anwendung für die Gemeinde, mit der Kassierer ihre Daten elektronisch übermitteln. Das ist zurzeit nicht geplant.</p>
 <h2 id="7-einführung-bei-der-feuerwehr">7. Einführung bei der Feuerwehr</h2>
 <table>
 <thead>

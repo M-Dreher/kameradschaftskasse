@@ -18,6 +18,9 @@ h2 { margin-top: 2.2rem; border-bottom: 1px solid var(--rand); padding-bottom: .
 h3 { margin-top: 1.6rem; }
 a { color: #a51b22; }
 img { max-width: 100%; height: auto; }
+main img[src*="images/windows/"], main img[src*="images/android/"], main img[src*="images/berichte/"] {
+  border: 1px solid var(--rand); border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+td img { display: block; }
 table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
 th, td { border: 1px solid var(--rand); padding: .45rem .7rem; text-align: left; vertical-align: top; }
 th { background: var(--grau); }
@@ -31,7 +34,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </style>
 </head>
 <body>
-<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="BILDER.html">Bilder</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
 <main>
 <p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
 
@@ -45,6 +48,23 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <li>Entwickelt für die Feuerwehr Weiterdingen. Kasse, Gemeinde, Kostenstellen und Formular sind einstellbar, damit andere Wehren die App nutzen können.</li>
 </ul>
 <p><img alt="Ablauf von Beleg bis Umsatzsteuermeldung" src="images/ablauf.svg" /></p>
+<h2 id="so-sieht-es-aus">So sieht es aus</h2>
+<p><img alt="Kassenbuch der Windows-App" src="images/windows/02_kassenbuch.png" /></p>
+<p><em>Das Kassenbuch: eine Spalte je Kostenstelle, das Symbol neben der Belegnummer zeigt, ob der Beleg vorliegt.</em></p>
+<table>
+<tr>
+<td width="50%"><img src="images/windows/04_veranstaltungen.png" alt="Veranstaltung mit Umsatzsteuer"></td>
+<td width="25%"><img src="images/android/01_aufgaben.png" alt="Aufgaben auf dem Handy"></td>
+<td width="25%"><img src="images/android/02_belege.png" alt="Belege auf dem Handy"></td>
+</tr>
+<tr>
+<td>Ein Fest mit Umsatzsteuer, Vorsteuer und Steuerlast an die Gemeinde</td>
+<td>Handy: offene Aufgaben</td>
+<td>Handy: Belege scannen</td>
+</tr>
+</table>
+
+<p>Alle Bildschirme und Ausdrucke mit Erklärungen: <a href="BILDER.html">Rundgang in Bildern</a>. Die Beispieldaten sind erfunden.</p>
 <h2 id="was-die-app-kann">Was die App kann</h2>
 <table>
 <thead>
@@ -111,6 +131,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p>Änderungswünsche oder Anfragen nach neuen Funktionen schickst du gern an <a href="mailto:info.mdreher@gmx.de">info.mdreher@gmx.de</a>. Ich versuche, sie nach Möglichkeit umzusetzen.</p>
 <h2 id="weiterlesen">Weiterlesen</h2>
 <ul>
+<li><a href="BILDER.html">Rundgang in Bildern</a> (<a href="BILDER.html">HTML</a>)</li>
 <li><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a> (<a href="BENUTZERHANDBUCH.html">HTML</a>)</li>
 <li><a href="GEMEINDE.html">Informationen für die Gemeinde</a> (<a href="GEMEINDE.html">HTML</a>)</li>
 <li><a href="DATENSCHUTZ.html">Datenschutzerklärung</a> (<a href="DATENSCHUTZ.html">HTML</a>)</li>
