@@ -47,7 +47,7 @@ siehe [Unterstützen](#unterstützen).
 3. Folge dem Assistenten. Administratorrechte brauchst du dafür nicht.
 4. **Update:** Installiere einfach die neue Setup-Datei darüber. Deine Daten bleiben erhalten.
 
-Optional kannst du die Datei mit `SHA256SUMS-x.y.z-windows.txt` prüfen:
+Optional kannst du die Datei mit `SHA256SUMS-x.y.z (build n)-windows.txt` prüfen:
 `Get-FileHash .\Kameradschaftskasse-Setup-*.exe`
 
 ## Installation unter Android
