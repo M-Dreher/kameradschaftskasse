@@ -303,7 +303,7 @@ Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC
 
 1. Am PC: *Sync* → **Handy koppeln**. Ein QR-Code und ein 16-stelliger Kopplungscode erscheinen.
 2. Am Handy: *Sync* → **Mit PC koppeln** → **QR-Code fotografieren**. Alternativ **Code eintippen** (Format XXXX-XXXX-XXXX-XXXX).
-3. Der PC meldet „Gekoppelt“.
+3. Sobald der PC das Handy gefunden hat, gleicht er sofort ab. Du musst nichts weiter anklicken.
 
 <p align="center"><img src="images/android/03_sync.png" alt="Sync-Seite auf dem Handy vor dem Koppeln" width="300"></p>
 
@@ -311,7 +311,7 @@ Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC
 
 ### Abgleichen
 
-1. Am Handy *Sync* öffnen. Die Seite zeigt **Bereit zum Abgleich** und muss geöffnet bleiben.
+1. Am Handy *Sync* öffnen. Die Seite zeigt **Bereit zum Abgleich** und muss geöffnet bleiben. Ein Balken zeigt die Restzeit der Bereitschaft (10 Minuten) und läuft langsam leer. Der drehende Kreis erscheint nur, solange ein Abgleich läuft.
 2. Am PC auf **Jetzt abgleichen** klicken. Die App sucht das Handy im WLAN und meldet „Abgleich fertig“.
 
 Das Handy zeigt, wie viele Belege noch nicht übertragen sind. Unter *Sync* siehst du den Zeitpunkt des letzten Abgleichs. **Kopplung aufheben** trennt die Geräte. Bereits übertragene Daten bleiben erhalten.
@@ -499,10 +499,20 @@ Apple lässt Apps auf dem iPhone nur über den App Store oder über von Apple fr
 - Logo und Name „Kameradschaftskasse“ gehören zur App und dürfen nicht für andere Produkte verwendet werden.
 - Die verwendeten Open-Source-Bibliotheken stehen unter ihren eigenen Lizenzen (in der App unter *Info → Lizenzen verwendeter Bibliotheken*).
 
+## Quellen
+
+Die Rechtsangaben in der App stammen aus diesen amtlichen Quellen. Die Kameradschaftskasse ist keine Anwendung einer Behörde und steht in keiner Verbindung zu einer Behörde.
+
+- [§ 12 UStG (Steuersätze 19 % und 7 %)](https://www.gesetze-im-internet.de/ustg_1980/__12.html), Bundesministerium der Justiz
+- [§ 2b UStG (Öffentliche Hand)](https://www.gesetze-im-internet.de/ustg_1980/__2b.html), Bundesministerium der Justiz
+- [Feuerwehrgesetz Baden-Württemberg, § 18 (Kameradschaftskasse)](https://www.landesrecht-bw.de), Landesrecht Baden-Württemberg
+- [Gemeinde Hilzingen (Meldeformular Umsatzsteuer)](https://www.hilzingen.de), Gemeinde Hilzingen
+
 ## Haftungsausschluss
 
 Die Kameradschaftskasse wird kostenlos und ohne Gewähr bereitgestellt. Sie unterstützt dich bei der Kassenführung, ersetzt aber keine steuerliche, rechtliche oder buchhalterische Beratung und keine Prüfung durch die Gemeinde oder das Finanzamt.
 
+- Die Kameradschaftskasse ist keine Anwendung einer Behörde und steht in keiner Verbindung zu einer Behörde. Der Entwickler ist eine Privatperson und vertritt weder eine Gemeinde noch das Finanzamt oder eine andere staatliche Stelle. Die amtlichen Quellen der Rechtsangaben stehen im Abschnitt [Quellen](#quellen).
 - Prüfe Buchungen, Berechnungen, Umsatzsteuermeldungen, Berichte und Exporte vor der Weitergabe selbst auf Richtigkeit und Vollständigkeit. Für den Inhalt der Kassenführung und der Meldungen sind der Kassier und die Feuerwehr bzw. die Gemeinde verantwortlich.
 - Die Datensicherung liegt bei dir. Alle Daten liegen nur auf deinen Geräten, es gibt keine Cloud-Kopie.
 - Der Entwickler haftet nicht für Schäden, die aus der Nutzung der App, aus Fehlern oder aus Datenverlust entstehen, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.

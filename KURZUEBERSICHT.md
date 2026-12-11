@@ -92,10 +92,20 @@ Herzlichen Dank an alle, die das Projekt unterstützen!
 
 © 2026 Martin Dreher. Alle Rechte vorbehalten. Die App darf von Feuerwehren kostenlos genutzt und unverändert kostenlos weitergegeben werden. Verkauf und veränderte Fassungen nur mit schriftlicher Erlaubnis. Details: [Benutzerhandbuch](BENUTZERHANDBUCH.md#copyright-und-nutzung).
 
+## Quellen
+
+Die Rechtsangaben in der App stammen aus diesen amtlichen Quellen. Die Kameradschaftskasse ist keine Anwendung einer Behörde und steht in keiner Verbindung zu einer Behörde.
+
+- [§ 12 UStG (Steuersätze 19 % und 7 %)](https://www.gesetze-im-internet.de/ustg_1980/__12.html), Bundesministerium der Justiz
+- [§ 2b UStG (Öffentliche Hand)](https://www.gesetze-im-internet.de/ustg_1980/__2b.html), Bundesministerium der Justiz
+- [Feuerwehrgesetz Baden-Württemberg, § 18 (Kameradschaftskasse)](https://www.landesrecht-bw.de), Landesrecht Baden-Württemberg
+- [Gemeinde Hilzingen (Meldeformular Umsatzsteuer)](https://www.hilzingen.de), Gemeinde Hilzingen
+
 ## Haftungsausschluss
 
 Die Kameradschaftskasse wird kostenlos und ohne Gewähr bereitgestellt. Sie unterstützt dich bei der Kassenführung, ersetzt aber keine steuerliche, rechtliche oder buchhalterische Beratung und keine Prüfung durch die Gemeinde oder das Finanzamt.
 
+- Die Kameradschaftskasse ist keine Anwendung einer Behörde und steht in keiner Verbindung zu einer Behörde. Der Entwickler ist eine Privatperson und vertritt weder eine Gemeinde noch das Finanzamt oder eine andere staatliche Stelle. Die amtlichen Quellen der Rechtsangaben stehen im Abschnitt [Quellen](#quellen).
 - Prüfe Buchungen, Berechnungen, Umsatzsteuermeldungen, Berichte und Exporte vor der Weitergabe selbst auf Richtigkeit und Vollständigkeit. Für den Inhalt der Kassenführung und der Meldungen sind der Kassier und die Feuerwehr bzw. die Gemeinde verantwortlich.
 - Die Datensicherung liegt bei dir. Alle Daten liegen nur auf deinen Geräten, es gibt keine Cloud-Kopie.
 - Der Entwickler haftet nicht für Schäden, die aus der Nutzung der App, aus Fehlern oder aus Datenverlust entstehen, soweit das gesetzlich zulässig ist. Unberührt bleibt die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.
