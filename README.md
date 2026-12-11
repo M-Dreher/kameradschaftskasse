@@ -34,21 +34,21 @@ siehe [Unterstützen](#unterstützen).
 
 | Plattform | Bezugsquelle |
 |---|---|
-| Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z.exe` unter **[Releases](../../releases/latest)** |
+| Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter **[Releases](../../releases/latest)** |
 | Android | **Google Play**, zurzeit noch in der Testphase. Zugang zur Testversion siehe [Installation unter Android](#installation-unter-android) |
 | iPhone, iPad, Mac | keine App. Belege lassen sich trotzdem erfassen, siehe [Häufige Fragen im Benutzerhandbuch](BENUTZERHANDBUCH.md#ich-habe-ein-iphone-oder-einen-mac-was-kann-ich-tun) |
 
 ## Installation unter Windows
 
-1. Lade `Kameradschaftskasse-Setup-x.y.z.exe` herunter und starte die Datei.
+1. Lade `Kameradschaftskasse-Setup-x.y.z (build n).exe` herunter und starte die Datei.
 2. Windows SmartScreen meldet eventuell „Der Computer wurde durch Windows geschützt“.
    Klicke dann auf **Weitere Informationen** und anschließend auf **Trotzdem ausführen**.
    Die Meldung erscheint, weil die Setup-Datei nicht kostenpflichtig zertifiziert ist.
 3. Folge dem Assistenten. Administratorrechte brauchst du dafür nicht.
 4. **Update:** Installiere einfach die neue Setup-Datei darüber. Deine Daten bleiben erhalten.
 
-Optional kannst du die Datei mit `SHA256SUMS-x.y.z.txt` prüfen:
-`Get-FileHash .\Kameradschaftskasse-Setup-x.y.z.exe`
+Optional kannst du die Datei mit `SHA256SUMS-x.y.z-windows.txt` prüfen:
+`Get-FileHash .\Kameradschaftskasse-Setup-*.exe`
 
 ## Installation unter Android
 

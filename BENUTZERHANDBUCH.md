@@ -40,11 +40,11 @@ Der typische Weg eines Belegs:
 
 ### Windows 10/11 (64 Bit)
 
-1. Lade `Kameradschaftskasse-Setup-x.y.z.exe` unter [Releases](../../releases/latest) herunter und starte sie.
+1. Lade `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter [Releases](../../releases/latest) herunter und starte sie.
 2. Windows SmartScreen meldet eventuell „Der Computer wurde durch Windows geschützt“. Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**. Die Meldung erscheint, weil die Setup-Datei nicht kostenpflichtig zertifiziert ist.
 3. Folge dem Assistenten. Administratorrechte brauchst du nicht.
 
-Prüfung der Datei (optional): `Get-FileHash .\Kameradschaftskasse-Setup-x.y.z.exe` und den Wert mit `SHA256SUMS-x.y.z.txt` vergleichen.
+Prüfung der Datei (optional): `Get-FileHash .\Kameradschaftskasse-Setup-*.exe` und den Wert mit `SHA256SUMS-x.y.z-windows.txt` vergleichen.
 
 **Update:** Installiere die neue Setup-Datei einfach über die vorhandene Installation. Die Daten bleiben erhalten. Bei einer neuen Version erscheint auf der Übersicht ein Hinweis mit Schaltfläche *Herunterladen*.
 

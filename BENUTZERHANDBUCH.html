@@ -71,11 +71,11 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <h2 id="2-installation-und-update">2. Installation und Update</h2>
 <h3 id="windows-1011-64-bit">Windows 10/11 (64 Bit)</h3>
 <ol>
-<li>Lade <code>Kameradschaftskasse-Setup-x.y.z.exe</code> unter <a href="../../releases/latest">Releases</a> herunter und starte sie.</li>
+<li>Lade <code>Kameradschaftskasse-Setup-x.y.z (build n).exe</code> unter <a href="../../releases/latest">Releases</a> herunter und starte sie.</li>
 <li>Windows SmartScreen meldet eventuell „Der Computer wurde durch Windows geschützt“. Klicke auf <strong>Weitere Informationen</strong> und dann auf <strong>Trotzdem ausführen</strong>. Die Meldung erscheint, weil die Setup-Datei nicht kostenpflichtig zertifiziert ist.</li>
 <li>Folge dem Assistenten. Administratorrechte brauchst du nicht.</li>
 </ol>
-<p>Prüfung der Datei (optional): <code>Get-FileHash .\Kameradschaftskasse-Setup-x.y.z.exe</code> und den Wert mit <code>SHA256SUMS-x.y.z.txt</code> vergleichen.</p>
+<p>Prüfung der Datei (optional): <code>Get-FileHash .\Kameradschaftskasse-Setup-*.exe</code> und den Wert mit <code>SHA256SUMS-x.y.z-windows.txt</code> vergleichen.</p>
 <p><strong>Update:</strong> Installiere die neue Setup-Datei einfach über die vorhandene Installation. Die Daten bleiben erhalten. Bei einer neuen Version erscheint auf der Übersicht ein Hinweis mit Schaltfläche <em>Herunterladen</em>.</p>
 <h3 id="android">Android</h3>
 <p>Die App wird über Google Play verfügbar sein und befindet sich noch in der <strong>Testphase</strong>. Für die Testversion schickst du die E-Mail-Adresse deines Google-Kontos (die Adresse, mit der du im Play Store angemeldet bist) an <a href="mailto:info.mdreher@gmx.de">info.mdreher@gmx.de</a>. Ich schalte die Testversion frei und schicke dir den Link zur Teilnahme. Danach installierst du die App über Google Play. Updates kommen automatisch.</p>
@@ -394,14 +394,14 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <ol>
 <li>Am PC: <em>Sync</em> → <strong>Handy koppeln</strong>. Ein QR-Code und ein 16-stelliger Kopplungscode erscheinen.</li>
 <li>Am Handy: <em>Sync</em> → <strong>Mit PC koppeln</strong> → <strong>QR-Code fotografieren</strong>. Alternativ <strong>Code eintippen</strong> (Format XXXX-XXXX-XXXX-XXXX).</li>
-<li>Der PC meldet „Gekoppelt“.</li>
+<li>Sobald der PC das Handy gefunden hat, gleicht er sofort ab. Du musst nichts weiter anklicken.</li>
 </ol>
 <p align="center"><img src="images/android/03_sync.png" alt="Sync-Seite auf dem Handy vor dem Koppeln" width="300"></p>
 
 <p><em>Die Sync-Seite auf dem Handy, solange es noch nicht gekoppelt ist.</em></p>
 <h3 id="abgleichen">Abgleichen</h3>
 <ol>
-<li>Am Handy <em>Sync</em> öffnen. Die Seite zeigt <strong>Bereit zum Abgleich</strong> und muss geöffnet bleiben.</li>
+<li>Am Handy <em>Sync</em> öffnen. Die Seite zeigt <strong>Bereit zum Abgleich</strong> und muss geöffnet bleiben. Ein Balken zeigt die Restzeit der Bereitschaft (10 Minuten) und läuft langsam leer. Der drehende Kreis erscheint nur, solange ein Abgleich läuft.</li>
 <li>Am PC auf <strong>Jetzt abgleichen</strong> klicken. Die App sucht das Handy im WLAN und meldet „Abgleich fertig“.</li>
 </ol>
 <p>Das Handy zeigt, wie viele Belege noch nicht übertragen sind. Unter <em>Sync</em> siehst du den Zeitpunkt des letzten Abgleichs. <strong>Kopplung aufheben</strong> trennt die Geräte. Bereits übertragene Daten bleiben erhalten.</p>

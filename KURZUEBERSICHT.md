@@ -51,7 +51,7 @@ Alle Bildschirme und Ausdrucke mit Erklärungen: [Rundgang in Bildern](BILDER.md
 
 ## Installation
 
-**Windows 10/11 (64 Bit):** `Kameradschaftskasse-Setup-x.y.z.exe` unter [Releases](../../releases/latest) herunterladen und starten. Bei der SmartScreen-Meldung auf *Weitere Informationen → Trotzdem ausführen* klicken. Administratorrechte sind nicht nötig. Ein Update installierst du einfach über die vorhandene Installation, die Daten bleiben erhalten.
+**Windows 10/11 (64 Bit):** `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter [Releases](../../releases/latest) herunterladen und starten. Bei der SmartScreen-Meldung auf *Weitere Informationen → Trotzdem ausführen* klicken. Administratorrechte sind nicht nötig. Ein Update installierst du einfach über die vorhandene Installation, die Daten bleiben erhalten.
 
 **Android:** Die App wird über Google Play verfügbar sein, zurzeit läuft noch die Testphase. Für die Testversion schickst du die E-Mail-Adresse deines Google-Kontos an [info.mdreher@gmx.de](mailto:info.mdreher@gmx.de). Ich schalte dich frei und schicke dir den Link zur Teilnahme.
 
