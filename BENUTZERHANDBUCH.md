@@ -505,8 +505,8 @@ Die Rechtsangaben in der App stammen aus diesen amtlichen Quellen. Die Kameradsc
 
 - [§ 12 UStG (Steuersätze 19 % und 7 %)](https://www.gesetze-im-internet.de/ustg_1980/__12.html), Bundesministerium der Justiz
 - [§ 2b UStG (Öffentliche Hand)](https://www.gesetze-im-internet.de/ustg_1980/__2b.html), Bundesministerium der Justiz
-- [Feuerwehrgesetz Baden-Württemberg, § 18 (Kameradschaftskasse)](https://www.landesrecht-bw.de), Landesrecht Baden-Württemberg
-- [Gemeinde Hilzingen (Meldeformular Umsatzsteuer)](https://www.hilzingen.de), Gemeinde Hilzingen
+- [Feuerwehrgesetz Baden-Württemberg, § 18 (Kameradschaftskasse)](https://www.landesrecht-bw.de/perma?d=jlr-FeuerwGBW2010pP18), Landesrecht Baden-Württemberg
+- [Gemeinde Hilzingen (Formulare der Gemeindeverwaltung)](https://www.hilzingen.de/wegweiser/formulare/), Gemeinde Hilzingen
 
 ## Haftungsausschluss
 
