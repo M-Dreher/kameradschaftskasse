@@ -41,13 +41,13 @@ Alle Bildschirme und Ausdrucke mit Erklärungen: [Rundgang in Bildern](BILDER.md
 | Kassenbuch | Einnahmen, Ausgaben, Umbuchungen mit Kostenstellen, mehreren Konten und laufendem Kassenstand. Korrektur nur per Storno. |
 | Belege | Scannen und Fotografieren (Android), Datei-Import (PDF, Bild, XML), Eigenbelege als PDF, Prüfsumme gegen Veränderung. |
 | E-Rechnungen | XRechnung und ZUGFeRD anzeigen. |
-| Veranstaltungen | Je Veranstaltung eigene Buchungen, Art bestimmt die Umsatzsteuerpflicht. |
+| Veranstaltungen | Je Veranstaltung eigene Buchungen, Art bestimmt die Umsatzsteuerpflicht. Gewinn ohne und mit Abführung der Umsatzsteuer. |
 | Umsatzsteuer | Anteile 19 % und 7 % je Buchung, Meldung als PDF im Aufbau des Gemeindeformulars, fertige E-Mail an die Gemeinde. |
 | Aufgaben | Offene Posten (z. B. „Kamerad XY bekommt noch 30 €“), Erinnerungen, Hinweise der Kasse. |
-| Berichte | Kassenbericht, Jahresabschluss mit Plan und Ist, Wirtschaftsplan, Inventar, Sachspenden mit Kaufbelegen (Liste zum Vorlesen bei der Generalversammlung), Protokoll der Kassenprüfung mit zwei Prüfern. |
+| Berichte | Jahresabschluss mit Plan und Ist und Einzelnachweis, Vermögensübersicht, Wirtschaftsplan, Inventar, Sachspenden mit Kaufbelegen, Protokoll der Kassenprüfung mit zwei Prüfern, Bericht zum Vorlesen in der Generalversammlung. Kassenbuch als CSV und Prüfungsunterlagen als ZIP. |
 | Daten | Datensicherung als eine Datei, Datenordner wählbar (Windows). |
 | Festschreiben | Wirtschaftsjahr unveränderbar abschließen (GoBD), Prüfwert über alle Buchungen und Belege. |
-| Sync | Abgleich Handy ↔ PC im WLAN, verschlüsselt, ohne Internet. |
+| Sync | Abgleich Handy ↔ PC im WLAN, verschlüsselt, ohne Internet. Das Handy zeigt danach Kassenstand und Ergebnisse der Feste. |
 
 ## Installation
 

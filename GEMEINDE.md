@@ -21,7 +21,7 @@ Die Kameradschaftskasse unterstützt die Kassierer dabei mit einem Programm für
 | Belege lückenlos | Keine Buchung ohne Beleg. Die App weist Buchungen ohne Beleg aus. |
 | Nachvollziehbarkeit | Buchungen werden nie gelöscht, sondern storniert. Abgeschlossene Jahre sind unveränderbar und mit einem Prüfwert versehen. |
 | Fristen im Blick | Die Meldefrist richtet sich nach dem Meldeturnus der Gemeinde. Die App erinnert an offene und überfällige Meldungen. |
-| Prüfbare Kasse | Kassenbericht, Jahresabschluss, Wirtschaftsplan, Inventar und Kassenprüfprotokoll lassen sich als PDF ausgeben. |
+| Prüfbare Kasse | Jahresabschluss mit Einzelnachweis, Vermögensübersicht, Wirtschaftsplan, Inventar und Kassenprüfprotokoll lassen sich als PDF ausgeben. Für die Kassenprüfer gibt es alle Unterlagen eines Jahres samt Belegen als eine ZIP-Datei. |
 
 ## 3. So funktioniert die Umsatzsteuermeldung
 
@@ -37,7 +37,7 @@ Die Kameradschaftskasse unterstützt die Kassierer dabei mit einem Programm für
 
 ![Veranstaltung mit Umsatzsteuer in der App](images/windows/04_veranstaltungen.png)
 
-*So sieht der Kassier ein Fest in der App: Ergebnis, Umsatzsteuer und alle zugehörigen Buchungen (Beispieldaten).*
+*So sieht der Kassier ein Fest in der App: Gewinn ohne und mit Abführung der Umsatzsteuer, die Umsatzsteuer und alle zugehörigen Buchungen (Beispieldaten).*
 
 **Was die Gemeinde erhält:** ein PDF mit zwei Seiten, im Aufbau des Gemeindeformulars.
 
@@ -77,7 +77,9 @@ Für die Gemeinde Hilzingen gibt es eine Schaltfläche, die die Werte übernimmt
 - **Belege** per Scan, Foto oder Datei. Eigenbelege für Ausgaben ohne Quittung. E-Rechnungen (XRechnung, ZUGFeRD) werden angezeigt.
 - **Vier-Augen-Prinzip:** Bei Ausgaben wird festgehalten, wer sie angeordnet hat.
 - **Wirtschaftsplan** vor Jahresbeginn, im Jahresabschluss neben dem Ist.
+- **Vermögensübersicht** zum 31.12. nach dem Muster der LFV-Handreichung: Kassenstand und Rücklagenbestand.
 - **Inventar** der Kasse mit Zu- und Abgängen.
+- **Sachspenden** nachrichtlich, mit Kaufbelegen als Wertnachweis. Spenden über 50 € kann der Kassier aus der App per E-Mail zur Freigabe bei der Gemeinde einreichen.
 - **Kassenprüfung** mit Protokoll als PDF.
 - **Festschreiben** des Wirtschaftsjahres nach der Prüfung (GoBD-orientiert): Ein SHA-256-Prüfwert verkettet Buchungen und Belege des Jahres mit dem Vorjahr. Spätere Änderungen fallen bei der Prüfung auf.
 

@@ -30,12 +30,13 @@ Die App dient der Kassenführung einer Feuerwehr-Kameradschaftskasse. Sie verarb
 - Veranstaltungen und Umsatzsteuermeldungen
 - Aufgaben und Erinnerungen
 - Inventar, Wirtschaftsplan, Jahresabschluss und Protokolle der Kassenprüfung
+- Sachspenden mit Spender, Gegenstand und geschätztem Wert
 - Namen von Personen, soweit du sie einträgst (z. B. Kassenverwalter, Kommandant, Kassenprüfer, Empfänger)
 - die Mitgliederliste der Wehr (Name, Gruppe wie Aktive oder Altersabteilung und, falls du sie einträgst, die IBAN für Erstattungen von Auslagen)
 
 ## 3. Wo die Daten gespeichert werden
 
-Alle Daten liegen **ausschließlich lokal** auf deinem Gerät. Unter Windows liegen sie im Anwendungsdaten-Ordner deines Benutzerkontos, unter Android im privaten Speicher der App. Die App überträgt keine Kassendaten an den Entwickler oder an Dritte.
+Alle Daten liegen **ausschließlich lokal** auf deinem Gerät. Unter Windows liegen sie im Anwendungsdaten-Ordner deines Benutzerkontos oder in einem Datenordner, den du selbst wählst. Unter Android liegen sie im privaten Speicher der App. Die App überträgt keine Kassendaten an den Entwickler oder an Dritte.
 
 ## 4. E-Mails an die Gemeinde
 
@@ -52,7 +53,7 @@ Die Seite wird über GitHub Pages (GitHub Inc., USA) ausgeliefert. GitHub verarb
 
 Für den Abgleich zwischen der Android-App und dem Windows-PC werden Daten direkt im lokalen WLAN übertragen. Die Übertragung ist verschlüsselt und funktioniert nur zwischen Geräten, die du vorher per QR-Code oder Kopplungscode gekoppelt hast. Die Daten laufen nicht über das Internet und nicht über einen Server des Entwicklers. Du kannst die Kopplung jederzeit aufheben.
 
-Übertragen werden Belege, Aufgaben und die Mitgliederliste (einschließlich IBANs, falls erfasst).
+Übertragen werden Belege, Aufgaben, die Mitgliederliste (einschließlich IBANs, falls erfasst) und eine Zusammenfassung der Kasse für das Handy (Kassenstand, Einnahmen und Ausgaben des Jahres, Ergebnisse der Feste).
 
 ## 8. Berechtigungen (Android)
 

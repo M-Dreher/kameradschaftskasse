@@ -44,7 +44,7 @@ Links stehen alle Belege, rechts der gewählte Beleg mit seinen Angaben und dem 
 
 ![Veranstaltung Sommerfest](images/windows/04_veranstaltungen.png)
 
-Für jedes Fest berechnet die App Einnahmen, Ausgaben und Ergebnis. Die Tabelle **Umsatzsteuer** folgt dem Formular der Gemeinde: Umsätze 19 % und 7 %, Vorsteuer und die Steuerlast an die Gemeinde. Darunter stehen alle Buchungen des Festes mit ihren Steueranteilen. **Meldung als PDF** und **E-Mail an Gemeinde vorbereiten** erstellen die Meldung.
+Für jedes Fest berechnet die App Einnahmen, Ausgaben und den Gewinn, einmal ohne und einmal mit Abführung der Umsatzsteuer an die Gemeinde. Die Tabelle **Umsatzsteuer** folgt dem Formular der Gemeinde: Umsätze 19 % und 7 %, Vorsteuer und die Steuerlast an die Gemeinde. Darunter stehen alle Buchungen des Festes mit ihren Steueranteilen. **Meldung als PDF** und **E-Mail an Gemeinde vorbereiten** erstellen die Meldung.
 
 ### Aufgaben
 
@@ -56,7 +56,13 @@ Oben stehen die Hinweise, die die App selbst erzeugt, darunter die offenen Aufga
 
 ![Jahresabschluss](images/windows/06_berichte.png)
 
-Der Jahresabschluss zeigt Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, den Endbestand je Konto und das Ergebnis der rechnerischen Probe. Über **PDF** entsteht der Kassenbericht, über **Prüfungsunterlagen (ZIP)** ein Paket mit Kassenbuch, Bericht und allen Belegen für die Kassenprüfer.
+Der Jahresabschluss zeigt Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, den Endbestand je Konto und das Ergebnis der rechnerischen Probe. Über **PDF** entsteht der Kassenbericht, auf Wunsch mit Einzelnachweis der Buchungen. **Kassenbuch als CSV (Excel)** speichert die Buchungen für Excel, **Prüfungsunterlagen (ZIP)** packt Kassenbuch, Bericht, Vermögensübersicht und alle Belege für die Kassenprüfer in eine Datei. Die Reiter oben führen zu Vermögensübersicht, Wirtschaftsplan, Inventar, Sachspenden, Festschreiben, Kassenprüfung und zum Bericht für die Generalversammlung.
+
+### Berichte: Vermögensübersicht
+
+![Vermögensübersicht](images/windows/11_vermoegensuebersicht.png)
+
+Das Geldvermögen der Kasse zum 31.12. nach dem Muster der LFV-Handreichung: der Kassenstand auf Girokonto und Barkasse, der Rücklagenbestand auf dem Sparkonto und die Summe des Sondervermögens. Die rechnerische Probe vergleicht die Summe mit dem Kassenbuch.
 
 ### Berichte: Wirtschaftsplan
 
@@ -69,6 +75,18 @@ Je Kostenstelle trägst du den Ansatz für das Jahr ein. **Ist als Vorschlag** �
 ![Kassenprüfung](images/windows/10_kassenpruefung.png)
 
 Die beiden Kassenprüfer erfassen hier ihre Prüfung. Daraus entsteht das Prüfprotokoll als PDF.
+
+### Berichte: Bericht Generalversammlung
+
+![Bericht für die Generalversammlung](images/windows/12_gv_bericht.png)
+
+Der Kassenbericht zum Vorlesen: Kostenstellen mit ihren Buchungen. Mit dem Auge blendest du Buchungen aus, mit **+** fügst du eigene Zeilen ein, mit der Sprechblase eine Bemerkung. Im Beispiel steht beim Zuschuss ein Dank an die Gemeinde, unter „Spenden“ stehen die Sachspenden mit dem Kaufbeleg, und unter den Festeinnahmen steht eine eingefügte Zeile zum Gewinn. **PDF exportieren** erzeugt den Bericht.
+
+### Beleg einer Sachspende
+
+![Kaufbeleg mit zugeordneter Sachspende](images/windows/13_beleg_sachspende.png)
+
+Ein Kaufbeleg, der zur Sachspende „Gebrauchter Gasgrill“ gehört. Er braucht keine Buchung, die App weist ihn deshalb nicht als „ohne Buchung“ aus. In der Liste trägt er das Geschenk-Symbol. **Sachspende zuordnen** verbindet einen Beleg mit einer vorhandenen oder neuen Sachspende.
 
 ### Einstellungen
 
@@ -96,8 +114,16 @@ Das Handy ist der Begleiter für unterwegs. Es zeigt nur Aufgaben, Belege, Sync 
 <td><img src="images/android/04_info.png" alt="Info auf dem Handy"></td>
 </tr>
 <tr>
-<td><b>Sync:</b> einmal per QR-Code mit dem PC koppeln, danach im WLAN abgleichen.</td>
+<td><b>Sync:</b> einmal per QR-Code mit dem PC koppeln, danach im WLAN abgleichen. Nach dem Abgleich zeigt <b>Aktuelle Zahlen</b> Kassenstand und Ergebnisse der Feste.</td>
 <td><b>Info:</b> Version, Projektseite, Datenschutz und Haftungsausschluss.</td>
+</tr>
+<tr>
+<td><img src="images/android/05_zahlen.png" alt="Aktuelle Zahlen auf dem Handy"></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Aktuelle Zahlen:</b> Kassenstand je Konto, das Jahr und die Feste, so wie sie beim letzten Abgleich am PC standen.</td>
+<td></td>
 </tr>
 </table>
 
@@ -130,6 +156,18 @@ Alle Ausdrucke entstehen als PDF im Format A4 und lassen sich drucken, ablegen o
 
 Der Kassenbericht für den Feuerwehrausschuss und die Hauptversammlung: Bestände am Anfang und Ende, Einnahmen und Ausgaben je Kostenstelle mit Plan und Ist, die Kontostände und die Sachspenden als eigener Abschnitt. Solange das Jahr nicht festgeschrieben ist, trägt der Bericht das Wasserzeichen „ENTWURF“.
 
+### Vermögensübersicht
+
+![Vermögensübersicht als PDF](images/berichte/vermoegensuebersicht.png)
+
+Kassenstand und Rücklagenbestand zum 31.12. mit Kontrollsummen und Feldern für die Unterschriften von Kassenverwalter, Kommandant, beiden Kassenprüfern und den Beschluss der Versammlung. Solange das Jahr nicht festgeschrieben ist, trägt sie das Wasserzeichen „ENTWURF“.
+
+### Kassenbericht für die Generalversammlung
+
+![Kassenbericht für die Generalversammlung](images/berichte/gv_bericht.png)
+
+Der Bericht zum Vorlesen: Einleitung, Einnahmen und Ausgaben je Kostenstelle mit den Buchungen, eigene Zeilen und Bemerkungen. Unter „Spenden“ stehen die Sachspenden nachrichtlich mit ihrem Kaufbeleg. Sie gehen in keine Summe ein.
+
 ### Wirtschaftsplan
 
 ![Wirtschaftsplan als PDF](images/berichte/wirtschaftsplan.png)
@@ -158,7 +196,7 @@ Alle Gegenstände der Kasse mit Anzahl, Anschaffung, Standort und Wert zum Stich
 
 ![Sachspenden](images/berichte/sachspenden.png)
 
-Die Liste der Sachspenden des Jahres mit Summe, zum Vorlesen bei der Hauptversammlung. Sachspenden stehen nicht im Kassenbuch.
+Die Liste der Sachspenden des Jahres mit Summe, zum Vorlesen bei der Hauptversammlung. Die Spalte **Beleg** nennt die angehängten Kaufbelege mit Datum und Betrag, im Beispiel beim Gasgrill. Sachspenden stehen nicht im Kassenbuch.
 
 ---
 

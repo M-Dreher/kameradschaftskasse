@@ -79,7 +79,7 @@ Links steht die Navigation. Die Windows-App hat diese Bereiche:
 | Belege | Ablage aller Belege |
 | Veranstaltungen | Feste und Termine mit Umsatzsteuer-Meldung |
 | Aufgaben | Offene Posten und Hinweise |
-| Berichte | Kassenbericht, Jahresabschluss, Wirtschaftsplan, Inventar, Kassenprüfung, Festschreiben |
+| Berichte | Jahresabschluss, Vermögensübersicht, Wirtschaftsplan, Inventar, Sachspenden, Festschreiben, Kassenprüfung, Bericht für die Generalversammlung |
 | Sync | Abgleich mit dem Handy |
 | Einstellungen | Kasse, Konten, Kostenstellen, Mitglieder, Gemeinde, Programm |
 | Info | Version, Projektseite, Downloads, Datenschutz, Unterstützen |
@@ -220,9 +220,9 @@ Du kannst den Vorschlag je Veranstaltung ändern.
 
 ![Veranstaltung mit Umsatzsteuer](images/windows/04_veranstaltungen.png)
 
-*Ein Sommerfest: oben Einnahmen, Ausgaben und Ergebnis, darunter die Umsatzsteuer wie im Gemeindeformular und die Buchungen des Festes mit ihren Steueranteilen.*
+*Ein Sommerfest: oben Einnahmen, Ausgaben und der Gewinn ohne und mit Umsatzsteuer-Abführung, darunter die Umsatzsteuer wie im Gemeindeformular und die Buchungen des Festes mit ihren Steueranteilen.*
 
-1. Öffne die Veranstaltung. Die App zeigt Einnahmen, Ausgaben, Ergebnis und die Umsatzsteuer.
+1. Öffne die Veranstaltung. Die App zeigt Einnahmen, Ausgaben und die Umsatzsteuer. Bei einem umsatzsteuerpflichtigen Fest stehen zwei Gewinne nebeneinander: **Gewinn ohne USt-Abführung** (Einnahmen minus Ausgaben, brutto) und **Gewinn mit USt-Abführung** (nach Abzug der Steuerlast an die Gemeinde). Der zweite Wert ist das, was der Kasse tatsächlich bleibt. Bei Veranstaltungen ohne Umsatzsteuer heißt die Zahl **Ergebnis**.
 2. Die Berechnung folgt dem Formular der Gemeinde: Umsätze 19 % (Getränke) und 7 % (Speisen) mit netto, MwSt und brutto, dazu Vorsteuer 19 % und 7 %. Das Ergebnis ist **Steuerlast an Gemeinde** oder **Steuererstattung**.
 3. **Buchungen abschließen:** Sind alle Buchungen des Festes erfasst, klicke auf **Buchungen abschließen**. Solange du das nicht getan hast, trägt die Meldung auf beiden Seiten das Wasserzeichen **ENTWURF** („Buchungen noch nicht abgeschlossen“). So geht kein unfertiger Stand versehentlich an die Gemeinde. Fehlt doch noch eine Buchung, nimmst du den Abschluss mit **Abschluss zurücknehmen** zurück. Ist die Meldung schon als gemeldet markiert, gelten die Buchungen als abgeschlossen.
 4. **Meldung als PDF** erzeugt das Formular mit Einzelnachweis. Das PDF wird unter *Belege* abgelegt.
@@ -262,7 +262,12 @@ Ist die Steuerlast fällig, legt die App nach der Meldung eine Aufgabe zur Zahlu
 Unter *Aufgaben* stehen:
 
 - **Eigene Aufgaben** mit Person, Betrag, Fälligkeit und Notiz, z. B. „Kamerad XY bekommt noch 30 €“. Neu über **Aufgabe**.
-- **Hinweise der Kasse**, die die App selbst erzeugt: Umsatzsteuermeldung überfällig oder bald fällig, Buchungen ohne Beleg, Belege ohne Buchung.
+- **Hinweise der Kasse**, die die App selbst erzeugt:
+  - Umsatzsteuermeldung überfällig oder bald fällig
+  - Buchungen ohne Beleg (laufendes und vorheriges Jahr)
+  - Belege ohne Buchung. Kaufbelege, die zu einer Sachspende gehören, zählen nicht dazu.
+  - Sachspenden, die bei der Gemeinde eingereicht sind und auf die Freigabe warten
+  - Datensicherung (nur Windows), wenn es noch keine Sicherung gibt oder die letzte älter als 30 Tage ist
 
 Hat die Person eine IBAN hinterlegt, kannst du sie per **IBAN kopieren** für die Überweisung übernehmen. Erledigte Aufgaben stehen im Reiter *Erledigt*.
 
@@ -297,12 +302,12 @@ Beim Löschen eines Mitglieds behalten bereits erfasste Aufgaben und Eigenbelege
 
 ## 10. Sync zwischen Handy und PC
 
-Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC. Das Handy erhält Aufgaben und die Mitgliederliste mit IBANs. Die Daten gehen verschlüsselt und direkt zwischen den Geräten. Beide Geräte müssen im **selben WLAN** sein. Eine Firewall-Freigabe am PC ist nicht nötig.
+Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC. Das Handy erhält Aufgaben, die Mitgliederliste mit IBANs und die aktuellen Zahlen der Kasse (siehe [Aktuelle Zahlen auf dem Handy](#aktuelle-zahlen-auf-dem-handy)). Die Daten gehen verschlüsselt und direkt zwischen den Geräten. Beide Geräte müssen im **selben WLAN** sein. Eine Firewall-Freigabe am PC ist nicht nötig.
 
 ### Einmal koppeln
 
 1. Am PC: *Sync* → **Handy koppeln**. Ein QR-Code und ein 16-stelliger Kopplungscode erscheinen.
-2. Am Handy: *Sync* → **Mit PC koppeln** → **QR-Code fotografieren**. Alternativ **Code eintippen** (Format XXXX-XXXX-XXXX-XXXX).
+2. Am Handy: *Sync* → im Feld *Mit dem PC koppeln* auf **QR-Code scannen** tippen. Alternativ **Code eintippen** (Format XXXX-XXXX-XXXX-XXXX).
 3. Sobald der PC das Handy gefunden hat, gleicht er sofort ab. Du musst nichts weiter anklicken.
 
 <p align="center"><img src="images/android/03_sync.png" alt="Sync-Seite auf dem Handy vor dem Koppeln" width="300"></p>
@@ -316,23 +321,61 @@ Der Sync überträgt Belege, „beglichen durch“ und Aufgaben vom Handy zum PC
 
 Das Handy zeigt, wie viele Belege noch nicht übertragen sind. Unter *Sync* siehst du den Zeitpunkt des letzten Abgleichs. **Kopplung aufheben** trennt die Geräte. Bereits übertragene Daten bleiben erhalten.
 
+### Aktuelle Zahlen auf dem Handy
+
+Bei jedem Abgleich schickt der PC eine Zusammenfassung der Kasse aufs Handy. Du findest sie unter *Sync* → **Aktuelle Zahlen**:
+
+- **Kassenbuch:** der Kassenstand heute und der Stand je Konto
+- **Jahr:** Anfangsbestand am 1.1., Einnahmen, Ausgaben und Gewinn oder Verlust
+- **Feste des Jahres:** je Fest Einnahmen, Ausgaben und Gewinn oder Verlust, mit dem Vermerk *abgeschlossen*, wenn die Buchungen abgeschlossen sind
+
+Oben steht, von wann der Stand ist (*Stand vom PC*). Die Zahlen ändern sich erst beim nächsten Abgleich. Vor dem ersten Abgleich steht dort „Kommen beim nächsten Abgleich mit dem PC“.
+
+<p align="center"><img src="images/android/05_zahlen.png" alt="Aktuelle Zahlen auf dem Handy" width="300"></p>
+
+*Die aktuellen Zahlen auf dem Handy nach einem Abgleich.*
+
 ## 11. Berichte, Jahresabschluss und Festschreiben
 
-Wähle oben das Jahr. Der Bereich *Berichte* hat sechs Reiter.
+Wähle oben das Jahr. Der Bereich *Berichte* hat acht Reiter: Jahresabschluss, Vermögensübersicht, Wirtschaftsplan, Inventar, Sachspenden, Festschreiben, Kassenprüfung und Bericht Generalversammlung.
 
 ![Kassenjahr](images/jahreslauf.svg)
 
 ### Jahresabschluss
 
-Zeigt den Kassenbericht: Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, Endbestand, Überschuss oder Fehlbetrag. Ist ein Wirtschaftsplan hinterlegt, stehen Plan und Ist nebeneinander. Die App prüft rechnerisch, ob die Summen aufgehen. Über **PDF** druckst du den Bericht.
+Zeigt den Kassenbericht: Anfangsbestand, Einnahmen und Ausgaben je Kostenstelle, Endbestand, Überschuss oder Fehlbetrag. Ist ein Wirtschaftsplan hinterlegt, stehen Plan und Ist nebeneinander. Die App prüft rechnerisch, ob die Summen aufgehen.
+
+- **PDF** druckt den Kassenbericht. Ist **PDF mit Einzelnachweis der Buchungen** angehakt (voreingestellt), folgen im PDF die einzelnen Buchungen je Kostenstelle. Ohne Haken enthält es nur die Summen.
+- **Kassenbuch als CSV (Excel)** speichert alle Buchungen des Jahres als Datei, die du in Excel öffnen kannst.
+- **Prüfungsunterlagen (ZIP)** packt für die Kassenprüfer alles in eine Datei: das Kassenbuch als CSV, den Jahresabschluss mit Einzelnachweis, die Vermögensübersicht und alle Belege des Jahres. Die Belege sind nach Belegnummer benannt. Belege ohne Buchung liegen im Unterordner *ohne Buchung*.
 
 ![Jahresabschluss in der App](images/windows/06_berichte.png)
 
-*Der Reiter Jahresabschluss: Bestände, Konten und die Zeile „Rechnerische Probe stimmt“, darunter Einnahmen und Ausgaben je Kostenstelle.*
+*Der Reiter Jahresabschluss: oben die Schaltflächen für PDF, CSV und Prüfungsunterlagen, darunter Bestände, Konten und die Zeile „Rechnerische Probe stimmt“, dann Einnahmen und Ausgaben je Kostenstelle.*
 
 <p align="center"><img src="images/berichte/jahresabschluss.png" alt="Jahresabschluss als PDF" width="520"></p>
 
 *Der Kassenbericht als PDF mit Plan und Ist und den Sachspenden als eigenem Abschnitt.*
+
+### Vermögensübersicht
+
+Zeigt das Geldvermögen der Kameradschaftskasse zum 31.12. nach dem Muster der LFV-Handreichung, in zwei Gruppen:
+
+1. **Kassenstand – Bankkonten und Barkasse:** Anfangsstand, Überschuss oder Fehlbetrag des Jahres, Überträge in die oder aus der Rücklage, Endstand und der Stand je Konto.
+2. **Rücklagenbestand – Sparbuch, Tages- und Festgeld:** Anfangsstand, Erträge wie Zinsen, Zuführungen und Entnahmen, Endstand und der Stand je Konto.
+
+Darunter steht die **Summe Sondervermögen (1) + (2)** mit der rechnerischen Probe gegen das Kassenbuch. Welches Konto zu welcher Gruppe gehört, ergibt sich aus der Kontoart unter *Einstellungen → Konten*: Sparbuch und Tages-/Festgeld zählen zur Rücklage, Girokonto, Barkasse und Sonstiges zum Kassenstand. Über **PDF** druckst du die Übersicht mit Feldern für die Unterschriften von Kassenverwalter, Kommandant und Kassenprüfern. Solange das Jahr nicht festgeschrieben ist, trägt das PDF das Wasserzeichen „ENTWURF“. Ist das Jahr festgeschrieben, zeigt der Reiter das Schloss *festgeschrieben*.
+
+<table>
+<tr>
+<td width="55%"><img src="images/windows/11_vermoegensuebersicht.png" alt="Vermögensübersicht in der App"></td>
+<td width="45%"><img src="images/berichte/vermoegensuebersicht.png" alt="Vermögensübersicht als PDF"></td>
+</tr>
+<tr>
+<td>Der Reiter Vermögensübersicht mit Kassenstand, Rücklagenbestand und Summe</td>
+<td>Die Vermögensübersicht als PDF, hier noch als Entwurf</td>
+</tr>
+</table>
 
 ### Wirtschaftsplan
 
@@ -378,7 +421,11 @@ Sachspenden sind kein Geld und gehören deshalb **nicht ins Kassenbuch**. Beispi
 
 <p align="center"><img src="images/berichte/sachspenden.png" alt="Sachspenden als PDF" width="520"></p>
 
-*Die Liste der Sachspenden zum Vorlesen bei der Generalversammlung.*
+*Die Liste der Sachspenden zum Vorlesen bei der Generalversammlung. Beim Gasgrill nennt die Spalte „Beleg“ den angehängten Kaufbeleg.*
+
+![Kaufbeleg mit zugeordneter Sachspende](images/windows/13_beleg_sachspende.png)
+
+*Ein Kaufbeleg unter Belege: Er gehört zur Sachspende „Gebrauchter Gasgrill“ und braucht deshalb keine Buchung. In der Liste trägt er das Geschenk-Symbol.*
 
 ### Kassenprüfung
 
@@ -397,11 +444,35 @@ Die zwei Kassenprüfer prüfen mindestens einmal jährlich vor der Hauptversamml
 
 ### Festschreiben
 
-Nach Kassenprüfung und Entlastung schreibst du das Jahr fest. Danach können Buchungen dieses Jahres weder angelegt noch geändert werden, auch ihre Belegzuordnungen sind gesperrt. Fehler korrigierst du im laufenden Jahr per Storno.
+Nach Kassenprüfung und Entlastung schreibst du das Jahr fest. Danach können Buchungen dieses Jahres weder angelegt noch geändert werden, auch ihre Belegzuordnungen und die Sachspenden des Jahres sind gesperrt. Fehler korrigierst du im laufenden Jahr per Storno.
+
+Die Jahre werden der Reihe nach festgeschrieben. Ist ein früheres Jahr noch offen, nennt die App es unter *Festschreiben ist noch nicht möglich*.
 
 Ein Prüfwert (SHA-256) verkettet alle Buchungen und Belege des Jahres mit dem Vorjahr. **Unveränderbarkeit prüfen** zeigt, ob alles unverändert ist.
 
 > **Achtung:** Festschreiben lässt sich nicht rückgängig machen. Mache es erst nach der Kassenprüfung.
+
+### Bericht Generalversammlung
+
+Der Kassenbericht zum Vorlesen in der Generalversammlung. Er ist aufgebaut wie ein Vortrag: Einleitung, Einnahmen und Ausgaben je Kostenstelle mit ihren Buchungen, Zusammenfassung mit Kassenbestand und Guthaben je Konto, Schlusssatz.
+
+- **Einleitung** und **Schlusssatz** sind vorbelegt und frei änderbar. In der Einleitung steht eine Zeile je Absatz.
+- Mit dem **Auge** blendest du einzelne Buchungen oder ganze Kostenstellen aus. Die Summen bleiben vollständig. Ausgeblendete Buchungen fasst die App als „weitere Posten“ zusammen. Das lässt sich unter *Zusammenfassung* abschalten.
+- Mit **+** fügst du eine eigene Zeile ein, optional mit Betrag, z. B. „Das entspricht einem Gewinn von …“. Mit der **Sprechblase** schreibst du eine Bemerkung zu einer Buchung.
+- Stornierte Buchungen und ihr Storno im selben Jahr zeigt der Bericht nicht, Umbuchungen auch nicht.
+- Unter der Einnahmen-Kostenstelle **Spenden** stehen die Sachspenden des Jahres als Information, siehe [Sachspenden](#sachspenden).
+- Alle Änderungen speichert die App je Jahr. **PDF exportieren** erzeugt den Bericht zum Ausdrucken.
+
+<table>
+<tr>
+<td width="55%"><img src="images/windows/12_gv_bericht.png" alt="Bericht Generalversammlung in der App"></td>
+<td width="45%"><img src="images/berichte/gv_bericht.png" alt="Kassenbericht für die Generalversammlung als PDF"></td>
+</tr>
+<tr>
+<td>In der App: eine Bemerkung zum Zuschuss, die Sachspenden unter „Spenden“ und eine eingefügte Zeile zum Sommerfest</td>
+<td>Derselbe Bericht als PDF zum Vorlesen</td>
+</tr>
+</table>
 
 ## 12. Einstellungen
 
