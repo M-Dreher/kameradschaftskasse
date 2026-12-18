@@ -367,7 +367,13 @@ Sachspenden sind kein Geld und gehören deshalb **nicht ins Kassenbuch**. Beispi
 - **Bei Gemeinde einreichen:** Öffne eine gespeicherte Sachspende und tippe auf **Bei Gemeinde einreichen**. Die App öffnet dein Mailprogramm mit einer Bitte um Freigabe an die Adresse unter *Einstellungen → Gemeinde*. Erst wenn du die E-Mail gesendet hast, gilt die Spende als eingereicht.
 - Solange die Gemeinde nicht geantwortet hat, steht die Spende unter **Aufgaben → Hinweise der Kasse** als offen. Kommt die Freigabe, öffnest du die Sachspende und tippst auf **Gemeinde-Freigabe erteilt**. Damit verschwindet der Hinweis. Ein versehentliches Abhaken nimmst du mit **Freigabe zurücknehmen** zurück.
 - Bleibende Gegenstände trägst du zusätzlich ins **Inventar** ein.
-- **Für die Generalversammlung:** **PDF** erzeugt die Liste „Sachspenden <Jahr>“ mit Summe zum Vorlesen. Im **Jahresabschluss-PDF** stehen die Sachspenden außerdem in einem eigenen Abschnitt „Sachspenden (nachrichtlich, nicht im Kassenbestand)“.
+- **Belege anhängen:** Kaufbelege des gespendeten Gegenstands (Wertnachweis) hängst du an die Sachspende. Eine Sachspende kann mehrere Belege haben, ein Sammelbeleg kann zu mehreren Sachspenden gehören. Es gibt zwei Wege:
+  - Im Dialog der Sachspende unter **Belege**: **Datei hinzufügen** oder **Abgelegten Beleg wählen**. Mit dem Kreuz am Beleg entfernst du ihn wieder. Gespeichert wird mit **Speichern**.
+  - Unter **Belege**: Beleg öffnen und unter *Zugeordnete Sachspenden* auf **Sachspende zuordnen** tippen. Dort wählst du eine vorhandene Sachspende oder **Neue Sachspende erstellen**. So ordnest du auch einen mit dem Handy gescannten Beleg zu, sobald er per Sync am PC liegt. Ein Beleg, der nur einer Sachspende gehört, trägt in der Liste ein Geschenk-Symbol.
+- **Angaben aus dem Beleg:** Beim Anhängen füllt die App leere Felder aus dem Beleg: den geschätzten Wert aus dem Betrag, den Spender aus *Beglichen durch* und den Gegenstand aus der Beschreibung. Bei einer neuen Sachspende übernimmt sie auch das Belegdatum, sofern es im Jahr der Liste liegt und du das Datum nicht selbst gewählt hast. Schon ausgefüllte Felder bleiben unverändert. Ein Hinweis im Dialog nennt die übernommenen Felder. Prüfe sie vor dem Speichern.
+- Ein Beleg mit Sachspende lässt sich nicht löschen. Löse vorher die Zuordnung.
+- **Für die Generalversammlung:** **PDF** erzeugt die Liste „Sachspenden <Jahr>“ mit Summe zum Vorlesen. Die Spalte **Beleg** nennt je Spende Name, Datum und Betrag der Belege. Im **Jahresabschluss-PDF** stehen die Sachspenden außerdem in einem eigenen Abschnitt „Sachspenden (nachrichtlich, nicht im Kassenbestand)“.
+- Im **Bericht Generalversammlung** stehen die Sachspenden als Information unter der Einnahmen-Kostenstelle **Spenden**: je Spende Spender, Gegenstand und geschätzter Wert, darunter die Belege, am Ende die Summe. Sie zählen nicht zu den Einnahmen und ändern keinen Betrag des Berichts. Ist die Kostenstelle *Spenden* ausgeblendet oder fehlt sie, stehen die Sachspenden am Ende der Einnahmen.
 - Nach dem Festschreiben sind die Sachspenden des Jahres gesperrt.
 
 <p align="center"><img src="images/berichte/sachspenden.png" alt="Sachspenden als PDF" width="520"></p>
@@ -482,6 +488,8 @@ Apple lässt Apps auf dem iPhone nur über den App Store oder über von Apple fr
 **Gibt es eine Datensicherung?** Ja. Unter *Einstellungen → Datensicherung* erstellt **Jetzt sichern** eine Datei (*.kkasse) mit Kassenbuch, Einstellungen und allen Belegen. **Sicherung wiederherstellen** spielt sie beim nächsten Start wieder ein. Lege die Sicherung auf einen USB-Stick oder ein anderes Laufwerk.
 
 **Wie nehme ich Sachspenden auf?** Unter *Berichte → Sachspenden*, siehe [Sachspenden](#sachspenden). Sachspenden gehören nicht ins Kassenbuch.
+
+**Warum fragt die App nach einer neuen Version, wenn ich für das nächste Jahr buche?** Jede Version unterstützt die Wirtschaftsjahre bis zu einem festen Jahr (diese Version bis 2027). Für spätere Jahre sind übergangsweise 10 Buchungen und Sachspenden erlaubt. Ab der 11. sperrt die App: Ein Fenster „Neue Version erforderlich“ meldet, dass nicht gespeichert wurde, und bietet ebenfalls **Jetzt herunterladen** an. Deine Eingaben bleiben im Dialog stehen. Nach jeder Übergangs-Erfassung erscheint ein Fenster, das du bestätigen musst. **Verstanden, mache ich später** schließt es, **Jetzt herunterladen** öffnet die Download-Seite der neuesten Version im Browser. In beiden Fällen ist die Erfassung gespeichert. Hast du dich im Jahr vertippt, korrigiere die Buchung per Storno.
 
 **Darf ich die App weitergeben?** Ja, die unveränderte Installationsdatei darf kostenlos weitergegeben werden. Details stehen unter [Copyright und Nutzung](#copyright-und-nutzung).
 
