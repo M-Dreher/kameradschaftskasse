@@ -82,7 +82,7 @@ Links steht die Navigation. Die Windows-App hat diese Bereiche:
 | Berichte | Kassenbericht, Jahresabschluss, Wirtschaftsplan, Inventar, Kassenprüfung, Festschreiben |
 | Sync | Abgleich mit dem Handy |
 | Einstellungen | Kasse, Konten, Kostenstellen, Mitglieder, Gemeinde, Programm |
-| Info | Version, Projektseite, Downloads, Datenschutz, Spende |
+| Info | Version, Projektseite, Downloads, Datenschutz, Unterstützen |
 
 Die Android-App zeigt nur **Aufgaben**, **Belege**, **Sync** und **Info**. Sie startet mit den Aufgaben. Die Bereiche wählst du unten in der Leiste.
 
@@ -364,6 +364,8 @@ Sachspenden sind kein Geld und gehören deshalb **nicht ins Kassenbuch**. Beispi
 
 - **Sachspende erfassen:** Datum, Spender, Gegenstand, geschätzter Wert (freiwillig), Verwendung (z. B. „Tombola Forellenfest“), angenommen durch (z. B. Kommandant), Bemerkung.
 - Liegt der Wert über 50 €, weist die App darauf hin, die Annahme mit der Gemeinde abzustimmen. Laut Handreichung nimmt der Kommandant Spenden bis 50 € an.
+- **Bei Gemeinde einreichen:** Öffne eine gespeicherte Sachspende und tippe auf **Bei Gemeinde einreichen**. Die App öffnet dein Mailprogramm mit einer Bitte um Freigabe an die Adresse unter *Einstellungen → Gemeinde*. Erst wenn du die E-Mail gesendet hast, gilt die Spende als eingereicht.
+- Solange die Gemeinde nicht geantwortet hat, steht die Spende unter **Aufgaben → Hinweise der Kasse** als offen. Kommt die Freigabe, öffnest du die Sachspende und tippst auf **Gemeinde-Freigabe erteilt**. Damit verschwindet der Hinweis. Ein versehentliches Abhaken nimmst du mit **Freigabe zurücknehmen** zurück.
 - Bleibende Gegenstände trägst du zusätzlich ins **Inventar** ein.
 - **Für die Generalversammlung:** **PDF** erzeugt die Liste „Sachspenden <Jahr>“ mit Summe zum Vorlesen. Im **Jahresabschluss-PDF** stehen die Sachspenden außerdem in einem eigenen Abschnitt „Sachspenden (nachrichtlich, nicht im Kassenbestand)“.
 - Nach dem Festschreiben sind die Sachspenden des Jahres gesperrt.
@@ -487,7 +489,7 @@ Apple lässt Apps auf dem iPhone nur über den App Store oder über von Apple fr
 
 **Mir fehlt eine Funktion oder etwas sollte anders sein.** Änderungswünsche oder Anfragen nach neuen Funktionen schickst du gern an [info.mdreher@gmx.de](mailto:info.mdreher@gmx.de). Ich versuche, sie nach Möglichkeit umzusetzen.
 
-**Was kostet die App?** Nichts. Die App ist in meiner Freizeit entstanden. Damit sie langfristig gepflegt werden kann und kostenlos bleibt, freue ich mich über Spenden, am liebsten jedes Jahr. Wie du das Projekt unterstützen kannst, steht in der [Kurzübersicht](KURZUEBERSICHT.md#unterstützen).
+**Was kostet die App?** Nichts. Die App ist in meiner Freizeit entstanden. Damit sie langfristig gepflegt werden kann und kostenlos bleibt, freue ich mich über freiwillige Unterstützung, am liebsten jedes Jahr. Wie du das Projekt unterstützen kannst, steht in der [Kurzübersicht](KURZUEBERSICHT.md#unterstützen).
 
 ## Copyright und Nutzung
 

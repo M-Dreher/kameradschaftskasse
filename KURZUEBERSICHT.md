@@ -6,7 +6,7 @@ Kassenbuch, Belege, Umsatzsteuermeldung und Jahresabschluss für die Kameradscha
 
 ## Das Wichtigste
 
-- **Kostenlos**, ohne Werbung und ohne Einschränkungen. Das Projekt lebt von Spenden, siehe [Unterstützen](#unterstützen).
+- **Kostenlos**, ohne Werbung und ohne Einschränkungen. Das Projekt wird durch freiwillige Unterstützung getragen, siehe [Unterstützen](#unterstützen).
 - **Lokal**: alle Daten bleiben auf deinen Geräten. Kein Server, keine Cloud, kein Konto.
 - **Windows** ist die Hauptinstanz des Kassiers. **Android** ist der Begleiter für unterwegs.
 - Entwickelt für die Feuerwehr Weiterdingen. Kasse, Gemeinde, Kostenstellen und Formular sind einstellbar, damit andere Wehren die App nutzen können.
@@ -78,13 +78,13 @@ Alle Bildschirme und Ausdrucke mit Erklärungen: [Rundgang in Bildern](BILDER.md
 
 Die Kameradschaftskasse ist in meiner Freizeit entstanden, an vielen Abenden und Wochenenden. Sie soll Kassiererinnen und Kassierern die Arbeit leichter machen, damit mehr Zeit für die Kameradschaft bleibt.
 
-Mein großer Wunsch ist, dass die App **dauerhaft kostenlos** bleibt und trotzdem gut gepflegt wird: Anpassungen an neue Vorgaben und Formulare, Fehlerbehebungen, neue Versionen von Windows und Android. Das gelingt, wenn sich das Projekt über Spenden trägt.
+Mein großer Wunsch ist, dass die App **dauerhaft kostenlos** bleibt und trotzdem gut gepflegt wird: Anpassungen an neue Vorgaben und Formulare, Fehlerbehebungen, neue Versionen von Windows und Android. Das gelingt, wenn sich das Projekt über freiwillige Unterstützung trägt.
 
-Wenn die App eurer Wehr hilft, freue ich mich sehr über eine Spende. Am meisten hilft eine regelmäßige Spende, zum Beispiel einmal im Jahr nach dem Jahresabschluss. Schon ein kleiner Betrag macht viel aus, wenn viele Wehren mitmachen.
+Wenn die App eurer Wehr hilft, freue ich mich sehr über eine freiwillige Unterstützung. Am meisten hilft eine regelmäßige, zum Beispiel einmal im Jahr nach dem Jahresabschluss. Schon ein kleiner Betrag macht viel aus, wenn viele Wehren mitmachen.
 
-**Bankverbindung:** folgt in Kürze.
+**Bankverbindung und Hinweise:** [Unterstützen](https://m-dreher.github.io/kameradschaftskasse/)
 
-Eine Spendenbescheinigung kann ich leider nicht ausstellen, da hinter dem Projekt kein gemeinnütziger Verein steht.
+Eine Spendenquittung kann ich leider nicht ausstellen, da hinter dem Projekt kein gemeinnütziger Verein steht.
 
 Herzlichen Dank an alle, die das Projekt unterstützen!
 

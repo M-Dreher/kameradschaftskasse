@@ -34,7 +34,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 </style>
 </head>
 <body>
-<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="BILDER.html">Bilder</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a></header>
+<header><a href="KURZUEBERSICHT.html">Kurzübersicht</a><a href="BENUTZERHANDBUCH.html">Benutzerhandbuch</a><a href="BILDER.html">Bilder</a><a href="GEMEINDE.html">Für die Gemeinde</a><a href="DATENSCHUTZ.html">Datenschutz</a><a href="UNTERSTUETZEN.html">Unterstützen</a></header>
 <main>
 <p align="center"><img src="images/logo.svg" alt="Kameradschaftskasse" width="420"></p>
 
@@ -43,7 +43,10 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p><strong>Kurz gesagt:</strong> Alle Kassendaten bleiben auf deinen eigenen Geräten. Es gibt keinen Server, keine Cloud, kein Benutzerkonto, keine Werbung und kein Tracking.</p>
 <p><img alt="Datenfluss: alles bleibt auf den eigenen Geräten" src="images/datenfluss.svg" /></p>
 <h2 id="1-verantwortlicher">1. Verantwortlicher</h2>
-<p>Martin Dreher, Deutschland</p>
+<p>Martin Dreher
+Flückigerstraße 14
+78247 Hilzingen
+Deutschland</p>
 <p>E-Mail: <a href="mailto:info.mdreher@gmx.de">info.mdreher@gmx.de</a></p>
 <p>Anfragen zum Datenschutz beantworte ich per E-Mail.</p>
 <p>Für die Daten, die du in der App erfasst, bist du bzw. deine Feuerwehr und Gemeinde verantwortlich. Der Entwickler erhält diese Daten nicht.</p>
@@ -64,22 +67,25 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p>Für die Umsatzsteuermeldung öffnet die Windows-App dein eigenes E-Mail-Programm mit einer vorbereiteten Nachricht und dem PDF im Anhang. Versendet wird die E-Mail nur, wenn du sie selbst absendest, und zwar über dein Postfach. Die App speichert keine Zugangsdaten zu deinem Postfach.</p>
 <h2 id="5-update-prüfung-windows-abschaltbar">5. Update-Prüfung (Windows, abschaltbar)</h2>
 <p>Beim Start fragt die Windows-App bei GitHub (GitHub Inc., USA) nach, ob eine neuere Version verfügbar ist. Übertragen werden nur die technisch nötigen Verbindungsdaten (z. B. IP-Adresse) und eine allgemeine Programmkennung, keine Kassendaten und keine Gerätekennung. Du kannst die Prüfung unter <em>Einstellungen → Programm</em> abschalten.</p>
-<h2 id="6-abgleich-zwischen-deinen-geräten-sync">6. Abgleich zwischen deinen Geräten (Sync)</h2>
+<h2 id="6-freiwillige-unterstützung-nur-windows">6. Freiwillige Unterstützung (nur Windows)</h2>
+<p>Die Windows-App enthält einen Button <em>Unterstützen</em>. Er öffnet in deinem Browser die Seite <a href="https://m-dreher.github.io/kameradschaftskasse/">https://m-dreher.github.io/kameradschaftskasse/</a> mit meiner Bankverbindung. Die App selbst übermittelt dabei nichts, und es gibt keine Käufe in der App. Die Android-App enthält diesen Button nicht.
+Die Seite wird über GitHub Pages (GitHub Inc., USA) ausgeliefert. GitHub verarbeitet dabei technisch nötige Verbindungsdaten wie deine IP-Adresse, es gilt dessen Datenschutzerklärung. Die Unterstützung erfolgt per Überweisung. Dabei erhalte ich über meine Bank Name, IBAN, Betrag und Verwendungszweck. Ich nutze diese Angaben nur für die Buchführung und die Steuer und gebe sie nicht weiter. Eine Gegenleistung gibt es nicht.</p>
+<h2 id="7-abgleich-zwischen-deinen-geräten-sync">7. Abgleich zwischen deinen Geräten (Sync)</h2>
 <p>Für den Abgleich zwischen der Android-App und dem Windows-PC werden Daten direkt im lokalen WLAN übertragen. Die Übertragung ist verschlüsselt und funktioniert nur zwischen Geräten, die du vorher per QR-Code oder Kopplungscode gekoppelt hast. Die Daten laufen nicht über das Internet und nicht über einen Server des Entwicklers. Du kannst die Kopplung jederzeit aufheben.</p>
 <p>Übertragen werden Belege, Aufgaben und die Mitgliederliste (einschließlich IBANs, falls erfasst).</p>
-<h2 id="7-berechtigungen-android">7. Berechtigungen (Android)</h2>
+<h2 id="8-berechtigungen-android">8. Berechtigungen (Android)</h2>
 <ul>
 <li><strong>Kamera</strong>: um Belege zu fotografieren bzw. zu scannen und den Kopplungs-QR-Code zu lesen. Die Fotos bleiben in der App. Die Texterkennung (Google ML Kit) läuft auf dem Gerät. Bilder und erkannter Text werden nicht übertragen. ML Kit sendet laut Google jedoch Leistungs- und Nutzungsmetriken der Erkennung (z. B. Gerätetyp, Laufzeit) an Google, siehe <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a>.</li>
 <li><strong>Benachrichtigungen</strong>: für Erinnerungen an fällige Aufgaben. Sie werden nur auf dem Gerät geplant und angezeigt.</li>
 <li><strong>Lokales Netzwerk / WLAN</strong>: für den Abgleich mit dem Windows-PC.</li>
 </ul>
-<h2 id="8-besondere-hinweise-zu-bankdaten">8. Besondere Hinweise zu Bankdaten</h2>
+<h2 id="9-besondere-hinweise-zu-bankdaten">9. Besondere Hinweise zu Bankdaten</h2>
 <p>IBANs von Mitgliedern speicherst du freiwillig, damit Auslagen erstattet werden können. Sie liegen nur in der lokalen Datenbank und werden nur beim Sync an dein gekoppeltes Handy übertragen. Sichere deine Geräte und Datensicherungen entsprechend (Geräte-Sperre, Festplattenverschlüsselung).</p>
-<h2 id="9-löschung">9. Löschung</h2>
+<h2 id="10-löschung">10. Löschung</h2>
 <p>Wenn du die App deinstallierst, werden alle Daten auf dem Gerät gelöscht. Unter Windows bleibt der Datenordner zur Sicherheit erhalten und kann manuell gelöscht werden. Festgeschriebene Wirtschaftsjahre können aus Gründen der Unveränderbarkeit (GoBD) nicht in der App geändert werden. Gesetzliche Aufbewahrungsfristen legt deine Gemeinde fest.</p>
-<h2 id="10-deine-rechte">10. Deine Rechte</h2>
+<h2 id="11-deine-rechte">11. Deine Rechte</h2>
 <p>Da der Entwickler keine personenbezogenen Daten erhält, kann er keine Auskunft über gespeicherte Daten erteilen. Du hast jederzeit die volle Kontrolle über die Daten auf deinen Geräten. Für Mitglieder, deren Daten du erfasst, gelten die Rechte auf Auskunft, Berichtigung und Löschung gegenüber deiner Feuerwehr bzw. Gemeinde als verantwortlicher Stelle.</p>
-<h2 id="11-änderungen">11. Änderungen</h2>
+<h2 id="12-änderungen">12. Änderungen</h2>
 <p>Wird die App erweitert, passe ich diese Erklärung an. Das Datum oben zeigt den Stand.</p>
 <p>Der <a href="README.md#haftungsausschluss">Haftungsausschluss</a> gilt auch für diese Erklärung. Sie ist keine Rechtsberatung.</p>
 </main>

@@ -9,7 +9,7 @@ einer Freiwilligen Feuerwehr (Sondervermögen nach § 18 Feuerwehrgesetz Baden-W
 - **Android**: Begleiter fürs Handy. Damit erfasst du Belege, wirst an offene Aufgaben erinnert
   und gleichst die Daten im WLAN mit dem Windows-PC ab.
 
-Die App ist **kostenlos**. Sie ist in meiner Freizeit entstanden und lebt von Spenden,
+Die App ist **kostenlos**. Sie ist in meiner Freizeit entstanden und wird durch freiwillige Unterstützung getragen,
 siehe [Unterstützen](#unterstützen).
 
 ![Übersicht der Windows-App mit Kassenstand und offenen Aufgaben](images/windows/01_uebersicht.png)
@@ -67,6 +67,7 @@ installierst du die App über Google Play. Updates kommen automatisch über den 
 | Benutzerhandbuch | [BENUTZERHANDBUCH.md](BENUTZERHANDBUCH.md) | [BENUTZERHANDBUCH.html](BENUTZERHANDBUCH.html) |
 | Informationen für die Gemeinde | [GEMEINDE.md](GEMEINDE.md) | [GEMEINDE.html](GEMEINDE.html) |
 | Datenschutzerklärung | [DATENSCHUTZ.md](DATENSCHUTZ.md) | [DATENSCHUTZ.html](DATENSCHUTZ.html) |
+| Unterstützen | [UNTERSTUETZEN.md](UNTERSTUETZEN.md) | [UNTERSTUETZEN.html](UNTERSTUETZEN.html) |
 
 ## Wünsche und Ideen
 
@@ -81,15 +82,15 @@ Kameradschaft bleibt.
 
 Mein großer Wunsch ist, dass die App **dauerhaft kostenlos** bleibt und trotzdem gut gepflegt
 wird: Anpassungen an neue Vorgaben und Formulare, Fehlerbehebungen, neue Versionen von Windows
-und Android. Das gelingt, wenn sich das Projekt über Spenden trägt.
+und Android. Das gelingt, wenn sich das Projekt über freiwillige Unterstützung trägt.
 
-Wenn die App eurer Wehr hilft, freue ich mich sehr über eine Spende. Am meisten hilft eine
-regelmäßige Spende, zum Beispiel einmal im Jahr nach dem Jahresabschluss. Schon ein kleiner
+Wenn die App eurer Wehr hilft, freue ich mich sehr über eine freiwillige Unterstützung. Am meisten hilft eine
+regelmäßige, zum Beispiel einmal im Jahr nach dem Jahresabschluss. Schon ein kleiner
 Betrag macht viel aus, wenn viele Wehren mitmachen.
 
-**Bankverbindung:** folgt in Kürze.
+**Bankverbindung und Hinweise:** [Unterstützen](https://m-dreher.github.io/kameradschaftskasse/)
 
-Eine Spendenbescheinigung kann ich leider nicht ausstellen, da hinter dem Projekt kein
+Eine Spendenquittung kann ich leider nicht ausstellen, da hinter dem Projekt kein
 gemeinnütziger Verein steht.
 
 Herzlichen Dank an alle, die das Projekt unterstützen!
@@ -98,6 +99,14 @@ Herzlichen Dank an alle, die das Projekt unterstützen!
 
 Alle Daten bleiben auf deinen Geräten. Es gibt keinen Server, keine Cloud und kein Konto.
 Details: [Datenschutzerklärung](DATENSCHUTZ.md).
+
+## Impressum
+Angaben nach § 5 DDG:
+
+Martin Dreher  
+Flückigerstraße 14  
+78247 Hilzingen  
+E-Mail: [info.mdreher@gmx.de](mailto:info.mdreher@gmx.de)
 
 ## Copyright und Nutzung
 
