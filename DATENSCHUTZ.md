@@ -78,4 +78,4 @@ Da der Entwickler keine personenbezogenen Daten erhält, kann er keine Auskunft 
 
 Wird die App erweitert, passe ich diese Erklärung an. Das Datum oben zeigt den Stand.
 
-Der [Haftungsausschluss](README.md#haftungsausschluss) gilt auch für diese Erklärung. Sie ist keine Rechtsberatung.
+Der [Haftungsausschluss](BENUTZERHANDBUCH.md#haftungsausschluss) gilt auch für diese Erklärung. Sie ist keine Rechtsberatung.
