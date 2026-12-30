@@ -5,7 +5,7 @@
 Kassenbuch, Belege, Umsatzsteuermeldung und Jahresabschluss für die Kameradschaftskasse
 einer Freiwilligen Feuerwehr (Sondervermögen nach § 18 Feuerwehrgesetz Baden-Württemberg).
 
-- **Windows**: das Programm für den Kassier (Kassenbuch, Meldungen, Berichte).
+- **Windows**: das Programm für den Kassier (Kassenbuch, Kontoauszug-Import, Meldungen, Berichte).
 - **Android**: Begleiter fürs Handy. Damit erfasst du Belege, wirst an offene Aufgaben erinnert
   und gleichst die Daten im WLAN mit dem Windows-PC ab.
 

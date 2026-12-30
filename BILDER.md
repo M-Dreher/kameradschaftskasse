@@ -32,7 +32,7 @@ Die Startseite zeigt den Kassenstand mit allen Konten, die offenen Aufgaben und 
 
 ![Kassenbuch](images/windows/02_kassenbuch.png)
 
-Oben stehen Anfangsbestand, Einnahmen, Ausgaben, Kassenstand und die Zahl der Buchungen ohne Belegdatei. Jede Kostenstelle hat eine eigene Spalte. Das Symbol neben der Belegnummer zeigt, ob eine Belegdatei zugeordnet ist (grüne Büroklammer) oder fehlt (oranges Ausrufezeichen). Neue Buchungen legst du rechts unten mit **Buchung** an.
+Oben stehen Anfangsbestand, Einnahmen, Ausgaben, Kassenstand und die Zahl der Buchungen ohne Belegdatei. Jede Kostenstelle hat eine eigene Spalte. Das Symbol neben der Belegnummer zeigt, ob eine Belegdatei zugeordnet ist (grüne Büroklammer, ein Klick öffnet den Beleg) oder fehlt (oranges Ausrufezeichen). Neue Buchungen legst du rechts unten mit **Buchung** an. Oben rechts liest **Kontoauszug importieren** die Umsätze der Bank ein und zeigt, was im Kassenbuch noch fehlt.
 
 ### Belege
 
@@ -87,6 +87,24 @@ Der Kassenbericht zum Vorlesen: Kostenstellen mit ihren Buchungen. Mit dem Auge 
 ![Kaufbeleg mit zugeordneter Sachspende](images/windows/13_beleg_sachspende.png)
 
 Ein Kaufbeleg, der zur Sachspende „Gebrauchter Gasgrill“ gehört. Er braucht keine Buchung, die App weist ihn deshalb nicht als „ohne Buchung“ aus. In der Liste trägt er das Geschenk-Symbol. **Sachspende zuordnen** verbindet einen Beleg mit einer vorhandenen oder neuen Sachspende.
+
+### Kontoauszug importieren
+
+![Kontoauszug importieren mit Detailbereich](images/windows/14_kontoauszug_import.png)
+
+Die Umsätze der Bank im Abgleich mit dem Kassenbuch: Wiederkehrende Posten wie Kontoführung oder Homepage hat eine Regel schon vorbelegt, die Spende fehlt noch, zwei Zeilen sind vermutlich schon gebucht und lassen sich mit der Buchung verknüpfen. Rechts stehen zur gewählten Zeile die Buchungen in der Nähe und die Belege ohne Buchung. **Übernehmen** legt die Buchungen an und hängt den Kontoauszug als Beleg an.
+
+### Kontoauszug als Tabelle
+
+![Kontoauszug als Tabelle](images/windows/15_kontoauszug_tabelle.png)
+
+Ein Klick auf die Büroklammer einer importierten Buchung öffnet den Kontoauszug als Tabelle und springt zur passenden Zeile. Die Originaldatei lässt sich herunterladen oder mit einem anderen Programm öffnen.
+
+### Eigenbeleg für eine Einnahme
+
+![Eigenbeleg als Einnahme-Ermittlung](images/windows/16_eigenbeleg_einnahme.png)
+
+Ein Eigenbeleg kann auch eine Einnahme herleiten, hier den Erlös des Sommerfests aus dem Kassensturz der Festkasse. Schon gebuchte Posten wie Wechselgeld und Tombola übernimmst du mit dem Listen-Symbol, die App zieht sie ab.
 
 ### Einstellungen
 
@@ -185,6 +203,10 @@ Soll- und Ist-Bestand je Konto, die geprüften Punkte und das Ergebnis, mit Unte
 ![Eigenbeleg](images/berichte/eigenbeleg.png)
 
 Für Ausgaben ohne Quittung, etwa Gutscheine oder Trinkgeld: Positionen mit Zweck und Empfänger, Begründung und Unterschriftsfelder.
+
+### Eigenbeleg zur Ermittlung einer Einnahme
+![Eigenbeleg zur Ermittlung einer Einnahme](images/berichte/eigenbeleg_einnahme.png)
+Der Erlös des Sommerfests: Kassensturz der Festkasse abzüglich Wechselgeld und Tombola. Die Spalte „Gebucht unter“ nennt die Beleg-Nr. der verrechneten Buchungen.
 
 ### Inventarverzeichnis
 

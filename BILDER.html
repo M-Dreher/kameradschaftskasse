@@ -57,7 +57,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p>Die Startseite zeigt den Kassenstand mit allen Konten, die offenen Aufgaben und offene Umsatzsteuermeldungen. Gibt es eine neue Version, erscheint hier auch ein Hinweis zum Herunterladen.</p>
 <h3 id="kassenbuch">Kassenbuch</h3>
 <p><img alt="Kassenbuch" src="images/windows/02_kassenbuch.png" /></p>
-<p>Oben stehen Anfangsbestand, Einnahmen, Ausgaben, Kassenstand und die Zahl der Buchungen ohne Belegdatei. Jede Kostenstelle hat eine eigene Spalte. Das Symbol neben der Belegnummer zeigt, ob eine Belegdatei zugeordnet ist (grüne Büroklammer) oder fehlt (oranges Ausrufezeichen). Neue Buchungen legst du rechts unten mit <strong>Buchung</strong> an.</p>
+<p>Oben stehen Anfangsbestand, Einnahmen, Ausgaben, Kassenstand und die Zahl der Buchungen ohne Belegdatei. Jede Kostenstelle hat eine eigene Spalte. Das Symbol neben der Belegnummer zeigt, ob eine Belegdatei zugeordnet ist (grüne Büroklammer, ein Klick öffnet den Beleg) oder fehlt (oranges Ausrufezeichen). Neue Buchungen legst du rechts unten mit <strong>Buchung</strong> an. Oben rechts liest <strong>Kontoauszug importieren</strong> die Umsätze der Bank ein und zeigt, was im Kassenbuch noch fehlt.</p>
 <h3 id="belege">Belege</h3>
 <p><img alt="Belege mit geöffnetem Beleg" src="images/windows/03_belege.png" /></p>
 <p>Links stehen alle Belege, rechts der gewählte Beleg mit seinen Angaben und dem Dokument. Die grüne Meldung „Datei unverändert“ bestätigt über die Prüfsumme, dass die Datei seit dem Ablegen nicht verändert wurde. <strong>Kassenbucheintrag erstellen</strong> legt aus dem Beleg eine Buchung an.</p>
@@ -85,6 +85,15 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <h3 id="beleg-einer-sachspende">Beleg einer Sachspende</h3>
 <p><img alt="Kaufbeleg mit zugeordneter Sachspende" src="images/windows/13_beleg_sachspende.png" /></p>
 <p>Ein Kaufbeleg, der zur Sachspende „Gebrauchter Gasgrill“ gehört. Er braucht keine Buchung, die App weist ihn deshalb nicht als „ohne Buchung“ aus. In der Liste trägt er das Geschenk-Symbol. <strong>Sachspende zuordnen</strong> verbindet einen Beleg mit einer vorhandenen oder neuen Sachspende.</p>
+<h3 id="kontoauszug-importieren">Kontoauszug importieren</h3>
+<p><img alt="Kontoauszug importieren mit Detailbereich" src="images/windows/14_kontoauszug_import.png" /></p>
+<p>Die Umsätze der Bank im Abgleich mit dem Kassenbuch: Wiederkehrende Posten wie Kontoführung oder Homepage hat eine Regel schon vorbelegt, die Spende fehlt noch, zwei Zeilen sind vermutlich schon gebucht und lassen sich mit der Buchung verknüpfen. Rechts stehen zur gewählten Zeile die Buchungen in der Nähe und die Belege ohne Buchung. <strong>Übernehmen</strong> legt die Buchungen an und hängt den Kontoauszug als Beleg an.</p>
+<h3 id="kontoauszug-als-tabelle">Kontoauszug als Tabelle</h3>
+<p><img alt="Kontoauszug als Tabelle" src="images/windows/15_kontoauszug_tabelle.png" /></p>
+<p>Ein Klick auf die Büroklammer einer importierten Buchung öffnet den Kontoauszug als Tabelle und springt zur passenden Zeile. Die Originaldatei lässt sich herunterladen oder mit einem anderen Programm öffnen.</p>
+<h3 id="eigenbeleg-für-eine-einnahme">Eigenbeleg für eine Einnahme</h3>
+<p><img alt="Eigenbeleg als Einnahme-Ermittlung" src="images/windows/16_eigenbeleg_einnahme.png" /></p>
+<p>Ein Eigenbeleg kann auch eine Einnahme herleiten, hier den Erlös des Sommerfests aus dem Kassensturz der Festkasse. Schon gebuchte Posten wie Wechselgeld und Tombola übernimmst du mit dem Listen-Symbol, die App zieht sie ab.</p>
 <h3 id="einstellungen">Einstellungen</h3>
 <p><img alt="Einstellungen" src="images/windows/07_einstellungen.png" /></p>
 <p>Hier pflegst du die Angaben zur Kasse, die Konten mit Anfangsbestand und die Kostenstellen. Weiter unten folgen Mitglieder, Gemeinde, Programm und Datensicherung.</p>
@@ -152,6 +161,9 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <h3 id="eigenbeleg">Eigenbeleg</h3>
 <p><img alt="Eigenbeleg" src="images/berichte/eigenbeleg.png" /></p>
 <p>Für Ausgaben ohne Quittung, etwa Gutscheine oder Trinkgeld: Positionen mit Zweck und Empfänger, Begründung und Unterschriftsfelder.</p>
+<h3 id="eigenbeleg-zur-ermittlung-einer-einnahme">Eigenbeleg zur Ermittlung einer Einnahme</h3>
+<p><img alt="Eigenbeleg zur Ermittlung einer Einnahme" src="images/berichte/eigenbeleg_einnahme.png" />
+Der Erlös des Sommerfests: Kassensturz der Festkasse abzüglich Wechselgeld und Tombola. Die Spalte „Gebucht unter“ nennt die Beleg-Nr. der verrechneten Buchungen.</p>
 <h3 id="inventarverzeichnis">Inventarverzeichnis</h3>
 <p><img alt="Inventarverzeichnis" src="images/berichte/inventar.png" /></p>
 <p>Alle Gegenstände der Kasse mit Anzahl, Anschaffung, Standort und Wert zum Stichtag.</p>

@@ -92,13 +92,17 @@ Die Android-App zeigt nur **Aufgaben**, **Belege**, **Sync** und **Info**. Sie s
 
 ## 5. Buchen im Kassenbuch
 
-Das Kassenbuch zeigt das gewählte Jahr mit Anfangsbestand, den Buchungen, einer Spalte je Kostenstelle und dem laufenden Kassenstand. Oben wählst du das Jahr und bei Bedarf ein einzelnes Konto.
+Das Kassenbuch zeigt das gewählte Jahr mit Anfangsbestand, den Buchungen, einer Spalte je Kostenstelle und dem laufenden Kassenstand. Oben wählst du das Jahr und bei Bedarf ein einzelnes Konto. Daneben liest **Kontoauszug importieren** die Umsätze deiner Bank ein, siehe [Kontoauszug importieren](#kontoauszug-importieren).
 
 ![Kassenbuch](images/windows/02_kassenbuch.png)
 
-*Oben die Summen des Jahres und die Zahl der Buchungen ohne Belegdatei. Neben der Belegnummer zeigt eine grüne Büroklammer einen zugeordneten Beleg, ein oranges Ausrufezeichen einen fehlenden. Über die drei Punkte am Zeilenanfang bearbeitest oder stornierst du eine Buchung.*
+*Oben die Summen des Jahres und die Zahl der Buchungen ohne Belegdatei, rechts daneben „Kontoauszug importieren“. Neben der Belegnummer zeigt eine grüne Büroklammer einen zugeordneten Beleg (anklicken öffnet ihn), ein oranges Ausrufezeichen einen fehlenden. Über die drei Punkte am Zeilenanfang bearbeitest oder stornierst du eine Buchung.*
 
 **Beleg ansehen:** Ein Klick auf die grüne Büroklammer öffnet den Beleg. Hat die Buchung mehrere, wählst du zuerst aus. Ein eingelesener Kontoauszug öffnet sich als Tabelle mit allen Umsätzen: Die Zeile dieser Buchung ist farbig markiert und wird direkt angesprungen. Übernommene oder verknüpfte Zeilen tragen ein Ketten-Symbol. Mit *Herunterladen …* speicherst du die Originaldatei an einem Ort deiner Wahl, mit *Mit Programm öffnen* öffnest du sie z. B. in Excel. Unter *Belege* zeigt die Vorschau eines Kontoauszugs dieselbe Tabelle.
+
+![Kontoauszug als Tabelle](images/windows/15_kontoauszug_tabelle.png)
+
+*Der Kontoauszug zur Homepage-Buchung vom November: Zeile 2 ist markiert, die schon übernommenen Zeilen tragen rechts das Ketten-Symbol.*
 
 **Sortieren:** Klicke auf eine Spaltenüberschrift (Datum, Bezeichnung, Beleg, Konto, eine Kostenstelle oder Kassenstand), um danach zu sortieren. Ein zweiter Klick dreht die Reihenfolge um. Beleg-Nummern werden als Zahlen sortiert (2 vor 10), „Buch“ und leere Felder stehen am Ende. Der Kassenstand jeder Zeile bleibt der zeitlich laufende Stand. Die Summenzeile steht immer unten. Mit einem Klick auf „Datum“ kommst du zur gewohnten zeitlichen Reihenfolge zurück.
 
@@ -171,6 +175,10 @@ Vorgemerkte Umsätze und Umsätze in fremder Währung werden übersprungen.
 - die Angaben der Bank (Name, IBAN, Verwendungszweck),
 - die **Buchungen im Kassenbuch** auf diesem Konto: alle im Zeitraum von 7 Tagen vor bis 7 Tage nach dem Datum der Bankzeile, dazu Buchungen mit gleichem Betrag bis 60 Tage entfernt. Mit *früher* und *später* erweiterst du den Zeitraum jeweils um eine Woche, *zurücksetzen* stellt ihn wieder auf ±7 Tage. Die Buchung, die die App als passend erkannt hat, ist markiert. Über die Büroklammer siehst du ihren Beleg. Mit dem **Ketten-Symbol** verknüpfst du die Bankzeile mit einer Buchung, statt neu zu buchen. Gehört eine Bankzeile zu **mehreren** Buchungen, klickst du bei jeder das Ketten-Symbol an (**Sammelverknüpfung**). Ein Beispiel ist eine Bargeldeinzahlung, die aus Erlös, Eigenanteil und zurückgelegtem Wechselgeld besteht, abzüglich bar bezahlter Ausgaben. Die App zeigt die laufende Summe und wie viel noch fehlt. Übernommen wird erst, wenn die Buchungen zusammen genau den Betrag der Bankzeile ergeben. Jede Buchung kann nur zu einer Bankzeile gehören.
 - die **Belege ohne Buchung** mit gleichem Betrag oder Datum in der Nähe. Ein Klick zeigt das Dokument unten im Detailbereich. Angekreuzte Belege werden der neuen Buchung beim Übernehmen zusätzlich zum Kontoauszug zugeordnet.
+
+![Kontoauszug importieren mit Detailbereich](images/windows/14_kontoauszug_import.png)
+
+*Links die Zeilen des Kontoauszugs nach Gruppen: Kontoführung, Porto und Homepage hat eine Regel erkannt, die Spende fehlt noch im Kassenbuch, zwei Zeilen sind vermutlich schon gebucht. Rechts der Detailbereich zur gewählten Homepage-Zeile mit den Buchungen in der Nähe.*
 
 Passt genau ein offener Beleg (gleicher Betrag, Datum höchstens 14 Tage entfernt) und passt er zu keiner anderen Zeile, kreuzt die App ihn schon vor. Die Zeile zeigt dann eine Büroklammer, im Detailbereich steht „automatisch vorgeschlagen“. Nimm das Kreuz weg, wenn der Beleg nicht dazugehört.
 
@@ -262,6 +270,14 @@ Für Ausgaben ohne Rechnung oder Quittung, z. B. Gutscheine, Botenlöhne oder Tr
 - Das ist buchhalterisch sauber: Das Saldierungsverbot gilt für die Buchungen, nicht für die Nebenrechnung auf dem Beleg.
 
 Für Ausgaben bleiben Minusbeträge gesperrt, weil eine Ausgabe nicht mit Einnahmen verrechnet werden darf.
+
+![Eigenbeleg als Einnahme-Ermittlung](images/windows/16_eigenbeleg_einnahme.png)
+
+*Der Erlös des Sommerfests aus dem Kassensturz der Festkasse: Wechselgeld und Tombola sind schon gebucht und werden abgezogen. Unter „Gebucht unter“ steht die Beleg-Nr. der übernommenen Buchung.*
+
+<p align="center"><img src="images/berichte/eigenbeleg_einnahme.png" alt="Eigenbeleg zur Ermittlung einer Einnahme als PDF" width="420"></p>
+
+*Das PDF dazu mit dem Untertitel „Ermittlung der Einnahme“ und der Spalte „Gebucht unter“.*
 
 ### E-Rechnungen
 

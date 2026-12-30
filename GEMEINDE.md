@@ -74,7 +74,8 @@ Für die Gemeinde Hilzingen gibt es eine Schaltfläche, die die Werte übernimmt
 ![Kassenjahr](images/jahreslauf.svg)
 
 - **Kassenbuch** mit mehreren Konten (z. B. Girokonto, Sparbuch, Barkasse), Kostenstellen und laufendem Kassenstand. Die Kostenstellen sind konfigurierbar, es gibt Vorlagen nach Weiterdingen und nach der LFV-Handreichung.
-- **Belege** per Scan, Foto oder Datei. Eigenbelege für Ausgaben ohne Quittung. E-Rechnungen (XRechnung, ZUGFeRD) werden angezeigt.
+- **Belege** per Scan, Foto oder Datei. Eigenbelege für Ausgaben ohne Quittung und zur nachvollziehbaren Ermittlung von Einnahmen, z. B. des Festerlöses aus einer Bargeldeinzahlung. E-Rechnungen (XRechnung, ZUGFeRD) werden angezeigt.
+- **Kontoauszug-Import:** Die Umsätze der Bank (CAMT, CSV, MT940) werden mit dem Kassenbuch abgeglichen. Die App zeigt, was noch nicht gebucht ist. Der Kontoauszug wird als Beleg zu den Buchungen abgelegt.
 - **Vier-Augen-Prinzip:** Bei Ausgaben wird festgehalten, wer sie angeordnet hat.
 - **Wirtschaftsplan** vor Jahresbeginn, im Jahresabschluss neben dem Ist.
 - **Vermögensübersicht** zum 31.12. nach dem Muster der LFV-Handreichung: Kassenstand und Rücklagenbestand.
