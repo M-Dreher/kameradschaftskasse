@@ -34,7 +34,7 @@ siehe [Unterstützen](#unterstützen).
 
 | Plattform | Bezugsquelle |
 |---|---|
-| Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter **[Releases](../../releases/latest)** |
+| Windows 10/11 (64 Bit) | `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter **[Releases](https://github.com/M-Dreher/kameradschaftskasse/releases/latest)** |
 | Android | **Google Play**, zurzeit noch in der Testphase. Zugang zur Testversion siehe [Installation unter Android](#installation-unter-android) |
 | iPhone, iPad, Mac | keine App. Belege lassen sich trotzdem erfassen, siehe [Häufige Fragen im Benutzerhandbuch](BENUTZERHANDBUCH.md#ich-habe-ein-iphone-oder-einen-mac-was-kann-ich-tun) |
 

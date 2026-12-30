@@ -40,7 +40,7 @@ Der typische Weg eines Belegs:
 
 ### Windows 10/11 (64 Bit)
 
-1. Lade `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter [Releases](../../releases/latest) herunter und starte sie.
+1. Lade `Kameradschaftskasse-Setup-x.y.z (build n).exe` unter [Releases](https://github.com/M-Dreher/kameradschaftskasse/releases/latest) herunter und starte sie.
 2. Windows SmartScreen meldet eventuell „Der Computer wurde durch Windows geschützt“. Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**. Die Meldung erscheint, weil die Setup-Datei nicht kostenpflichtig zertifiziert ist.
 3. Folge dem Assistenten. Administratorrechte brauchst du nicht.
 
