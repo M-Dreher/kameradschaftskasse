@@ -146,6 +146,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p>Das Kassenbuch zeigt das gewählte Jahr mit Anfangsbestand, den Buchungen, einer Spalte je Kostenstelle und dem laufenden Kassenstand. Oben wählst du das Jahr und bei Bedarf ein einzelnes Konto.</p>
 <p><img alt="Kassenbuch" src="images/windows/02_kassenbuch.png" /></p>
 <p><em>Oben die Summen des Jahres und die Zahl der Buchungen ohne Belegdatei. Neben der Belegnummer zeigt eine grüne Büroklammer einen zugeordneten Beleg, ein oranges Ausrufezeichen einen fehlenden. Über die drei Punkte am Zeilenanfang bearbeitest oder stornierst du eine Buchung.</em></p>
+<p><strong>Beleg ansehen:</strong> Ein Klick auf die grüne Büroklammer öffnet den Beleg. Hat die Buchung mehrere, wählst du zuerst aus. Ein eingelesener Kontoauszug öffnet sich als Tabelle mit allen Umsätzen: Die Zeile dieser Buchung ist farbig markiert und wird direkt angesprungen. Übernommene oder verknüpfte Zeilen tragen ein Ketten-Symbol. Mit <em>Herunterladen …</em> speicherst du die Originaldatei an einem Ort deiner Wahl, mit <em>Mit Programm öffnen</em> öffnest du sie z. B. in Excel. Unter <em>Belege</em> zeigt die Vorschau eines Kontoauszugs dieselbe Tabelle.</p>
 <p><strong>Sortieren:</strong> Klicke auf eine Spaltenüberschrift (Datum, Bezeichnung, Beleg, Konto, eine Kostenstelle oder Kassenstand), um danach zu sortieren. Ein zweiter Klick dreht die Reihenfolge um. Beleg-Nummern werden als Zahlen sortiert (2 vor 10), „Buch“ und leere Felder stehen am Ende. Der Kassenstand jeder Zeile bleibt der zeitlich laufende Stand. Die Summenzeile steht immer unten. Mit einem Klick auf „Datum“ kommst du zur gewohnten zeitlichen Reihenfolge zurück.</p>
 <h3 id="neue-buchung">Neue Buchung</h3>
 <p>Klicke auf <strong>Buchung</strong>. Wähle die Art:</p>
@@ -166,7 +167,7 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <tbody>
 <tr>
 <td>Beleg-Nr.</td>
-<td>Fortlaufend, die App schlägt die nächste Nummer vor. Mehrere Buchungen dürfen auf denselben Beleg verweisen. Bankbuchungen bekommen „Buch“.</td>
+<td>Fortlaufend, die App schlägt die nächste Nummer vor. Mehrere Buchungen dürfen auf denselben Beleg verweisen. Von Hand erfasste Bankbuchungen ohne eigenen Beleg können „Buch“ bekommen. Der <a href="#kontoauszug-importieren">Kontoauszug-Import</a> vergibt fortlaufende Nummern.</td>
 </tr>
 <tr>
 <td>Veranstaltung</td>
@@ -200,6 +201,65 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <ul>
 <li><strong>Bearbeiten</strong> ist möglich, solange das Jahr nicht festgeschrieben ist.</li>
 <li>Buchungen werden <strong>nie gelöscht</strong>. Eine Korrektur läuft über <strong>Stornieren</strong>. Die App legt eine Gegenbuchung an, beide bleiben im Kassenbuch sichtbar. Gib das Storno-Datum und einen Grund an.</li>
+</ul>
+<h3 id="kontoauszug-importieren">Kontoauszug importieren</h3>
+<p>Kontoführungsgebühren, Porto für Kontoauszüge, die monatliche Zahlung für die Homepage und andere Bankposten musst du nicht abtippen. Lade die Umsätze im Online-Banking deiner Bank herunter und lies sie im Kassenbuch über <strong>Kontoauszug importieren</strong> oben rechts ein.</p>
+<p><strong>Unterstützte Formate:</strong> Die App erkennt das Format selbst. Bei der Sparkasse funktionieren alle Exporte:</p>
+<table>
+<thead>
+<tr>
+<th>Export der Bank</th>
+<th>Hinweis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>XML (CAMT V2 bzw. V8 – gebuchte Umsätze)</td>
+<td>Empfohlen, enthält Name, IBAN und Verwendungszweck vollständig.</td>
+</tr>
+<tr>
+<td>Excel (CSV-CAMT V2/V8, CSV-MT940)</td>
+<td>Wird an den Spaltenüberschriften erkannt.</td>
+</tr>
+<tr>
+<td>Excel (CSV – gefilterte Einträge) und CSV anderer Banken</td>
+<td>Werden die Spalten nicht erkannt, ordnest du sie einmal zu. Die App merkt sich die Zuordnung für dieses Format.</td>
+</tr>
+<tr>
+<td>Text (MT940)</td>
+<td>Älteres Format, wird ebenfalls gelesen.</td>
+</tr>
+</tbody>
+</table>
+<p>Vorgemerkte Umsätze und Umsätze in fremder Währung werden übersprungen.</p>
+<p><strong>Ablauf:</strong></p>
+<ol>
+<li><strong>Datei wählen.</strong> Die App wählt das Konto, dessen IBAN bzw. Kontonummer zur Datei passt. Sonst wählst du es selbst.</li>
+<li><strong>Vorschau prüfen.</strong> Es wird noch nichts gebucht. Die Zeilen sind in Gruppen sortiert:
+   - <strong>Fehlt im Kassenbuch: Regel erkannt</strong> – eine deiner Regeln hat Kostenstelle und Text vorbelegt. Diese Zeilen sind schon zum Buchen abgehakt.
+   - <strong>Fehlt im Kassenbuch: bitte zuordnen</strong> – Zeile anklicken, im Detailbereich <em>Zuordnen …</em>, Kostenstelle wählen und <em>Zum Buchen vormerken</em>. Hier stehen auch Posten, die du sonst vergessen hättest.
+   - <strong>Vermutlich schon gebucht</strong> – im Kassenbuch gibt es eine Buchung mit gleichem Betrag und Datum (bis 3 Tage Abstand), etwa von Hand erfasst. Setze das Häkchen (oder <em>Alle … verknüpfen</em>), dann wird die Bankzeile beim Übernehmen mit dieser Buchung <strong>verknüpft</strong>: Es wird nichts doppelt gebucht, die Buchung bekommt den Kontoauszug als Beleg, und beim nächsten Import steht die Zeile unter <em>Bereits übernommen</em>.
+   - <strong>Bereits übernommen</strong> und <strong>Früher übersprungen</strong> – aus einem früheren Import. Ein erneuter Import desselben Zeitraums bucht nichts doppelt.
+   - <strong>Im Kassenbuch, aber nicht auf dem Auszug</strong> – Buchungen auf diesem Konto im Zeitraum der Datei ohne passende Zeile. Prüfe, ob das Konto oder das Datum stimmt.</li>
+<li><strong>Übernehmen.</strong> Die App sichert vorher die Daten, legt die Buchungen an und vergibt die nächsten fortlaufenden Beleg-Nummern. Die eingelesene Datei wird als Beleg vom Typ <em>Kontoauszug</em> abgelegt und allen Buchungen zugeordnet. Danach wählst du <em>Weiter prüfen</em> oder <em>Fertig</em> (beendet den Import).</li>
+</ol>
+<p><strong>Prüfen mit Kassenbuch und Belegen:</strong> Klickst du eine Zeile an, zeigt der Detailbereich rechts daneben (bei schmalem Fenster als eigenes Fenster):</p>
+<ul>
+<li>die Angaben der Bank (Name, IBAN, Verwendungszweck),</li>
+<li>die <strong>Buchungen im Kassenbuch</strong> auf diesem Konto: alle im Zeitraum von 7 Tagen vor bis 7 Tage nach dem Datum der Bankzeile, dazu Buchungen mit gleichem Betrag bis 60 Tage entfernt. Mit <em>früher</em> und <em>später</em> erweiterst du den Zeitraum jeweils um eine Woche, <em>zurücksetzen</em> stellt ihn wieder auf ±7 Tage. Die Buchung, die die App als passend erkannt hat, ist markiert. Über die Büroklammer siehst du ihren Beleg. Mit dem <strong>Ketten-Symbol</strong> verknüpfst du die Bankzeile mit einer Buchung, statt neu zu buchen. Gehört eine Bankzeile zu <strong>mehreren</strong> Buchungen, klickst du bei jeder das Ketten-Symbol an (<strong>Sammelverknüpfung</strong>). Ein Beispiel ist eine Bargeldeinzahlung, die aus Erlös, Eigenanteil und zurückgelegtem Wechselgeld besteht, abzüglich bar bezahlter Ausgaben. Die App zeigt die laufende Summe und wie viel noch fehlt. Übernommen wird erst, wenn die Buchungen zusammen genau den Betrag der Bankzeile ergeben. Jede Buchung kann nur zu einer Bankzeile gehören.</li>
+<li>die <strong>Belege ohne Buchung</strong> mit gleichem Betrag oder Datum in der Nähe. Ein Klick zeigt das Dokument unten im Detailbereich. Angekreuzte Belege werden der neuen Buchung beim Übernehmen zusätzlich zum Kontoauszug zugeordnet.</li>
+</ul>
+<p>Passt genau ein offener Beleg (gleicher Betrag, Datum höchstens 14 Tage entfernt) und passt er zu keiner anderen Zeile, kreuzt die App ihn schon vor. Die Zeile zeigt dann eine Büroklammer, im Detailbereich steht „automatisch vorgeschlagen“. Nimm das Kreuz weg, wenn der Beleg nicht dazugehört.</p>
+<p><strong>Zwischendurch woanders nachsehen:</strong> Du kannst die Importseite verlassen, zum Beispiel um im Kassenbuch oder unter <em>Belege</em> etwas nachzuschlagen. Der Import bleibt mit allen Zuordnungen erhalten. Die Schaltfläche im Kassenbuch heißt dann <em>Kontoauszug-Import fortsetzen</em>. Mit <em>Import verwerfen</em> beendest du ihn, ohne etwas zu buchen.</p>
+<p><strong>Regeln für wiederkehrende Posten:</strong> Beim Zuordnen einer Zeile kannst du <em>Regel für ähnliche Zeilen merken</em> anhaken. Die App schlägt als Suchtext den Namen der Gegenseite vor, z. B. den Webhoster der Homepage oder „ENTGELTABSCHLUSS“ für die Kontoführung. Eine Regel kann mehrere Suchtexte haben, je Zeile einen: Mit <strong>⊕</strong> neben der letzten Zeile fügst du eine Zeile hinzu, mit <strong>⊖</strong> löschst du eine. Beispiel: Zeile 1 „ENTGELTABSCHLUSS“, Zeile 2 „PORTO“ für alle Bankgebühren. Die Regel greift, wenn einer der Suchtexte vorkommt. Unter <strong>Suchtext steht in</strong> wählst du, wo gesucht wird: <em>Name</em>, <em>Verwendungszweck</em>, <em>Art laut Bank</em> (z. B. „ENTGELTABSCHLUSS“, „SEPA-LASTSCHRIFT“) oder mehrere davon. Dann genügt ein Treffer in einem der gewählten Felder. Mit <strong>Nur bei dieser IBAN</strong> greift die Regel nur bei einem bestimmten Empfänger bzw. Sender. Im Zuordnen-Dialog übernimmst du die IBAN der Zeile per Häkchen. Mit IBAN darf der Suchtext leer bleiben, dann entscheidet die IBAN allein. Regeln mit IBAN gehen anderen Regeln vor, weil sie genauer sind. Passen mehrere Regeln, gewinnt die mit dem längeren Treffer. Die Regel wird mit <em>Zum Buchen vormerken</em> sofort gespeichert. Passt sie auf weitere Zeilen des geöffneten Kontoauszugs, fragt die App, ob sie gleich angewandt werden soll. Mit <em>Ja, anwenden</em> werden diese Zeilen vorbelegt und zum Buchen vorgemerkt. Bei künftigen Importen greift die Regel automatisch. Dasselbe gilt für Regeln, die du unter <strong>Regeln</strong> neu anlegst oder änderst. Eine Regel kann auf Eingänge oder Ausgänge und auf einen festen Betrag beschränkt werden. Unter <strong>Regeln</strong> siehst, änderst und löschst du alle Regeln.</p>
+<p><strong>Weitere Hinweise:</strong></p>
+<ul>
+<li><strong>Dauerhaft überspringen:</strong> Für Zeilen, die nicht ins Kassenbuch gehören. Steht die Zeile schon im Kassenbuch, ist <em>Verknüpfen</em> der richtige Weg, nicht Überspringen. Die Zeile wird nicht gebucht und bei späteren Importen nicht mehr als fehlend angezeigt, sondern unter <em>Früher übersprungen</em>. Dort lässt sie sich wieder anbieten. <em>Abbrechen</em> schließt dagegen nur den Dialog, ohne etwas zu ändern.</li>
+<li><strong>Umbuchung:</strong> Eine Bargeldeinzahlung oder -abhebung buchst du als Umbuchung zur Barkasse.</li>
+<li><strong>Fehler korrigieren:</strong> Stornierst du eine importierte Buchung, bietet der nächste Import die Zeile wieder an.</li>
+<li><strong>Festgeschriebene Jahre</strong> und Daten vor dem Anfangsdatum des Kontos werden nicht gebucht. Die App meldet diese Zeilen, die übrigen werden trotzdem gebucht.</li>
+<li><strong>Rechnungen:</strong> Der Kontoauszug genügt als Beleg für Gebühren und Daueraufträge. Gibt es eine Rechnung (z. B. für die Homepage), ordnest du sie der Buchung zusätzlich zu.</li>
+<li>Die Datei wird nur auf diesem Rechner gelesen und als Beleg gespeichert. Sie wird nicht ins Internet übertragen.</li>
 </ul>
 <h2 id="6-belege">6. Belege</h2>
 <p>Unter <em>Belege</em> findest du alle Dokumente. Die Filter zeigen <em>Alle</em>, <em>Ohne Buchung</em> und <em>Zugeordnet</em>.</p>
@@ -266,6 +326,48 @@ footer { text-align: center; color: #6b717a; font-size: .85rem; padding: 2rem 1r
 <p align="center"><img src="images/berichte/eigenbeleg.png" alt="Eigenbeleg als PDF" width="420"></p>
 
 <p><em>Ein Eigenbeleg mit zwei Positionen, Begründung und Feldern für die Unterschriften.</em></p>
+<p><strong>Einnahme ermitteln:</strong> Oben im Dialog wählst du <strong>Einnahme (Ermittlung)</strong>. Damit belegst du eine Einnahme, die sich erst aus einer Rechnung ergibt, z. B. den Verkaufserlös eines Festes aus der Bargeldeinzahlung:</p>
+<table>
+<thead>
+<tr>
+<th>Zweck</th>
+<th>Betrag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bargeldeinzahlung SPK</td>
+<td>14.027,00 €</td>
+</tr>
+<tr>
+<td>Abzgl. Wechselgeld (F-23.5)</td>
+<td>−2.040,00 €</td>
+</tr>
+<tr>
+<td>Abzgl. Eigenanteil (F-23.2)</td>
+<td>−495,00 €</td>
+</tr>
+<tr>
+<td>Zzgl. Zitronen (F-5.1)</td>
+<td>8,94 €</td>
+</tr>
+<tr>
+<td>Zzgl. Gas (F-5.2)</td>
+<td>69,00 €</td>
+</tr>
+<tr>
+<td><strong>Ermittelte Einnahme</strong></td>
+<td><strong>11.569,94 €</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Abzüge gibst du mit Minus ein, bar bezahlte Ausgaben mit Plus. Die Summe muss größer als 0 sein.</li>
+<li>Mit dem <strong>Listen-Symbol</strong> neben dem Zweck übernimmst du eine schon gebuchte Buchung. Die App füllt Zweck und Betrag mit dem richtigen Vorzeichen: Einnahmen und Umbuchungen werden abgezogen, Ausgaben hinzugerechnet. Das PDF nennt die Beleg-Nr. in der Spalte „Gebucht unter“.</li>
+<li>Die verrechneten Posten bleiben eigene Buchungen. Gebucht wird nur die ermittelte Summe, als <strong>Einnahme</strong>. Dafür wählst du die Einnahmen-Kostenstelle und die Veranstaltung. Bei einer umsatzsteuerpflichtigen Veranstaltung trägst du die Anteile 19 % und 7 % ein.</li>
+<li>Das ist buchhalterisch sauber: Das Saldierungsverbot gilt für die Buchungen, nicht für die Nebenrechnung auf dem Beleg.</li>
+</ul>
+<p>Für Ausgaben bleiben Minusbeträge gesperrt, weil eine Ausgabe nicht mit Einnahmen verrechnet werden darf.</p>
 <h3 id="e-rechnungen">E-Rechnungen</h3>
 <p>XRechnung- und ZUGFeRD-Rechnungen kannst du importieren und im Programm ansehen. Die App zeigt die Rechnungsdaten lesbar an und erzeugt daraus eine PDF-Ansicht.</p>
 <h2 id="7-veranstaltungen-und-umsatzsteuer">7. Veranstaltungen und Umsatzsteuer</h2>

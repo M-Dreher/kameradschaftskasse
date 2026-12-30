@@ -27,6 +27,7 @@ Die App dient der Kassenführung einer Feuerwehr-Kameradschaftskasse. Sie verarb
 
 - Buchungen: Datum, Betrag, Bezeichnung, Kostenstelle, Konto, Belegnummer, Bemerkungen
 - Belege: Fotos, Scans und Dateien (z. B. Rechnungen, E-Rechnungen) sowie selbst erstellte Eigenbelege
+- Eingelesene Kontoauszüge (Umsätze mit Namen und IBAN der Zahlungspartner) als Beleg sowie die Regeln für den Import
 - Veranstaltungen und Umsatzsteuermeldungen
 - Aufgaben und Erinnerungen
 - Inventar, Wirtschaftsplan, Jahresabschluss und Protokolle der Kassenprüfung

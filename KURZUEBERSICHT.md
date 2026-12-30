@@ -39,6 +39,7 @@ Alle Bildschirme und Ausdrucke mit Erklärungen: [Rundgang in Bildern](BILDER.md
 | Bereich | Funktion |
 |---|---|
 | Kassenbuch | Einnahmen, Ausgaben, Umbuchungen mit Kostenstellen, mehreren Konten und laufendem Kassenstand. Korrektur nur per Storno. |
+| Kontoauszug-Import | Umsätze der Bank einlesen (CAMT-XML, CSV, MT940, alle Sparkassen-Exporte), Abgleich mit dem Kassenbuch, Regeln für wiederkehrende Posten wie Gebühren oder Homepage. Zeigt, was im Kassenbuch noch fehlt. |
 | Belege | Scannen und Fotografieren (Android), Datei-Import (PDF, Bild, XML), Eigenbelege als PDF, Prüfsumme gegen Veränderung. |
 | E-Rechnungen | XRechnung und ZUGFeRD anzeigen. |
 | Veranstaltungen | Je Veranstaltung eigene Buchungen, Art bestimmt die Umsatzsteuerpflicht. Gewinn ohne und mit Abführung der Umsatzsteuer. |
